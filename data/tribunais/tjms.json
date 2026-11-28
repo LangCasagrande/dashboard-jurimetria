@@ -6,8 +6,8 @@
  "partes_atualizadas_em": {
   "graus": "2026-11-27T17:55:09+00:00",
   "formatos": "2026-11-20T17:27:25+00:00",
-  "sistemas": "2026-11-20T17:29:05+00:00",
-  "classes": "2026-11-27T18:25:43+00:00",
+  "sistemas": "2026-11-28T16:06:56+00:00",
+  "classes": "2026-11-28T16:08:32+00:00",
   "assuntos": "2026-11-20T17:32:28+00:00",
   "orgaos": "2026-11-20T17:33:44+00:00",
   "total": "2026-11-20T17:44:33+00:00",
@@ -44,11 +44,11 @@
  "sistemas": [
   {
    "nome": "SAJ",
-   "qtd": 359614
+   "qtd": 3595926
   },
   {
    "nome": "Projudi",
-   "qtd": 5838
+   "qtd": 58314
   }
  ],
  "classes": [
@@ -240,19 +240,20 @@
  "total": 2922702,
  "mensal": [],
  "erros": {
-  "formatos": "HTTP 429: {\"error\":{\"root_cause\":[{\"type\":\"es_rejected_execution_exception\",\"reason\":\"rejected execution of TimedRunnable{original=ActionRunnable#wrap[org.elasticsearch.s",
-  "sistemas": "resposta parcial: 9 de 10 shards falharam",
+  "graus": "resposta parcial: 9 de 10 shards falharam",
+  "formatos": "HTTP 504: <html>\r <head><title>504 Gateway Time-out</title></head>\r <body>\r <center><h1>504 Gateway Time-out</h1></center>\r <hr><center>NSX LB</center>\r </body>\r </html>\r",
   "assuntos": "HTTP 429: {\"error\":{\"root_cause\":[{\"type\":\"es_rejected_execution_exception\",\"reason\":\"rejected execution of TimedRunnable{original=ActionRunnable#wrap[org.elasticsearch.s",
   "orgaos": "HTTP 504: <html>\r <head><title>504 Gateway Time-out</title></head>\r <body>\r <center><h1>504 Gateway Time-out</h1></center>\r <hr><center>NSX LB</center>\r </body>\r </html>\r",
-  "total": "resposta parcial: 2 de 10 shards falharam",
+  "total": "HTTP 429: {\"error\":{\"root_cause\":[{\"type\":\"es_rejected_execution_exception\",\"reason\":\"rejected execution of TimedRunnable{original=ActionRunnable#wrap[org.elasticsearch.s",
   "anual": "HTTP 429: {\"error\":{\"root_cause\":[{\"type\":\"es_rejected_execution_exception\",\"reason\":\"rejected execution of TimedRunnable{original=ActionRunnable#wrap[org.elasticsearch.s",
   "mensal": "HTTP 429: {\"error\":{\"root_cause\":[{\"type\":\"es_rejected_execution_exception\",\"reason\":\"rejected execution of TimedRunnable{original=ActionRunnable#wrap[org.elasticsearch.s",
-  "temas": "HTTP 429: {\"error\":{\"root_cause\":[],\"type\":\"search_phase_execution_exception\",\"reason\":\"\",\"phase\":\"fetch\",\"grouped\":true,\"failed_shards\":[],\"caused_by\":{\"type\":\"es_reject"
+  "temas": "HTTP 429: {\"error\":{\"root_cause\":[{\"type\":\"es_rejected_execution_exception\",\"reason\":\"rejected execution of TimedRunnable{original=ActionRunnable#wrap[org.elasticsearch.s"
  },
- "atualizado_em": "2026-11-27T18:25:43+00:00",
+ "atualizado_em": "2026-11-28T16:08:32+00:00",
  "totais_partes": {
   "graus": 3654241,
-  "classes": 3654241
+  "classes": 3654241,
+  "sistemas": 3654241
  },
  "parte_mais_antiga_em": ""
 }

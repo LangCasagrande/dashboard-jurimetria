@@ -8,10 +8,11 @@
   "formatos": "2026-11-27T19:37:38+00:00",
   "sistemas": "2026-11-20T17:50:39+00:00",
   "classes": "2026-11-20T17:51:14+00:00",
-  "assuntos": "2026-11-27T19:59:46+00:00",
-  "orgaos": "2026-11-27T20:00:41+00:00",
+  "assuntos": "2026-11-28T18:03:16+00:00",
+  "orgaos": "2026-11-28T18:05:26+00:00",
   "total": "2026-11-20T17:53:22+00:00",
-  "mensal": "2026-11-20T17:59:50+00:00"
+  "mensal": "2026-11-20T17:59:50+00:00",
+  "temas": "2026-11-28T18:39:33+00:00"
  },
  "graus": [
   {
@@ -256,19 +257,58 @@
  "total": 2379794,
  "mensal": [],
  "erros": {
-  "sistemas": "HTTP 429: {\"error\":{\"root_cause\":[],\"type\":\"search_phase_execution_exception\",\"reason\":\"\",\"phase\":\"fetch\",\"grouped\":true,\"failed_shards\":[],\"caused_by\":{\"type\":\"es_reject",
-  "classes": "HTTP 429: {\"error\":{\"root_cause\":[],\"type\":\"search_phase_execution_exception\",\"reason\":\"\",\"phase\":\"fetch\",\"grouped\":true,\"failed_shards\":[],\"caused_by\":{\"type\":\"es_reject",
-  "total": "HTTP 429: {\"error\":{\"root_cause\":[],\"type\":\"search_phase_execution_exception\",\"reason\":\"\",\"phase\":\"fetch\",\"grouped\":true,\"failed_shards\":[],\"caused_by\":{\"type\":\"es_reject",
-  "anual": "orçamento de tempo esgotado",
-  "mensal": "orçamento de tempo esgotado",
-  "temas": "orçamento de tempo esgotado"
+  "graus": "HTTP 429: {\"error\":{\"root_cause\":[{\"type\":\"es_rejected_execution_exception\",\"reason\":\"rejected execution of TimedRunnable{original=ActionRunnable#wrap[org.elasticsearch.s",
+  "formatos": "HTTP 429: {\"error\":{\"root_cause\":[{\"type\":\"es_rejected_execution_exception\",\"reason\":\"rejected execution of TimedRunnable{original=ActionRunnable#wrap[org.elasticsearch.s",
+  "sistemas": "resposta parcial: 1 de 2 shards falharam",
+  "classes": "HTTP 429: {\"error\":{\"root_cause\":[{\"type\":\"es_rejected_execution_exception\",\"reason\":\"rejected execution of TimedRunnable{original=ActionRunnable#wrap[org.elasticsearch.s",
+  "total": "resposta parcial: 1 de 2 shards falharam",
+  "anual": "HTTP 429: {\"error\":{\"root_cause\":[{\"type\":\"es_rejected_execution_exception\",\"reason\":\"rejected execution of TimedRunnable{original=ActionRunnable#wrap[org.elasticsearch.s",
+  "mensal": "HTTP 429: {\"error\":{\"root_cause\":[{\"type\":\"es_rejected_execution_exception\",\"reason\":\"rejected execution of TimedRunnable{original=ActionRunnable#wrap[org.elasticsearch.s"
  },
- "atualizado_em": "2026-11-27T20:00:41+00:00",
+ "atualizado_em": "2026-11-28T18:39:33+00:00",
  "totais_partes": {
   "graus": 4764936,
   "formatos": 4764936,
   "assuntos": 4764936,
-  "orgaos": 4764936
+  "orgaos": 4764936,
+  "temas": 10000
  },
- "parte_mais_antiga_em": ""
+ "parte_mais_antiga_em": "",
+ "temas": {
+  "cp-121": {
+   "total": 41649,
+   "por_assunto": {
+    "3370": 12565,
+    "3371": 954,
+    "3372": 28420
+   }
+  },
+  "cp-155": {
+   "total": 67916,
+   "por_assunto": {
+    "3416": 35093,
+    "3417": 32872,
+    "5564": 257,
+    "5565": 112,
+    "9675": 306,
+    "9676": 97
+   }
+  },
+  "cp-157": {
+   "total": 39148,
+   "por_assunto": {
+    "3419": 13404,
+    "5566": 24009,
+    "5567": 2148,
+    "9678": 158
+   }
+  },
+  "ld-33": {
+   "total": 58537,
+   "por_assunto": {
+    "3608": 58214,
+    "9859": 331
+   }
+  }
+ }
 }

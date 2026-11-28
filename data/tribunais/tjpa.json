@@ -4,31 +4,31 @@
  "nome": "Tribunal de Justiça do Pará",
  "ramo": "Estadual",
  "partes_atualizadas_em": {
-  "graus": "2026-11-20T18:01:18+00:00",
-  "formatos": "2026-11-20T18:03:37+00:00",
+  "graus": "2026-11-28T18:40:53+00:00",
+  "formatos": "2026-11-28T18:52:26+00:00",
   "sistemas": "2026-11-20T18:04:37+00:00",
   "classes": "2026-11-20T18:05:33+00:00",
-  "assuntos": "2026-11-20T18:06:46+00:00",
-  "orgaos": "2026-11-20T18:07:20+00:00",
+  "assuntos": "2026-11-28T19:11:56+00:00",
+  "orgaos": "2026-11-28T19:13:18+00:00",
   "total": "2026-11-20T18:08:06+00:00",
   "mensal": "2026-11-20T18:09:59+00:00"
  },
  "graus": [
   {
    "nome": "G1",
-   "qtd": 2054656
+   "qtd": 2569726
   },
   {
    "nome": "JE",
-   "qtd": 593543
+   "qtd": 742674
   },
   {
    "nome": "G2",
-   "qtd": 283575
+   "qtd": 354721
   },
   {
    "nome": "TR",
-   "qtd": 105274
+   "qtd": 131765
   }
  ],
  "formatos": [
@@ -124,63 +124,63 @@
  "assuntos": [
   {
    "nome": "IPTU/ Imposto Predial e Territorial Urbano",
-   "qtd": 51827
+   "qtd": 259579
   },
   {
    "nome": "Indenização por Dano Moral",
-   "qtd": 31180
+   "qtd": 155376
   },
   {
    "nome": "Obrigação de Fazer / Não Fazer",
-   "qtd": 27575
+   "qtd": 138592
   },
   {
    "nome": "Indenização por Dano Material",
-   "qtd": 25845
+   "qtd": 129681
   },
   {
    "nome": "Municipais",
-   "qtd": 25594
+   "qtd": 128679
   },
   {
    "nome": "Ameaça ",
-   "qtd": 23167
+   "qtd": 115835
   },
   {
    "nome": "Alienação Fiduciária",
-   "qtd": 22042
+   "qtd": 110890
   },
   {
    "nome": "Violência Doméstica Contra a Mulher",
-   "qtd": 19640
+   "qtd": 97718
   },
   {
    "nome": "Contratos Bancários",
-   "qtd": 18432
+   "qtd": 91248
   },
   {
    "nome": "Taxa de Licenciamento de Estabelecimento",
-   "qtd": 17029
+   "qtd": 84543
   },
   {
    "nome": "Dívida Ativa (Execução Fiscal)",
-   "qtd": 15654
+   "qtd": 77003
   },
   {
    "nome": "Citação",
-   "qtd": 14870
+   "qtd": 74038
   },
   {
    "nome": "Contra a Mulher",
-   "qtd": 13604
+   "qtd": 67562
   },
   {
    "nome": "Crimes de Trânsito",
-   "qtd": 12568
+   "qtd": 62733
   },
   {
    "nome": "Intimação",
-   "qtd": 12415
+   "qtd": 62245
   }
  ],
  "orgaos": [
@@ -324,6 +324,20 @@
    "qtd": 66
   }
  ],
- "erros": {},
- "atualizado_em": "2026-11-20T18:09:59+00:00"
+ "erros": {
+  "sistemas": "HTTP 429: {\"error\":{\"root_cause\":[{\"type\":\"es_rejected_execution_exception\",\"reason\":\"rejected execution of TimedRunnable{original=ActionRunnable#wrap[org.elasticsearch.s",
+  "classes": "HTTP 429: {\"error\":{\"root_cause\":[{\"type\":\"es_rejected_execution_exception\",\"reason\":\"rejected execution of TimedRunnable{original=ActionRunnable#wrap[org.elasticsearch.s",
+  "total": "orçamento de tempo esgotado",
+  "anual": "orçamento de tempo esgotado",
+  "mensal": "orçamento de tempo esgotado",
+  "temas": "orçamento de tempo esgotado"
+ },
+ "atualizado_em": "2026-11-28T19:13:18+00:00",
+ "totais_partes": {
+  "graus": 3798886,
+  "formatos": 3798886,
+  "assuntos": 3798886,
+  "orgaos": 3798886
+ },
+ "parte_mais_antiga_em": ""
 }

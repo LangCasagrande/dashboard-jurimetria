@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-11-27T20:01:22+00:00",
+ "gerado_em": "2026-11-28T19:13:18+00:00",
  "fonte": "API Pública do DataJud (CNJ)",
  "tribunais": [
   {
@@ -463,13 +463,14 @@
    "sigla": "TJMA",
    "nome": "Tribunal de Justiça do Maranhão",
    "ramo": "Estadual",
-   "total": 2058173,
+   "total": 4116583,
    "pct_eletronico": 100.0,
    "classe_principal": "Procedimento Comum Cível",
    "ultimo_mes": null,
-   "ultimo_ano": null,
-   "atualizado_em": "2026-11-27T17:14:15+00:00",
+   "ultimo_ano": 2026,
+   "atualizado_em": "2026-11-28T14:55:55+00:00",
    "partes": [
+    "anual",
     "assuntos",
     "classes",
     "formatos",
@@ -491,7 +492,7 @@
    "classe_principal": "Procedimento do Juizado Especial Cível",
    "ultimo_mes": "2026-11",
    "ultimo_ano": 2026,
-   "atualizado_em": "2026-11-27T17:52:21+00:00",
+   "atualizado_em": "2026-11-28T15:42:58+00:00",
    "partes": [
     "anual",
     "assuntos",
@@ -514,7 +515,7 @@
    "classe_principal": "Execução Fiscal",
    "ultimo_mes": null,
    "ultimo_ano": null,
-   "atualizado_em": "2026-11-27T18:25:43+00:00",
+   "atualizado_em": "2026-11-28T16:08:32+00:00",
    "partes": [
     "assuntos",
     "classes",
@@ -536,7 +537,7 @@
    "classe_principal": "Procedimento do Juizado Especial Cível",
    "ultimo_mes": null,
    "ultimo_ano": null,
-   "atualizado_em": "2026-11-27T20:00:41+00:00",
+   "atualizado_em": "2026-11-28T18:39:33+00:00",
    "partes": [
     "assuntos",
     "classes",
@@ -545,6 +546,7 @@
     "mensal",
     "orgaos",
     "sistemas",
+    "temas",
     "total"
    ]
   },
@@ -558,7 +560,7 @@
    "classe_principal": "Execução Fiscal",
    "ultimo_mes": null,
    "ultimo_ano": null,
-   "atualizado_em": "2026-11-20T18:09:59+00:00",
+   "atualizado_em": "2026-11-28T19:13:18+00:00",
    "partes": [
     "assuntos",
     "classes",

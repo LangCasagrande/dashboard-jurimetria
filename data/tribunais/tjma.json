@@ -6,13 +6,14 @@
  "partes_atualizadas_em": {
   "formatos": "2026-11-27T16:05:53+00:00",
   "sistemas": "2026-11-24T22:09:52+00:00",
-  "classes": "2026-11-24T22:11:34+00:00",
+  "classes": "2026-11-28T14:20:50+00:00",
   "assuntos": "2026-11-27T16:27:49+00:00",
-  "orgaos": "2026-11-27T16:38:48+00:00",
-  "total": "2026-11-20T16:46:24+00:00",
+  "orgaos": "2026-11-28T14:32:34+00:00",
+  "total": "2026-11-28T14:35:22+00:00",
   "mensal": "2026-11-20T16:48:06+00:00",
-  "graus": "2026-11-24T22:07:48+00:00",
-  "temas": "2026-11-27T17:14:15+00:00"
+  "graus": "2026-11-28T13:53:46+00:00",
+  "temas": "2026-11-28T14:55:55+00:00",
+  "anual": "2026-11-28T14:37:22+00:00"
  },
  "formatos": [
   {
@@ -29,63 +30,63 @@
  "classes": [
   {
    "nome": "Procedimento Comum Cível",
-   "qtd": 736663
+   "qtd": 982259
   },
   {
    "nome": "Procedimento do Juizado Especial Cível",
-   "qtd": 430245
+   "qtd": 573293
   },
   {
    "nome": "Apelação Cível",
-   "qtd": 357581
+   "qtd": 477002
   },
   {
    "nome": "Cumprimento de sentença",
-   "qtd": 260536
+   "qtd": 347517
   },
   {
    "nome": "Recurso Inominado Cível",
-   "qtd": 110992
+   "qtd": 147743
   },
   {
    "nome": "Ação Penal - Procedimento Ordinário",
-   "qtd": 107914
+   "qtd": 143402
   },
   {
    "nome": "Carta Precatória Criminal",
-   "qtd": 95989
+   "qtd": 127852
   },
   {
    "nome": "Execução de Título Extrajudicial",
-   "qtd": 92579
+   "qtd": 123328
   },
   {
    "nome": "Agravo de Instrumento",
-   "qtd": 89902
+   "qtd": 119667
   },
   {
    "nome": "Cumprimento de Sentença contra a Fazenda Pública",
-   "qtd": 83770
+   "qtd": 111642
   },
   {
    "nome": "Carta Precatória Cível",
-   "qtd": 72255
+   "qtd": 96384
   },
   {
    "nome": "Execução Fiscal",
-   "qtd": 59477
+   "qtd": 79309
   },
   {
    "nome": "Inquérito Policial",
-   "qtd": 46420
+   "qtd": 61969
   },
   {
    "nome": "Termo Circunstanciado",
-   "qtd": 46173
+   "qtd": 61559
   },
   {
    "nome": "Busca e Apreensão em Alienação Fiduciária",
-   "qtd": 42672
+   "qtd": 56837
   }
  ],
  "assuntos": [
@@ -212,17 +213,15 @@
    "qtd": 22681
   }
  ],
- "total": 2058173,
+ "total": 4116583,
  "mensal": [],
  "erros": {
-  "graus": "HTTP 429: {\"error\":{\"root_cause\":[{\"type\":\"es_rejected_execution_exception\",\"reason\":\"rejected execution of TimedRunnable{original=ActionRunnable#wrap[org.elasticsearch.s",
-  "sistemas": "resposta parcial: 1 de 4 shards falharam",
-  "classes": "resposta parcial: 1 de 4 shards falharam",
-  "total": "HTTP 429: {\"error\":{\"root_cause\":[{\"type\":\"es_rejected_execution_exception\",\"reason\":\"rejected execution of TimedRunnable{original=ActionRunnable#wrap[org.elasticsearch.s",
-  "anual": "HTTP 429: {\"error\":{\"root_cause\":[{\"type\":\"es_rejected_execution_exception\",\"reason\":\"rejected execution of TimedRunnable{original=ActionRunnable#wrap[org.elasticsearch.s",
+  "formatos": "HTTP 429: {\"error\":{\"root_cause\":[{\"type\":\"es_rejected_execution_exception\",\"reason\":\"rejected execution of TimedRunnable{original=ActionRunnable#wrap[org.elasticsearch.s",
+  "sistemas": "HTTP 429: {\"error\":{\"root_cause\":[{\"type\":\"es_rejected_execution_exception\",\"reason\":\"rejected execution of TimedRunnable{original=ActionRunnable#wrap[org.elasticsearch.s",
+  "assuntos": "HTTP 429: {\"error\":{\"root_cause\":[],\"type\":\"search_phase_execution_exception\",\"reason\":\"\",\"phase\":\"fetch\",\"grouped\":true,\"failed_shards\":[],\"caused_by\":{\"type\":\"es_reject",
   "mensal": "HTTP 429: {\"error\":{\"root_cause\":[{\"type\":\"es_rejected_execution_exception\",\"reason\":\"rejected execution of TimedRunnable{original=ActionRunnable#wrap[org.elasticsearch.s"
  },
- "atualizado_em": "2026-11-27T17:14:15+00:00",
+ "atualizado_em": "2026-11-28T14:55:55+00:00",
  "graus": [
   {
    "nome": "G1",
@@ -245,12 +244,12 @@
   "graus": 4116583,
   "formatos": 4116583,
   "sistemas": 2057695,
-  "classes": 3088212,
+  "classes": 4116583,
   "assuntos": 4116583,
   "orgaos": 4116583,
   "temas": 10000
  },
- "parte_mais_antiga_em": "",
+ "parte_mais_antiga_em": "2026-11-20T16:48:06+00:00",
  "temas": {
   "cp-121": {
    "total": 31092,
@@ -287,5 +286,115 @@
     "9859": 11
    }
   }
- }
+ },
+ "anual": [
+  {
+   "ano": "2000",
+   "qtd": 1116
+  },
+  {
+   "ano": "2001",
+   "qtd": 1825
+  },
+  {
+   "ano": "2002",
+   "qtd": 2744
+  },
+  {
+   "ano": "2003",
+   "qtd": 2882
+  },
+  {
+   "ano": "2004",
+   "qtd": 3443
+  },
+  {
+   "ano": "2005",
+   "qtd": 3976
+  },
+  {
+   "ano": "2006",
+   "qtd": 4628
+  },
+  {
+   "ano": "2007",
+   "qtd": 5228
+  },
+  {
+   "ano": "2008",
+   "qtd": 6245
+  },
+  {
+   "ano": "2009",
+   "qtd": 11874
+  },
+  {
+   "ano": "2010",
+   "qtd": 12570
+  },
+  {
+   "ano": "2011",
+   "qtd": 15337
+  },
+  {
+   "ano": "2012",
+   "qtd": 17921
+  },
+  {
+   "ano": "2013",
+   "qtd": 26475
+  },
+  {
+   "ano": "2014",
+   "qtd": 32968
+  },
+  {
+   "ano": "2015",
+   "qtd": 48096
+  },
+  {
+   "ano": "2016",
+   "qtd": 93531
+  },
+  {
+   "ano": "2017",
+   "qtd": 120972
+  },
+  {
+   "ano": "2018",
+   "qtd": 160058
+  },
+  {
+   "ano": "2019",
+   "qtd": 264597
+  },
+  {
+   "ano": "2020",
+   "qtd": 291064
+  },
+  {
+   "ano": "2021",
+   "qtd": 390594
+  },
+  {
+   "ano": "2022",
+   "qtd": 450486
+  },
+  {
+   "ano": "2023",
+   "qtd": 532878
+  },
+  {
+   "ano": "2024",
+   "qtd": 565319
+  },
+  {
+   "ano": "2025",
+   "qtd": 609162
+  },
+  {
+   "ano": "2026",
+   "qtd": 436505
+  }
+ ]
 }
