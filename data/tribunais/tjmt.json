@@ -4,15 +4,16 @@
  "nome": "Tribunal de Justiça de Mato Grosso",
  "ramo": "Estadual",
  "partes_atualizadas_em": {
-  "graus": "2026-11-27T19:35:25+00:00",
+  "graus": "2026-11-29T16:46:59+00:00",
   "formatos": "2026-11-27T19:37:38+00:00",
   "sistemas": "2026-11-20T17:50:39+00:00",
-  "classes": "2026-11-20T17:51:14+00:00",
-  "assuntos": "2026-11-28T18:03:16+00:00",
+  "classes": "2026-11-29T17:11:40+00:00",
+  "assuntos": "2026-11-29T17:18:10+00:00",
   "orgaos": "2026-11-28T18:05:26+00:00",
   "total": "2026-11-20T17:53:22+00:00",
-  "mensal": "2026-11-20T17:59:50+00:00",
-  "temas": "2026-11-28T18:39:33+00:00"
+  "mensal": "2026-11-29T17:57:16+00:00",
+  "temas": "2026-11-29T17:58:10+00:00",
+  "anual": "2026-11-29T17:44:39+00:00"
  },
  "graus": [
   {
@@ -255,25 +256,172 @@
   }
  ],
  "total": 2379794,
- "mensal": [],
+ "mensal": [
+  {
+   "mes": "2023-11",
+   "qtd": 40705
+  },
+  {
+   "mes": "2023-12",
+   "qtd": 36704
+  },
+  {
+   "mes": "2024-01",
+   "qtd": 33879
+  },
+  {
+   "mes": "2024-02",
+   "qtd": 44909
+  },
+  {
+   "mes": "2024-03",
+   "qtd": 45618
+  },
+  {
+   "mes": "2024-04",
+   "qtd": 48030
+  },
+  {
+   "mes": "2024-05",
+   "qtd": 44684
+  },
+  {
+   "mes": "2024-06",
+   "qtd": 47128
+  },
+  {
+   "mes": "2024-07",
+   "qtd": 50370
+  },
+  {
+   "mes": "2024-08",
+   "qtd": 49868
+  },
+  {
+   "mes": "2024-09",
+   "qtd": 47922
+  },
+  {
+   "mes": "2024-10",
+   "qtd": 51009
+  },
+  {
+   "mes": "2024-11",
+   "qtd": 60943
+  },
+  {
+   "mes": "2024-12",
+   "qtd": 39274
+  },
+  {
+   "mes": "2025-01",
+   "qtd": 36175
+  },
+  {
+   "mes": "2025-02",
+   "qtd": 46117
+  },
+  {
+   "mes": "2025-03",
+   "qtd": 54195
+  },
+  {
+   "mes": "2025-04",
+   "qtd": 62010
+  },
+  {
+   "mes": "2025-05",
+   "qtd": 53574
+  },
+  {
+   "mes": "2025-06",
+   "qtd": 52200
+  },
+  {
+   "mes": "2025-07",
+   "qtd": 58928
+  },
+  {
+   "mes": "2025-08",
+   "qtd": 55218
+  },
+  {
+   "mes": "2025-09",
+   "qtd": 57783
+  },
+  {
+   "mes": "2025-10",
+   "qtd": 57582
+  },
+  {
+   "mes": "2025-11",
+   "qtd": 45114
+  },
+  {
+   "mes": "2025-12",
+   "qtd": 44104
+  },
+  {
+   "mes": "2026-01",
+   "qtd": 35687
+  },
+  {
+   "mes": "2026-02",
+   "qtd": 43948
+  },
+  {
+   "mes": "2026-03",
+   "qtd": 57218
+  },
+  {
+   "mes": "2026-04",
+   "qtd": 50290
+  },
+  {
+   "mes": "2026-05",
+   "qtd": 52039
+  },
+  {
+   "mes": "2026-06",
+   "qtd": 50869
+  },
+  {
+   "mes": "2026-07",
+   "qtd": 58279
+  },
+  {
+   "mes": "2026-08",
+   "qtd": 51520
+  },
+  {
+   "mes": "2026-09",
+   "qtd": 41516
+  },
+  {
+   "mes": "2026-10",
+   "qtd": 35354
+  },
+  {
+   "mes": "2026-11",
+   "qtd": 2457
+  }
+ ],
  "erros": {
-  "graus": "HTTP 429: {\"error\":{\"root_cause\":[{\"type\":\"es_rejected_execution_exception\",\"reason\":\"rejected execution of TimedRunnable{original=ActionRunnable#wrap[org.elasticsearch.s",
   "formatos": "HTTP 429: {\"error\":{\"root_cause\":[{\"type\":\"es_rejected_execution_exception\",\"reason\":\"rejected execution of TimedRunnable{original=ActionRunnable#wrap[org.elasticsearch.s",
   "sistemas": "resposta parcial: 1 de 2 shards falharam",
-  "classes": "HTTP 429: {\"error\":{\"root_cause\":[{\"type\":\"es_rejected_execution_exception\",\"reason\":\"rejected execution of TimedRunnable{original=ActionRunnable#wrap[org.elasticsearch.s",
-  "total": "resposta parcial: 1 de 2 shards falharam",
-  "anual": "HTTP 429: {\"error\":{\"root_cause\":[{\"type\":\"es_rejected_execution_exception\",\"reason\":\"rejected execution of TimedRunnable{original=ActionRunnable#wrap[org.elasticsearch.s",
-  "mensal": "HTTP 429: {\"error\":{\"root_cause\":[{\"type\":\"es_rejected_execution_exception\",\"reason\":\"rejected execution of TimedRunnable{original=ActionRunnable#wrap[org.elasticsearch.s"
+  "orgaos": "HTTP 429: {\"error\":{\"root_cause\":[],\"type\":\"search_phase_execution_exception\",\"reason\":\"\",\"phase\":\"fetch\",\"grouped\":true,\"failed_shards\":[],\"caused_by\":{\"type\":\"es_reject",
+  "total": "resposta parcial: 1 de 2 shards falharam"
  },
- "atualizado_em": "2026-11-28T18:39:33+00:00",
+ "atualizado_em": "2026-11-29T17:58:10+00:00",
  "totais_partes": {
   "graus": 4764936,
   "formatos": 4764936,
   "assuntos": 4764936,
   "orgaos": 4764936,
-  "temas": 10000
+  "temas": 10000,
+  "classes": 4764936
  },
- "parte_mais_antiga_em": "",
+ "parte_mais_antiga_em": "2026-11-20T17:50:39+00:00",
  "temas": {
   "cp-121": {
    "total": 41649,
@@ -310,5 +458,115 @@
     "9859": 331
    }
   }
- }
+ },
+ "anual": [
+  {
+   "ano": "2000",
+   "qtd": 3973
+  },
+  {
+   "ano": "2001",
+   "qtd": 3403
+  },
+  {
+   "ano": "2002",
+   "qtd": 3716
+  },
+  {
+   "ano": "2003",
+   "qtd": 5799
+  },
+  {
+   "ano": "2004",
+   "qtd": 9527
+  },
+  {
+   "ano": "2005",
+   "qtd": 13087
+  },
+  {
+   "ano": "2006",
+   "qtd": 13598
+  },
+  {
+   "ano": "2007",
+   "qtd": 15134
+  },
+  {
+   "ano": "2008",
+   "qtd": 18161
+  },
+  {
+   "ano": "2009",
+   "qtd": 26652
+  },
+  {
+   "ano": "2010",
+   "qtd": 39952
+  },
+  {
+   "ano": "2011",
+   "qtd": 32789
+  },
+  {
+   "ano": "2012",
+   "qtd": 41238
+  },
+  {
+   "ano": "2013",
+   "qtd": 59740
+  },
+  {
+   "ano": "2014",
+   "qtd": 66798
+  },
+  {
+   "ano": "2015",
+   "qtd": 87331
+  },
+  {
+   "ano": "2016",
+   "qtd": 113847
+  },
+  {
+   "ano": "2017",
+   "qtd": 146331
+  },
+  {
+   "ano": "2018",
+   "qtd": 193961
+  },
+  {
+   "ano": "2019",
+   "qtd": 349246
+  },
+  {
+   "ano": "2020",
+   "qtd": 425159
+  },
+  {
+   "ano": "2021",
+   "qtd": 434693
+  },
+  {
+   "ano": "2022",
+   "qtd": 455688
+  },
+  {
+   "ano": "2023",
+   "qtd": 523411
+  },
+  {
+   "ano": "2024",
+   "qtd": 563634
+  },
+  {
+   "ano": "2025",
+   "qtd": 623000
+  },
+  {
+   "ano": "2026",
+   "qtd": 479177
+  }
+ ]
 }

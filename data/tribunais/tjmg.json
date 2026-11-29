@@ -4,15 +4,15 @@
  "nome": "Tribunal de Justiça de Minas Gerais",
  "ramo": "Estadual",
  "partes_atualizadas_em": {
-  "graus": "2026-11-27T17:17:48+00:00",
-  "formatos": "2026-11-28T15:07:02+00:00",
+  "graus": "2026-11-29T13:58:40+00:00",
+  "formatos": "2026-11-29T13:59:54+00:00",
   "classes": "2026-11-28T15:20:16+00:00",
   "assuntos": "2026-11-27T17:36:43+00:00",
-  "orgaos": "2026-11-28T15:30:57+00:00",
-  "total": "2026-11-28T15:40:41+00:00",
-  "mensal": "2026-11-28T15:42:01+00:00",
+  "orgaos": "2026-11-29T14:39:03+00:00",
+  "total": "2026-11-29T14:40:41+00:00",
+  "mensal": "2026-11-29T14:52:05+00:00",
   "anual": "2026-11-28T15:41:21+00:00",
-  "temas": "2026-11-28T15:42:58+00:00"
+  "temas": "2026-11-29T14:54:58+00:00"
  },
  "graus": [
   {
@@ -380,11 +380,12 @@
   }
  ],
  "erros": {
-  "graus": "HTTP 429: {\"error\":{\"root_cause\":[{\"type\":\"es_rejected_execution_exception\",\"reason\":\"rejected execution of TimedRunnable{original=ActionRunnable#wrap[org.elasticsearch.s",
-  "sistemas": "HTTP 504: <html>\r <head><title>504 Gateway Time-out</title></head>\r <body>\r <center><h1>504 Gateway Time-out</h1></center>\r <hr><center>NSX LB</center>\r </body>\r </html>\r",
-  "assuntos": "HTTP 429: {\"error\":{\"root_cause\":[],\"type\":\"search_phase_execution_exception\",\"reason\":\"\",\"phase\":\"fetch\",\"grouped\":true,\"failed_shards\":[],\"caused_by\":{\"type\":\"es_reject"
+  "sistemas": "HTTP 429: {\"error\":{\"root_cause\":[{\"type\":\"es_rejected_execution_exception\",\"reason\":\"rejected execution of TimedRunnable{original=ActionRunnable#wrap[org.elasticsearch.s",
+  "classes": "HTTP 429: {\"error\":{\"root_cause\":[{\"type\":\"es_rejected_execution_exception\",\"reason\":\"rejected execution of TimedRunnable{original=ActionRunnable#wrap[org.elasticsearch.s",
+  "assuntos": "HTTP 504: <html>\r <head><title>504 Gateway Time-out</title></head>\r <body>\r <center><h1>504 Gateway Time-out</h1></center>\r <hr><center>NSX LB</center>\r </body>\r </html>\r",
+  "anual": "HTTP 504: <html>\r <head><title>504 Gateway Time-out</title></head>\r <body>\r <center><h1>504 Gateway Time-out</h1></center>\r <hr><center>NSX LB</center>\r </body>\r </html>\r"
  },
- "atualizado_em": "2026-11-28T15:42:58+00:00",
+ "atualizado_em": "2026-11-29T14:54:58+00:00",
  "totais_partes": {
   "graus": 37701688,
   "formatos": 37701688,

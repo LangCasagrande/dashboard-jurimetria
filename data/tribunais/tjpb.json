@@ -5,8 +5,8 @@
  "ramo": "Estadual",
  "partes_atualizadas_em": {
   "graus": "2026-11-20T18:10:21+00:00",
-  "formatos": "2026-11-20T18:10:46+00:00",
-  "sistemas": "2026-11-20T18:11:10+00:00",
+  "formatos": "2026-11-29T19:00:17+00:00",
+  "sistemas": "2026-11-29T19:03:22+00:00",
   "classes": "2026-11-20T18:11:45+00:00",
   "assuntos": "2026-11-20T18:13:30+00:00",
   "orgaos": "2026-11-20T18:16:26+00:00",
@@ -235,6 +235,20 @@
  ],
  "total": 2704675,
  "mensal": [],
- "erros": {},
- "atualizado_em": "2026-11-20T18:19:51+00:00"
+ "erros": {
+  "graus": "HTTP 429: {\"error\":{\"root_cause\":[],\"type\":\"search_phase_execution_exception\",\"reason\":\"\",\"phase\":\"fetch\",\"grouped\":true,\"failed_shards\":[],\"caused_by\":{\"type\":\"es_reject",
+  "classes": "resposta parcial: 1 de 2 shards falharam",
+  "assuntos": "HTTP 429: {\"error\":{\"root_cause\":[{\"type\":\"es_rejected_execution_exception\",\"reason\":\"rejected execution of TimedRunnable{original=ActionRunnable#wrap[org.elasticsearch.s",
+  "orgaos": "HTTP 429: {\"error\":{\"root_cause\":[{\"type\":\"es_rejected_execution_exception\",\"reason\":\"rejected execution of TimedRunnable{original=ActionRunnable#wrap[org.elasticsearch.s",
+  "total": "orçamento de tempo esgotado",
+  "anual": "orçamento de tempo esgotado",
+  "mensal": "orçamento de tempo esgotado",
+  "temas": "orçamento de tempo esgotado"
+ },
+ "atualizado_em": "2026-11-29T19:03:22+00:00",
+ "totais_partes": {
+  "formatos": 2704675,
+  "sistemas": 2704675
+ },
+ "parte_mais_antiga_em": ""
 }
