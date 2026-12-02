@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-11-30T21:54:52+00:00",
+ "gerado_em": "2026-12-02T04:48:02+00:00",
  "fonte": "API Pública do DataJud (CNJ)",
  "tribunais": [
   {
@@ -584,9 +584,9 @@
    "total": 2704675,
    "pct_eletronico": 100.0,
    "classe_principal": "Procedimento Comum Cível",
-   "ultimo_mes": null,
+   "ultimo_mes": "2026-09",
    "ultimo_ano": null,
-   "atualizado_em": "2026-11-29T19:03:22+00:00",
+   "atualizado_em": "2026-12-02T02:58:28+00:00",
    "partes": [
     "assuntos",
     "classes",
@@ -606,10 +606,11 @@
    "total": 6922937,
    "pct_eletronico": 87.2,
    "classe_principal": "Execução Fiscal",
-   "ultimo_mes": "2025-05",
-   "ultimo_ano": null,
-   "atualizado_em": "2026-11-30T21:29:18+00:00",
+   "ultimo_mes": "2026-09",
+   "ultimo_ano": 2026,
+   "atualizado_em": "2026-12-02T03:44:04+00:00",
    "partes": [
+    "anual",
     "assuntos",
     "classes",
     "formatos",
@@ -617,6 +618,7 @@
     "mensal",
     "orgaos",
     "sistemas",
+    "temas",
     "total"
    ]
   },
@@ -629,9 +631,10 @@
    "pct_eletronico": 97.0,
    "classe_principal": "Procedimento Comum Cível",
    "ultimo_mes": null,
-   "ultimo_ano": null,
-   "atualizado_em": "2026-11-20T18:36:59+00:00",
+   "ultimo_ano": 2026,
+   "atualizado_em": "2026-12-02T04:14:04+00:00",
    "partes": [
+    "anual",
     "assuntos",
     "classes",
     "formatos",
@@ -652,7 +655,7 @@
    "classe_principal": "Procedimento do Juizado Especial Cível",
    "ultimo_mes": null,
    "ultimo_ano": null,
-   "atualizado_em": "2026-11-20T18:44:17+00:00",
+   "atualizado_em": "2026-12-02T04:40:42+00:00",
    "partes": [
     "assuntos",
     "classes",

@@ -4,7 +4,7 @@
  "nome": "Tribunal de Justiça do Paraná",
  "ramo": "Estadual",
  "partes_atualizadas_em": {
-  "graus": "2026-11-20T18:38:40+00:00",
+  "graus": "2026-12-02T04:40:42+00:00",
   "formatos": "2026-11-20T18:39:18+00:00",
   "sistemas": "2026-11-20T18:39:58+00:00",
   "classes": "2026-11-20T18:40:36+00:00",
@@ -272,6 +272,20 @@
    "qtd": 2
   }
  ],
- "erros": {},
- "atualizado_em": "2026-11-20T18:44:17+00:00"
+ "erros": {
+  "formatos": "HTTP 429: {\"error\":{\"root_cause\":[{\"type\":\"es_rejected_execution_exception\",\"reason\":\"rejected execution of TimedRunnable{original=ActionRunnable#wrap[org.elasticsearch.s",
+  "sistemas": "HTTP 429: {\"error\":{\"root_cause\":[],\"type\":\"search_phase_execution_exception\",\"reason\":\"\",\"phase\":\"fetch\",\"grouped\":true,\"failed_shards\":[],\"caused_by\":{\"type\":\"es_reject",
+  "classes": "orçamento de tempo esgotado",
+  "assuntos": "orçamento de tempo esgotado",
+  "orgaos": "orçamento de tempo esgotado",
+  "total": "orçamento de tempo esgotado",
+  "anual": "orçamento de tempo esgotado",
+  "mensal": "orçamento de tempo esgotado",
+  "temas": "orçamento de tempo esgotado"
+ },
+ "atualizado_em": "2026-12-02T04:40:42+00:00",
+ "totais_partes": {
+  "graus": 13292481
+ },
+ "parte_mais_antiga_em": ""
 }
