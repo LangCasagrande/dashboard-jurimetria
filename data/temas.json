@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-02T04:48:02+00:00",
+ "gerado_em": "2026-12-03T09:56:22+00:00",
  "fonte": "API Pública do DataJud (CNJ)",
  "temas": {
   "cp-121": {
@@ -155,6 +155,19 @@
      "coletado_em": "2026-11-28T14:55:55+00:00"
     },
     {
+     "alias": "tjpb",
+     "sigla": "TJPB",
+     "nome": "Tribunal de Justiça da Paraíba",
+     "ramo": "Estadual",
+     "total": 27433,
+     "por_assunto": {
+      "3370": 12563,
+      "3371": 184,
+      "3372": 14686
+     },
+     "coletado_em": "2026-12-03T07:58:19+00:00"
+    },
+    {
      "alias": "tjal",
      "sigla": "TJAL",
      "nome": "Tribunal de Justiça de Alagoas",
@@ -166,6 +179,19 @@
       "3372": 17851
      },
      "coletado_em": "2026-11-26T15:34:30+00:00"
+    },
+    {
+     "alias": "tjpi",
+     "sigla": "TJPI",
+     "nome": "Tribunal de Justiça do Piauí",
+     "ramo": "Estadual",
+     "total": 16504,
+     "por_assunto": {
+      "3370": 5427,
+      "3371": 138,
+      "3372": 11136
+     },
+     "coletado_em": "2026-12-03T08:49:52+00:00"
     },
     {
      "alias": "tjac",
@@ -498,6 +524,38 @@
      "coletado_em": "2026-11-28T14:55:55+00:00"
     },
     {
+     "alias": "tjpb",
+     "sigla": "TJPB",
+     "nome": "Tribunal de Justiça da Paraíba",
+     "ramo": "Estadual",
+     "total": 26241,
+     "por_assunto": {
+      "3416": 15312,
+      "3417": 10384,
+      "5564": 130,
+      "5565": 19,
+      "9675": 215,
+      "9676": 181
+     },
+     "coletado_em": "2026-12-03T07:58:19+00:00"
+    },
+    {
+     "alias": "tjpi",
+     "sigla": "TJPI",
+     "nome": "Tribunal de Justiça do Piauí",
+     "ramo": "Estadual",
+     "total": 23968,
+     "por_assunto": {
+      "3416": 11126,
+      "3417": 10788,
+      "5564": 43,
+      "5565": 15,
+      "9675": 1383,
+      "9676": 880
+     },
+     "coletado_em": "2026-12-03T08:49:52+00:00"
+    },
+    {
      "alias": "tjac",
      "sigla": "TJAC",
      "nome": "Tribunal de Justiça do Acre",
@@ -825,7 +883,7 @@
       "5567": 991,
       "9678": 737
      },
-     "coletado_em": "2026-11-24T18:42:17+00:00"
+     "coletado_em": "2026-12-03T08:49:52+00:00"
     },
     {
      "alias": "tjpb",
@@ -839,7 +897,7 @@
       "5567": 922,
       "9678": 263
      },
-     "coletado_em": "2026-11-24T18:41:14+00:00"
+     "coletado_em": "2026-12-03T07:58:19+00:00"
     },
     {
      "alias": "tjrn",
@@ -1610,6 +1668,30 @@
       "9859": 1624
      },
      "coletado_em": "2026-11-26T15:17:13+00:00"
+    },
+    {
+     "alias": "tjpb",
+     "sigla": "TJPB",
+     "nome": "Tribunal de Justiça da Paraíba",
+     "ramo": "Estadual",
+     "total": 16893,
+     "por_assunto": {
+      "3608": 16729,
+      "9859": 164
+     },
+     "coletado_em": "2026-12-03T07:58:19+00:00"
+    },
+    {
+     "alias": "tjpi",
+     "sigla": "TJPI",
+     "nome": "Tribunal de Justiça do Piauí",
+     "ramo": "Estadual",
+     "total": 14673,
+     "por_assunto": {
+      "3608": 14099,
+      "9859": 584
+     },
+     "coletado_em": "2026-12-03T08:49:52+00:00"
     },
     {
      "alias": "tjap",

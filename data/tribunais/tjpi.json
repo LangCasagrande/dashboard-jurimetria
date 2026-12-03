@@ -4,15 +4,16 @@
  "nome": "Tribunal de Justiça do Piauí",
  "ramo": "Estadual",
  "partes_atualizadas_em": {
-  "graus": "2026-11-20T18:30:04+00:00",
+  "graus": "2026-12-03T07:59:39+00:00",
   "formatos": "2026-12-02T03:53:31+00:00",
   "sistemas": "2026-12-02T03:55:17+00:00",
-  "classes": "2026-11-20T18:34:00+00:00",
-  "assuntos": "2026-12-02T04:05:29+00:00",
+  "classes": "2026-12-03T08:19:01+00:00",
+  "assuntos": "2026-12-03T08:19:45+00:00",
   "orgaos": "2026-12-02T04:07:40+00:00",
-  "total": "2026-12-02T04:08:28+00:00",
-  "mensal": "2026-11-20T18:36:59+00:00",
-  "anual": "2026-12-02T04:14:04+00:00"
+  "total": "2026-12-03T08:34:36+00:00",
+  "mensal": "2026-12-03T08:46:07+00:00",
+  "anual": "2026-12-02T04:14:04+00:00",
+  "temas": "2026-12-03T08:49:52+00:00"
  },
  "graus": [
   {
@@ -247,19 +248,171 @@
   }
  ],
  "total": 2340076,
- "mensal": [],
+ "mensal": [
+  {
+   "mes": "2023-12",
+   "qtd": 17934
+  },
+  {
+   "mes": "2024-01",
+   "qtd": 20568
+  },
+  {
+   "mes": "2024-02",
+   "qtd": 23415
+  },
+  {
+   "mes": "2024-03",
+   "qtd": 24806
+  },
+  {
+   "mes": "2024-04",
+   "qtd": 27362
+  },
+  {
+   "mes": "2024-05",
+   "qtd": 26933
+  },
+  {
+   "mes": "2024-06",
+   "qtd": 24248
+  },
+  {
+   "mes": "2024-07",
+   "qtd": 30131
+  },
+  {
+   "mes": "2024-08",
+   "qtd": 27232
+  },
+  {
+   "mes": "2024-09",
+   "qtd": 24428
+  },
+  {
+   "mes": "2024-10",
+   "qtd": 28089
+  },
+  {
+   "mes": "2024-11",
+   "qtd": 24695
+  },
+  {
+   "mes": "2024-12",
+   "qtd": 21399
+  },
+  {
+   "mes": "2025-01",
+   "qtd": 24455
+  },
+  {
+   "mes": "2025-02",
+   "qtd": 29236
+  },
+  {
+   "mes": "2025-03",
+   "qtd": 27100
+  },
+  {
+   "mes": "2025-04",
+   "qtd": 27488
+  },
+  {
+   "mes": "2025-05",
+   "qtd": 29834
+  },
+  {
+   "mes": "2025-06",
+   "qtd": 28347
+  },
+  {
+   "mes": "2025-07",
+   "qtd": 32589
+  },
+  {
+   "mes": "2025-08",
+   "qtd": 29432
+  },
+  {
+   "mes": "2025-09",
+   "qtd": 29949
+  },
+  {
+   "mes": "2025-10",
+   "qtd": 32396
+  },
+  {
+   "mes": "2025-11",
+   "qtd": 28784
+  },
+  {
+   "mes": "2025-12",
+   "qtd": 22490
+  },
+  {
+   "mes": "2026-01",
+   "qtd": 24374
+  },
+  {
+   "mes": "2026-02",
+   "qtd": 28118
+  },
+  {
+   "mes": "2026-03",
+   "qtd": 36121
+  },
+  {
+   "mes": "2026-04",
+   "qtd": 32112
+  },
+  {
+   "mes": "2026-05",
+   "qtd": 33695
+  },
+  {
+   "mes": "2026-06",
+   "qtd": 33842
+  },
+  {
+   "mes": "2026-07",
+   "qtd": 38847
+  },
+  {
+   "mes": "2026-08",
+   "qtd": 33686
+  },
+  {
+   "mes": "2026-09",
+   "qtd": 34987
+  },
+  {
+   "mes": "2026-10",
+   "qtd": 24392
+  },
+  {
+   "mes": "2026-11",
+   "qtd": 6990
+  },
+  {
+   "mes": "2026-12",
+   "qtd": 0
+  }
+ ],
  "erros": {
-  "graus": "HTTP 429: {\"error\":{\"root_cause\":[{\"type\":\"es_rejected_execution_exception\",\"reason\":\"rejected execution of TimedRunnable{original=ActionRunnable#wrap[org.elasticsearch.s",
-  "classes": "HTTP 429: {\"error\":{\"root_cause\":[{\"type\":\"es_rejected_execution_exception\",\"reason\":\"rejected execution of TimedRunnable{original=ActionRunnable#wrap[org.elasticsearch.s",
-  "mensal": "HTTP 429: {\"error\":{\"root_cause\":[{\"type\":\"es_rejected_execution_exception\",\"reason\":\"rejected execution of TimedRunnable{original=ActionRunnable#wrap[org.elasticsearch.s",
-  "temas": "HTTP 429: {\"error\":{\"root_cause\":[{\"type\":\"es_rejected_execution_exception\",\"reason\":\"rejected execution of TimedRunnable{original=ActionRunnable#wrap[org.elasticsearch.s"
+  "formatos": "HTTP 429: {\"error\":{\"root_cause\":[],\"type\":\"search_phase_execution_exception\",\"reason\":\"\",\"phase\":\"fetch\",\"grouped\":true,\"failed_shards\":[],\"caused_by\":{\"type\":\"es_reject",
+  "sistemas": "HTTP 429: {\"error\":{\"root_cause\":[{\"type\":\"es_rejected_execution_exception\",\"reason\":\"rejected execution of TimedRunnable{original=ActionRunnable#wrap[org.elasticsearch.s",
+  "orgaos": "HTTP 429: {\"error\":{\"root_cause\":[{\"type\":\"es_rejected_execution_exception\",\"reason\":\"rejected execution of TimedRunnable{original=ActionRunnable#wrap[org.elasticsearch.s",
+  "anual": "HTTP 429: {\"error\":{\"root_cause\":[],\"type\":\"search_phase_execution_exception\",\"reason\":\"\",\"phase\":\"fetch\",\"grouped\":true,\"failed_shards\":[],\"caused_by\":{\"type\":\"es_reject"
  },
- "atualizado_em": "2026-12-02T04:14:04+00:00",
+ "atualizado_em": "2026-12-03T08:49:52+00:00",
  "totais_partes": {
   "formatos": 2340076,
   "sistemas": 2340076,
   "assuntos": 2340076,
-  "orgaos": 2340076
+  "orgaos": 2340076,
+  "graus": 2340076,
+  "classes": 2340076,
+  "temas": 10000
  },
  "anual": [
   {
@@ -371,5 +524,42 @@
    "qtd": 327164
   }
  ],
- "parte_mais_antiga_em": ""
+ "parte_mais_antiga_em": "2026-12-02T03:53:31+00:00",
+ "temas": {
+  "cp-121": {
+   "total": 16504,
+   "por_assunto": {
+    "3370": 5427,
+    "3371": 138,
+    "3372": 11136
+   }
+  },
+  "cp-155": {
+   "total": 23968,
+   "por_assunto": {
+    "3416": 11126,
+    "3417": 10788,
+    "5564": 43,
+    "5565": 15,
+    "9675": 1383,
+    "9676": 880
+   }
+  },
+  "cp-157": {
+   "total": 26099,
+   "por_assunto": {
+    "3419": 9463,
+    "5566": 15343,
+    "5567": 991,
+    "9678": 737
+   }
+  },
+  "ld-33": {
+   "total": 14673,
+   "por_assunto": {
+    "3608": 14099,
+    "9859": 584
+   }
+  }
+ }
 }

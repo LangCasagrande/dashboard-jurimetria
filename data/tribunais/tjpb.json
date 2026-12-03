@@ -5,13 +5,14 @@
  "ramo": "Estadual",
  "partes_atualizadas_em": {
   "graus": "2026-11-20T18:10:21+00:00",
-  "formatos": "2026-11-29T19:00:17+00:00",
+  "formatos": "2026-12-03T06:51:35+00:00",
   "sistemas": "2026-12-02T01:53:58+00:00",
-  "classes": "2026-11-20T18:11:45+00:00",
+  "classes": "2026-12-03T07:10:38+00:00",
   "assuntos": "2026-11-20T18:13:30+00:00",
   "orgaos": "2026-11-20T18:16:26+00:00",
-  "total": "2026-11-20T18:19:09+00:00",
-  "mensal": "2026-12-02T02:58:28+00:00"
+  "total": "2026-12-03T07:34:43+00:00",
+  "mensal": "2026-12-03T07:48:46+00:00",
+  "temas": "2026-12-03T07:58:19+00:00"
  },
  "graus": [
   {
@@ -385,19 +386,55 @@
   }
  ],
  "erros": {
-  "graus": "HTTP 429: {\"error\":{\"root_cause\":[{\"type\":\"es_rejected_execution_exception\",\"reason\":\"rejected execution of TimedRunnable{original=ActionRunnable#wrap[org.elasticsearch.s",
-  "formatos": "HTTP 429: {\"error\":{\"root_cause\":[],\"type\":\"search_phase_execution_exception\",\"reason\":\"\",\"phase\":\"fetch\",\"grouped\":true,\"failed_shards\":[],\"caused_by\":{\"type\":\"es_reject",
-  "classes": "HTTP 429: {\"error\":{\"root_cause\":[],\"type\":\"search_phase_execution_exception\",\"reason\":\"\",\"phase\":\"fetch\",\"grouped\":true,\"failed_shards\":[],\"caused_by\":{\"type\":\"es_reject",
+  "graus": "resposta parcial: 1 de 2 shards falharam",
+  "sistemas": "HTTP 504: <html>\r <head><title>504 Gateway Time-out</title></head>\r <body>\r <center><h1>504 Gateway Time-out</h1></center>\r <hr><center>NSX LB</center>\r </body>\r </html>\r",
   "assuntos": "HTTP 429: {\"error\":{\"root_cause\":[],\"type\":\"search_phase_execution_exception\",\"reason\":\"\",\"phase\":\"fetch\",\"grouped\":true,\"failed_shards\":[],\"caused_by\":{\"type\":\"es_reject",
-  "orgaos": "HTTP 504: <html>\r <head><title>504 Gateway Time-out</title></head>\r <body>\r <center><h1>504 Gateway Time-out</h1></center>\r <hr><center>NSX LB</center>\r </body>\r </html>\r",
-  "total": "HTTP 504: <html>\r <head><title>504 Gateway Time-out</title></head>\r <body>\r <center><h1>504 Gateway Time-out</h1></center>\r <hr><center>NSX LB</center>\r </body>\r </html>\r",
-  "anual": "HTTP 429: {\"error\":{\"root_cause\":[{\"type\":\"es_rejected_execution_exception\",\"reason\":\"rejected execution of TimedRunnable{original=ActionRunnable#wrap[org.elasticsearch.s",
-  "temas": "HTTP 504: <html>\r <head><title>504 Gateway Time-out</title></head>\r <body>\r <center><h1>504 Gateway Time-out</h1></center>\r <hr><center>NSX LB</center>\r </body>\r </html>\r"
+  "orgaos": "HTTP 429: {\"error\":{\"root_cause\":[{\"type\":\"es_rejected_execution_exception\",\"reason\":\"rejected execution of TimedRunnable{original=ActionRunnable#wrap[org.elasticsearch.s",
+  "anual": "HTTP 504: <html>\r <head><title>504 Gateway Time-out</title></head>\r <body>\r <center><h1>504 Gateway Time-out</h1></center>\r <hr><center>NSX LB</center>\r </body>\r </html>\r"
  },
- "atualizado_em": "2026-12-02T02:58:28+00:00",
+ "atualizado_em": "2026-12-03T07:58:19+00:00",
  "totais_partes": {
   "formatos": 2704675,
-  "sistemas": 2704675
+  "sistemas": 2704675,
+  "classes": 2704675,
+  "temas": 10000
  },
- "parte_mais_antiga_em": ""
+ "parte_mais_antiga_em": "",
+ "temas": {
+  "cp-121": {
+   "total": 27433,
+   "por_assunto": {
+    "3370": 12563,
+    "3371": 184,
+    "3372": 14686
+   }
+  },
+  "cp-155": {
+   "total": 26241,
+   "por_assunto": {
+    "3416": 15312,
+    "3417": 10384,
+    "5564": 130,
+    "5565": 19,
+    "9675": 215,
+    "9676": 181
+   }
+  },
+  "cp-157": {
+   "total": 25202,
+   "por_assunto": {
+    "3419": 12286,
+    "5566": 11731,
+    "5567": 922,
+    "9678": 263
+   }
+  },
+  "ld-33": {
+   "total": 16893,
+   "por_assunto": {
+    "3608": 16729,
+    "9859": 164
+   }
+  }
+ }
 }

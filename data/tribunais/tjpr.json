@@ -4,13 +4,13 @@
  "nome": "Tribunal de Justiça do Paraná",
  "ramo": "Estadual",
  "partes_atualizadas_em": {
-  "graus": "2026-12-02T04:40:42+00:00",
-  "formatos": "2026-11-20T18:39:18+00:00",
+  "graus": "2026-12-03T08:57:05+00:00",
+  "formatos": "2026-12-03T08:58:21+00:00",
   "sistemas": "2026-11-20T18:39:58+00:00",
   "classes": "2026-11-20T18:40:36+00:00",
   "assuntos": "2026-11-20T18:42:04+00:00",
-  "orgaos": "2026-11-20T18:42:51+00:00",
-  "total": "2026-11-20T18:43:26+00:00",
+  "orgaos": "2026-12-03T09:24:40+00:00",
+  "total": "2026-12-03T09:34:13+00:00",
   "mensal": "2026-11-20T18:44:17+00:00"
  },
  "graus": [
@@ -273,19 +273,18 @@
   }
  ],
  "erros": {
-  "formatos": "HTTP 429: {\"error\":{\"root_cause\":[{\"type\":\"es_rejected_execution_exception\",\"reason\":\"rejected execution of TimedRunnable{original=ActionRunnable#wrap[org.elasticsearch.s",
-  "sistemas": "HTTP 429: {\"error\":{\"root_cause\":[],\"type\":\"search_phase_execution_exception\",\"reason\":\"\",\"phase\":\"fetch\",\"grouped\":true,\"failed_shards\":[],\"caused_by\":{\"type\":\"es_reject",
-  "classes": "orçamento de tempo esgotado",
-  "assuntos": "orçamento de tempo esgotado",
-  "orgaos": "orçamento de tempo esgotado",
-  "total": "orçamento de tempo esgotado",
-  "anual": "orçamento de tempo esgotado",
-  "mensal": "orçamento de tempo esgotado",
-  "temas": "orçamento de tempo esgotado"
+  "sistemas": "HTTP 429: {\"error\":{\"root_cause\":[{\"type\":\"es_rejected_execution_exception\",\"reason\":\"rejected execution of TimedRunnable{original=ActionRunnable#wrap[org.elasticsearch.s",
+  "classes": "HTTP 429: {\"error\":{\"root_cause\":[{\"type\":\"es_rejected_execution_exception\",\"reason\":\"rejected execution of TimedRunnable{original=ActionRunnable#wrap[org.elasticsearch.s",
+  "assuntos": "HTTP 429: {\"error\":{\"root_cause\":[],\"type\":\"search_phase_execution_exception\",\"reason\":\"\",\"phase\":\"fetch\",\"grouped\":true,\"failed_shards\":[],\"caused_by\":{\"type\":\"es_reject",
+  "anual": "HTTP 429: {\"error\":{\"root_cause\":[],\"type\":\"search_phase_execution_exception\",\"reason\":\"\",\"phase\":\"fetch\",\"grouped\":true,\"failed_shards\":[],\"caused_by\":{\"type\":\"es_reject",
+  "mensal": "HTTP 429: {\"error\":{\"root_cause\":[],\"type\":\"search_phase_execution_exception\",\"reason\":\"\",\"phase\":\"fetch\",\"grouped\":true,\"failed_shards\":[],\"caused_by\":{\"type\":\"es_reject",
+  "temas": "HTTP 504: <html>\r <head><title>504 Gateway Time-out</title></head>\r <body>\r <center><h1>504 Gateway Time-out</h1></center>\r <hr><center>NSX LB</center>\r </body>\r </html>\r"
  },
- "atualizado_em": "2026-12-02T04:40:42+00:00",
+ "atualizado_em": "2026-12-03T09:34:13+00:00",
  "totais_partes": {
-  "graus": 13292481
+  "graus": 13292481,
+  "formatos": 13292481,
+  "orgaos": 13292481
  },
  "parte_mais_antiga_em": ""
 }

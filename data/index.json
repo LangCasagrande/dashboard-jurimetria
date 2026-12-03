@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-02T04:48:02+00:00",
+ "gerado_em": "2026-12-03T09:56:22+00:00",
  "fonte": "API Pública do DataJud (CNJ)",
  "tribunais": [
   {
@@ -586,7 +586,7 @@
    "classe_principal": "Procedimento Comum Cível",
    "ultimo_mes": "2026-09",
    "ultimo_ano": null,
-   "atualizado_em": "2026-12-02T02:58:28+00:00",
+   "atualizado_em": "2026-12-03T07:58:19+00:00",
    "partes": [
     "assuntos",
     "classes",
@@ -595,6 +595,7 @@
     "mensal",
     "orgaos",
     "sistemas",
+    "temas",
     "total"
    ]
   },
@@ -630,9 +631,9 @@
    "total": 2340076,
    "pct_eletronico": 97.0,
    "classe_principal": "Procedimento Comum Cível",
-   "ultimo_mes": null,
+   "ultimo_mes": "2026-11",
    "ultimo_ano": 2026,
-   "atualizado_em": "2026-12-02T04:14:04+00:00",
+   "atualizado_em": "2026-12-03T08:49:52+00:00",
    "partes": [
     "anual",
     "assuntos",
@@ -642,6 +643,7 @@
     "mensal",
     "orgaos",
     "sistemas",
+    "temas",
     "total"
    ]
   },
@@ -655,7 +657,7 @@
    "classe_principal": "Procedimento do Juizado Especial Cível",
    "ultimo_mes": null,
    "ultimo_ano": null,
-   "atualizado_em": "2026-12-02T04:40:42+00:00",
+   "atualizado_em": "2026-12-03T09:34:13+00:00",
    "partes": [
     "assuntos",
     "classes",
