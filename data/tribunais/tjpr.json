@@ -5,13 +5,14 @@
  "ramo": "Estadual",
  "partes_atualizadas_em": {
   "graus": "2026-12-03T08:57:05+00:00",
-  "formatos": "2026-12-03T08:58:21+00:00",
-  "sistemas": "2026-11-20T18:39:58+00:00",
+  "formatos": "2026-12-04T08:23:23+00:00",
+  "sistemas": "2026-12-04T08:24:13+00:00",
   "classes": "2026-11-20T18:40:36+00:00",
-  "assuntos": "2026-11-20T18:42:04+00:00",
-  "orgaos": "2026-12-03T09:24:40+00:00",
-  "total": "2026-12-03T09:34:13+00:00",
-  "mensal": "2026-11-20T18:44:17+00:00"
+  "assuntos": "2026-12-04T08:36:23+00:00",
+  "orgaos": "2026-12-04T08:37:04+00:00",
+  "total": "2026-12-04T08:39:43+00:00",
+  "mensal": "2026-12-04T08:42:37+00:00",
+  "anual": "2026-12-04T08:41:05+00:00"
  },
  "graus": [
   {
@@ -236,55 +237,276 @@
  "total": 13292481,
  "mensal": [
   {
+   "mes": "2023-12",
+   "qtd": 94946
+  },
+  {
+   "mes": "2024-01",
+   "qtd": 79769
+  },
+  {
+   "mes": "2024-02",
+   "qtd": 103119
+  },
+  {
    "mes": "2024-03",
-   "qtd": 1
+   "qtd": 104402
   },
   {
    "mes": "2024-04",
-   "qtd": 3
+   "qtd": 115527
   },
   {
    "mes": "2024-05",
-   "qtd": 0
+   "qtd": 103276
   },
   {
    "mes": "2024-06",
-   "qtd": 1
+   "qtd": 103762
   },
   {
    "mes": "2024-07",
-   "qtd": 1
+   "qtd": 118069
   },
   {
    "mes": "2024-08",
-   "qtd": 1
+   "qtd": 112423
   },
   {
    "mes": "2024-09",
-   "qtd": 1
+   "qtd": 110325
   },
   {
    "mes": "2024-10",
-   "qtd": 0
+   "qtd": 119981
   },
   {
    "mes": "2024-11",
-   "qtd": 2
+   "qtd": 106072
+  },
+  {
+   "mes": "2024-12",
+   "qtd": 93044
+  },
+  {
+   "mes": "2025-01",
+   "qtd": 87613
+  },
+  {
+   "mes": "2025-02",
+   "qtd": 115116
+  },
+  {
+   "mes": "2025-03",
+   "qtd": 111249
+  },
+  {
+   "mes": "2025-04",
+   "qtd": 115001
+  },
+  {
+   "mes": "2025-05",
+   "qtd": 116350
+  },
+  {
+   "mes": "2025-06",
+   "qtd": 106308
+  },
+  {
+   "mes": "2025-07",
+   "qtd": 130114
+  },
+  {
+   "mes": "2025-08",
+   "qtd": 117607
+  },
+  {
+   "mes": "2025-09",
+   "qtd": 122052
+  },
+  {
+   "mes": "2025-10",
+   "qtd": 130072
+  },
+  {
+   "mes": "2025-11",
+   "qtd": 107055
+  },
+  {
+   "mes": "2025-12",
+   "qtd": 90183
+  },
+  {
+   "mes": "2026-01",
+   "qtd": 87867
+  },
+  {
+   "mes": "2026-02",
+   "qtd": 103511
+  },
+  {
+   "mes": "2026-03",
+   "qtd": 129942
+  },
+  {
+   "mes": "2026-04",
+   "qtd": 118342
+  },
+  {
+   "mes": "2026-05",
+   "qtd": 117410
+  },
+  {
+   "mes": "2026-06",
+   "qtd": 117492
+  },
+  {
+   "mes": "2026-07",
+   "qtd": 138513
+  },
+  {
+   "mes": "2026-08",
+   "qtd": 119761
+  },
+  {
+   "mes": "2026-09",
+   "qtd": 116029
+  },
+  {
+   "mes": "2026-10",
+   "qtd": 99287
+  },
+  {
+   "mes": "2026-11",
+   "qtd": 20
+  },
+  {
+   "mes": "2026-12",
+   "qtd": 0
   }
  ],
  "erros": {
-  "sistemas": "HTTP 429: {\"error\":{\"root_cause\":[{\"type\":\"es_rejected_execution_exception\",\"reason\":\"rejected execution of TimedRunnable{original=ActionRunnable#wrap[org.elasticsearch.s",
-  "classes": "HTTP 429: {\"error\":{\"root_cause\":[{\"type\":\"es_rejected_execution_exception\",\"reason\":\"rejected execution of TimedRunnable{original=ActionRunnable#wrap[org.elasticsearch.s",
-  "assuntos": "HTTP 429: {\"error\":{\"root_cause\":[],\"type\":\"search_phase_execution_exception\",\"reason\":\"\",\"phase\":\"fetch\",\"grouped\":true,\"failed_shards\":[],\"caused_by\":{\"type\":\"es_reject",
-  "anual": "HTTP 429: {\"error\":{\"root_cause\":[],\"type\":\"search_phase_execution_exception\",\"reason\":\"\",\"phase\":\"fetch\",\"grouped\":true,\"failed_shards\":[],\"caused_by\":{\"type\":\"es_reject",
-  "mensal": "HTTP 429: {\"error\":{\"root_cause\":[],\"type\":\"search_phase_execution_exception\",\"reason\":\"\",\"phase\":\"fetch\",\"grouped\":true,\"failed_shards\":[],\"caused_by\":{\"type\":\"es_reject",
-  "temas": "HTTP 504: <html>\r <head><title>504 Gateway Time-out</title></head>\r <body>\r <center><h1>504 Gateway Time-out</h1></center>\r <hr><center>NSX LB</center>\r </body>\r </html>\r"
+  "graus": "HTTP 429: {\"error\":{\"root_cause\":[{\"type\":\"es_rejected_execution_exception\",\"reason\":\"rejected execution of TimedRunnable{original=ActionRunnable#wrap[org.elasticsearch.s",
+  "classes": "HTTP 429: {\"error\":{\"root_cause\":[],\"type\":\"search_phase_execution_exception\",\"reason\":\"\",\"phase\":\"fetch\",\"grouped\":true,\"failed_shards\":[],\"caused_by\":{\"type\":\"es_reject",
+  "temas": "HTTP 429: {\"error\":{\"root_cause\":[{\"type\":\"es_rejected_execution_exception\",\"reason\":\"rejected execution of TimedRunnable{original=ActionRunnable#wrap[org.elasticsearch.s"
  },
- "atualizado_em": "2026-12-03T09:34:13+00:00",
+ "atualizado_em": "2026-12-04T08:42:37+00:00",
  "totais_partes": {
   "graus": 13292481,
   "formatos": 13292481,
-  "orgaos": 13292481
+  "orgaos": 13292481,
+  "sistemas": 13292481,
+  "assuntos": 13292481
  },
- "parte_mais_antiga_em": ""
+ "parte_mais_antiga_em": "",
+ "anual": [
+  {
+   "ano": "2000",
+   "qtd": 24573
+  },
+  {
+   "ano": "2001",
+   "qtd": 36497
+  },
+  {
+   "ano": "2002",
+   "qtd": 29064
+  },
+  {
+   "ano": "2003",
+   "qtd": 40152
+  },
+  {
+   "ano": "2004",
+   "qtd": 47229
+  },
+  {
+   "ano": "2005",
+   "qtd": 52117
+  },
+  {
+   "ano": "2006",
+   "qtd": 62857
+  },
+  {
+   "ano": "2007",
+   "qtd": 80325
+  },
+  {
+   "ano": "2008",
+   "qtd": 89434
+  },
+  {
+   "ano": "2009",
+   "qtd": 140829
+  },
+  {
+   "ano": "2010",
+   "qtd": 168432
+  },
+  {
+   "ano": "2011",
+   "qtd": 178457
+  },
+  {
+   "ano": "2012",
+   "qtd": 178376
+  },
+  {
+   "ano": "2013",
+   "qtd": 266874
+  },
+  {
+   "ano": "2014",
+   "qtd": 299518
+  },
+  {
+   "ano": "2015",
+   "qtd": 396072
+  },
+  {
+   "ano": "2016",
+   "qtd": 408804
+  },
+  {
+   "ano": "2017",
+   "qtd": 533668
+  },
+  {
+   "ano": "2018",
+   "qtd": 623504
+  },
+  {
+   "ano": "2019",
+   "qtd": 1009569
+  },
+  {
+   "ano": "2020",
+   "qtd": 1157823
+  },
+  {
+   "ano": "2021",
+   "qtd": 1120678
+  },
+  {
+   "ano": "2022",
+   "qtd": 1180796
+  },
+  {
+   "ano": "2023",
+   "qtd": 1247481
+  },
+  {
+   "ano": "2024",
+   "qtd": 1269769
+  },
+  {
+   "ano": "2025",
+   "qtd": 1348720
+  },
+  {
+   "ano": "2026",
+   "qtd": 1148174
+  }
+ ]
 }

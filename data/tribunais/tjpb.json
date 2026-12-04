@@ -5,14 +5,15 @@
  "ramo": "Estadual",
  "partes_atualizadas_em": {
   "graus": "2026-11-20T18:10:21+00:00",
-  "formatos": "2026-12-03T06:51:35+00:00",
-  "sistemas": "2026-12-02T01:53:58+00:00",
+  "formatos": "2026-12-04T07:29:54+00:00",
+  "sistemas": "2026-12-04T07:31:10+00:00",
   "classes": "2026-12-03T07:10:38+00:00",
-  "assuntos": "2026-11-20T18:13:30+00:00",
-  "orgaos": "2026-11-20T18:16:26+00:00",
-  "total": "2026-12-03T07:34:43+00:00",
+  "assuntos": "2026-12-04T07:41:31+00:00",
+  "orgaos": "2026-12-04T07:52:06+00:00",
+  "total": "2026-12-04T07:53:25+00:00",
   "mensal": "2026-12-03T07:48:46+00:00",
-  "temas": "2026-12-03T07:58:19+00:00"
+  "temas": "2026-12-03T07:58:19+00:00",
+  "anual": "2026-12-04T07:54:05+00:00"
  },
  "graus": [
   {
@@ -387,19 +388,20 @@
  ],
  "erros": {
   "graus": "resposta parcial: 1 de 2 shards falharam",
-  "sistemas": "HTTP 504: <html>\r <head><title>504 Gateway Time-out</title></head>\r <body>\r <center><h1>504 Gateway Time-out</h1></center>\r <hr><center>NSX LB</center>\r </body>\r </html>\r",
-  "assuntos": "HTTP 429: {\"error\":{\"root_cause\":[],\"type\":\"search_phase_execution_exception\",\"reason\":\"\",\"phase\":\"fetch\",\"grouped\":true,\"failed_shards\":[],\"caused_by\":{\"type\":\"es_reject",
-  "orgaos": "HTTP 429: {\"error\":{\"root_cause\":[{\"type\":\"es_rejected_execution_exception\",\"reason\":\"rejected execution of TimedRunnable{original=ActionRunnable#wrap[org.elasticsearch.s",
-  "anual": "HTTP 504: <html>\r <head><title>504 Gateway Time-out</title></head>\r <body>\r <center><h1>504 Gateway Time-out</h1></center>\r <hr><center>NSX LB</center>\r </body>\r </html>\r"
+  "classes": "HTTP 429: {\"error\":{\"root_cause\":[{\"type\":\"es_rejected_execution_exception\",\"reason\":\"rejected execution of TimedRunnable{original=ActionRunnable#wrap[org.elasticsearch.s",
+  "mensal": "HTTP 429: {\"error\":{\"root_cause\":[],\"type\":\"search_phase_execution_exception\",\"reason\":\"\",\"phase\":\"fetch\",\"grouped\":true,\"failed_shards\":[],\"caused_by\":{\"type\":\"es_reject",
+  "temas": "resposta parcial: 1 de 2 shards falharam"
  },
- "atualizado_em": "2026-12-03T07:58:19+00:00",
+ "atualizado_em": "2026-12-04T07:54:05+00:00",
  "totais_partes": {
   "formatos": 2704675,
   "sistemas": 2704675,
   "classes": 2704675,
-  "temas": 10000
+  "temas": 10000,
+  "assuntos": 2704675,
+  "orgaos": 2704675
  },
- "parte_mais_antiga_em": "",
+ "parte_mais_antiga_em": "2026-11-20T18:10:21+00:00",
  "temas": {
   "cp-121": {
    "total": 27433,
@@ -436,5 +438,115 @@
     "9859": 164
    }
   }
- }
+ },
+ "anual": [
+  {
+   "ano": "2000",
+   "qtd": 2031
+  },
+  {
+   "ano": "2001",
+   "qtd": 1902
+  },
+  {
+   "ano": "2002",
+   "qtd": 1966
+  },
+  {
+   "ano": "2003",
+   "qtd": 3423
+  },
+  {
+   "ano": "2004",
+   "qtd": 4207
+  },
+  {
+   "ano": "2005",
+   "qtd": 4893
+  },
+  {
+   "ano": "2006",
+   "qtd": 5085
+  },
+  {
+   "ano": "2007",
+   "qtd": 8532
+  },
+  {
+   "ano": "2008",
+   "qtd": 7515
+  },
+  {
+   "ano": "2009",
+   "qtd": 9867
+  },
+  {
+   "ano": "2010",
+   "qtd": 12298
+  },
+  {
+   "ano": "2011",
+   "qtd": 17402
+  },
+  {
+   "ano": "2012",
+   "qtd": 23662
+  },
+  {
+   "ano": "2013",
+   "qtd": 29793
+  },
+  {
+   "ano": "2014",
+   "qtd": 36188
+  },
+  {
+   "ano": "2015",
+   "qtd": 47457
+  },
+  {
+   "ano": "2016",
+   "qtd": 67638
+  },
+  {
+   "ano": "2017",
+   "qtd": 99039
+  },
+  {
+   "ano": "2018",
+   "qtd": 123645
+  },
+  {
+   "ano": "2019",
+   "qtd": 179235
+  },
+  {
+   "ano": "2020",
+   "qtd": 217731
+  },
+  {
+   "ano": "2021",
+   "qtd": 248359
+  },
+  {
+   "ano": "2022",
+   "qtd": 264327
+  },
+  {
+   "ano": "2023",
+   "qtd": 312826
+  },
+  {
+   "ano": "2024",
+   "qtd": 358147
+  },
+  {
+   "ano": "2025",
+   "qtd": 359858
+  },
+  {
+   "ano": "2026",
+   "qtd": 250073
+  }
+ ]
 }

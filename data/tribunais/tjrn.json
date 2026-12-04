@@ -4,31 +4,31 @@
  "nome": "Tribunal de Justiça do Rio Grande do Norte",
  "ramo": "Estadual",
  "partes_atualizadas_em": {
-  "graus": "2026-11-20T18:59:53+00:00",
-  "formatos": "2026-11-20T19:00:26+00:00",
-  "sistemas": "2026-11-20T19:03:57+00:00",
-  "classes": "2026-11-20T19:07:53+00:00",
+  "graus": "2026-12-04T10:37:07+00:00",
+  "formatos": "2026-12-04T10:42:40+00:00",
+  "sistemas": "2026-12-04T10:43:38+00:00",
+  "classes": "2026-12-04T10:54:20+00:00",
   "assuntos": "2026-11-20T19:08:20+00:00",
   "orgaos": "2026-11-20T19:11:50+00:00",
-  "total": "2026-11-20T19:12:44+00:00",
+  "total": "2026-12-04T11:03:15+00:00",
   "mensal": "2026-11-20T19:13:28+00:00"
  },
  "graus": [
   {
    "nome": "G1",
-   "qtd": 655615
+   "qtd": 1310961
   },
   {
    "nome": "JE",
-   "qtd": 488302
+   "qtd": 977888
   },
   {
    "nome": "G2",
-   "qtd": 168562
+   "qtd": 336551
   },
   {
    "nome": "TR",
-   "qtd": 106058
+   "qtd": 211917
   }
  ],
  "formatos": [
@@ -276,6 +276,19 @@
    "qtd": 1
   }
  ],
- "erros": {},
- "atualizado_em": "2026-11-20T19:13:28+00:00"
+ "erros": {
+  "assuntos": "HTTP 429: {\"error\":{\"root_cause\":[{\"type\":\"es_rejected_execution_exception\",\"reason\":\"rejected execution of TimedRunnable{original=ActionRunnable#wrap[org.elasticsearch.s",
+  "orgaos": "HTTP 429: {\"error\":{\"root_cause\":[],\"type\":\"search_phase_execution_exception\",\"reason\":\"\",\"phase\":\"fetch\",\"grouped\":true,\"failed_shards\":[],\"caused_by\":{\"type\":\"es_reject",
+  "anual": "orçamento de tempo esgotado",
+  "mensal": "orçamento de tempo esgotado",
+  "temas": "orçamento de tempo esgotado"
+ },
+ "atualizado_em": "2026-12-04T11:03:15+00:00",
+ "totais_partes": {
+  "graus": 2837317,
+  "formatos": 2837317,
+  "sistemas": 2837317,
+  "classes": 2837317
+ },
+ "parte_mais_antiga_em": ""
 }
