@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-04T11:03:15+00:00",
+ "gerado_em": "2026-12-05T19:20:27+00:00",
  "fonte": "API Pública do DataJud (CNJ)",
  "temas": {
   "cp-121": {
@@ -179,6 +179,32 @@
       "3372": 17851
      },
      "coletado_em": "2026-11-26T15:34:30+00:00"
+    },
+    {
+     "alias": "tjrn",
+     "sigla": "TJRN",
+     "nome": "Tribunal de Justiça do Rio Grande do Norte",
+     "ramo": "Estadual",
+     "total": 25853,
+     "por_assunto": {
+      "3370": 15337,
+      "3371": 152,
+      "3372": 10570
+     },
+     "coletado_em": "2026-12-05T18:09:54+00:00"
+    },
+    {
+     "alias": "tjro",
+     "sigla": "TJRO",
+     "nome": "Tribunal de Justiça de Rondônia",
+     "ramo": "Estadual",
+     "total": 18488,
+     "por_assunto": {
+      "3370": 5897,
+      "3371": 420,
+      "3372": 12308
+     },
+     "coletado_em": "2026-12-05T19:03:16+00:00"
     },
     {
      "alias": "tjpi",
@@ -508,6 +534,22 @@
      "coletado_em": "2026-11-26T19:27:08+00:00"
     },
     {
+     "alias": "tjro",
+     "sigla": "TJRO",
+     "nome": "Tribunal de Justiça de Rondônia",
+     "ramo": "Estadual",
+     "total": 31409,
+     "por_assunto": {
+      "3416": 20647,
+      "3417": 10625,
+      "5564": 107,
+      "5565": 45,
+      "9675": 308,
+      "9676": 107
+     },
+     "coletado_em": "2026-12-05T19:03:16+00:00"
+    },
+    {
      "alias": "tjma",
      "sigla": "TJMA",
      "nome": "Tribunal de Justiça do Maranhão",
@@ -570,6 +612,22 @@
       "9676": 399
      },
      "coletado_em": "2026-11-26T15:17:13+00:00"
+    },
+    {
+     "alias": "tjrn",
+     "sigla": "TJRN",
+     "nome": "Tribunal de Justiça do Rio Grande do Norte",
+     "ramo": "Estadual",
+     "total": 20007,
+     "por_assunto": {
+      "3416": 12718,
+      "3417": 7915,
+      "5564": 84,
+      "5565": 28,
+      "9675": 17,
+      "9676": 14
+     },
+     "coletado_em": "2026-12-05T18:09:54+00:00"
     },
     {
      "alias": "tjap",
@@ -911,7 +969,7 @@
       "5567": 878,
       "9678": 51
      },
-     "coletado_em": "2026-11-24T18:44:15+00:00"
+     "coletado_em": "2026-12-05T18:09:54+00:00"
     },
     {
      "alias": "tjro",
@@ -925,7 +983,7 @@
       "5567": 839,
       "9678": 165
      },
-     "coletado_em": "2026-11-24T18:45:08+00:00"
+     "coletado_em": "2026-12-05T19:03:16+00:00"
     },
     {
      "alias": "tjal",
@@ -1646,6 +1704,18 @@
      "coletado_em": "2026-11-26T15:34:30+00:00"
     },
     {
+     "alias": "tjro",
+     "sigla": "TJRO",
+     "nome": "Tribunal de Justiça de Rondônia",
+     "ramo": "Estadual",
+     "total": 22875,
+     "por_assunto": {
+      "3608": 22701,
+      "9859": 213
+     },
+     "coletado_em": "2026-12-05T19:03:16+00:00"
+    },
+    {
      "alias": "tjma",
      "sigla": "TJMA",
      "nome": "Tribunal de Justiça do Maranhão",
@@ -1668,6 +1738,18 @@
       "9859": 1624
      },
      "coletado_em": "2026-11-26T15:17:13+00:00"
+    },
+    {
+     "alias": "tjrn",
+     "sigla": "TJRN",
+     "nome": "Tribunal de Justiça do Rio Grande do Norte",
+     "ramo": "Estadual",
+     "total": 16929,
+     "por_assunto": {
+      "3608": 16899,
+      "9859": 32
+     },
+     "coletado_em": "2026-12-05T18:09:54+00:00"
     },
     {
      "alias": "tjpb",

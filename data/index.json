@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-04T11:03:15+00:00",
+ "gerado_em": "2026-12-05T19:20:27+00:00",
  "fonte": "API Pública do DataJud (CNJ)",
  "tribunais": [
   {
@@ -515,9 +515,10 @@
    "pct_eletronico": 99.1,
    "classe_principal": "Execução Fiscal",
    "ultimo_mes": null,
-   "ultimo_ano": null,
-   "atualizado_em": "2026-12-04T06:45:58+00:00",
+   "ultimo_ano": 2026,
+   "atualizado_em": "2026-12-05T14:53:53+00:00",
    "partes": [
+    "anual",
     "assuntos",
     "classes",
     "formatos",
@@ -658,7 +659,7 @@
    "classe_principal": "Procedimento do Juizado Especial Cível",
    "ultimo_mes": "2026-10",
    "ultimo_ano": 2026,
-   "atualizado_em": "2026-12-04T08:42:37+00:00",
+   "atualizado_em": "2026-12-05T15:45:06+00:00",
    "partes": [
     "anual",
     "assuntos",
@@ -681,7 +682,7 @@
    "classe_principal": "Execução Fiscal",
    "ultimo_mes": "2025-03",
    "ultimo_ano": null,
-   "atualizado_em": "2026-11-20T18:56:13+00:00",
+   "atualizado_em": "2026-12-05T17:00:51+00:00",
    "partes": [
     "assuntos",
     "classes",
@@ -701,10 +702,11 @@
    "total": 2837317,
    "pct_eletronico": 98.2,
    "classe_principal": "Procedimento do Juizado Especial Cível",
-   "ultimo_mes": null,
-   "ultimo_ano": null,
-   "atualizado_em": "2026-12-04T11:03:15+00:00",
+   "ultimo_mes": "2026-11",
+   "ultimo_ano": 2026,
+   "atualizado_em": "2026-12-05T18:09:54+00:00",
    "partes": [
+    "anual",
     "assuntos",
     "classes",
     "formatos",
@@ -712,6 +714,7 @@
     "mensal",
     "orgaos",
     "sistemas",
+    "temas",
     "total"
    ]
   },
@@ -723,16 +726,19 @@
    "total": 2407997,
    "pct_eletronico": 98.3,
    "classe_principal": "Cumprimento de sentença",
-   "ultimo_mes": null,
-   "ultimo_ano": null,
-   "atualizado_em": "2026-11-20T19:19:10+00:00",
+   "ultimo_mes": "2026-11",
+   "ultimo_ano": 2026,
+   "atualizado_em": "2026-12-05T19:03:16+00:00",
    "partes": [
+    "anual",
     "assuntos",
     "classes",
     "formatos",
     "graus",
+    "mensal",
     "orgaos",
     "sistemas",
+    "temas",
     "total"
    ]
   },
@@ -746,7 +752,7 @@
    "classe_principal": "Cumprimento de sentença",
    "ultimo_mes": null,
    "ultimo_ano": null,
-   "atualizado_em": "2026-11-21T13:46:25+00:00",
+   "atualizado_em": "2026-12-05T19:19:26+00:00",
    "partes": [
     "assuntos",
     "classes",

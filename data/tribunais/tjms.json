@@ -4,14 +4,15 @@
  "nome": "Tribunal de Justiça de Mato Grosso do Sul",
  "ramo": "Estadual",
  "partes_atualizadas_em": {
-  "graus": "2026-12-04T05:44:17+00:00",
+  "graus": "2026-12-05T14:10:24+00:00",
   "formatos": "2026-11-20T17:27:25+00:00",
   "sistemas": "2026-11-28T16:06:56+00:00",
-  "classes": "2026-11-29T15:28:39+00:00",
+  "classes": "2026-12-05T14:32:10+00:00",
   "assuntos": "2026-11-20T17:32:28+00:00",
-  "orgaos": "2026-11-20T17:33:44+00:00",
-  "total": "2026-12-04T06:45:58+00:00",
-  "mensal": "2026-11-20T17:45:09+00:00"
+  "orgaos": "2026-12-05T14:53:02+00:00",
+  "total": "2026-12-05T14:53:28+00:00",
+  "mensal": "2026-11-20T17:45:09+00:00",
+  "anual": "2026-12-05T14:53:53+00:00"
  },
  "graus": [
   {
@@ -178,82 +179,190 @@
  "orgaos": [
   {
    "nome": "Vara de Campo Grande - Execução Fiscal",
-   "qtd": 32235
+   "qtd": 322622
   },
   {
    "nome": "Vara Única",
-   "qtd": 22107
+   "qtd": 219457
   },
   {
    "nome": "1ª Vara",
-   "qtd": 21162
+   "qtd": 210006
   },
   {
    "nome": "Juizado Especial Adjunto",
-   "qtd": 20713
+   "qtd": 207441
   },
   {
    "nome": "2ª Vara",
-   "qtd": 17264
+   "qtd": 173529
   },
   {
    "nome": "2ª Vara Cível",
-   "qtd": 13337
+   "qtd": 134350
   },
   {
    "nome": "Vara do Interior - Execução Fiscal",
-   "qtd": 10835
+   "qtd": 107281
   },
   {
    "nome": "1ª Vara Cível",
-   "qtd": 10517
+   "qtd": 105236
   },
   {
    "nome": "3ª Vara Cível",
-   "qtd": 7333
+   "qtd": 73379
   },
   {
    "nome": "1ª Vara do Juizado Especial Cível e Criminal",
-   "qtd": 7142
+   "qtd": 70890
   },
   {
    "nome": "Juizado Especial Adjunto Cível",
-   "qtd": 7003
+   "qtd": 70242
   },
   {
    "nome": "2ª Vara do Juizado Especial Cível e Criminal",
-   "qtd": 6810
+   "qtd": 67741
   },
   {
    "nome": "2ª Vara Criminal",
-   "qtd": 5577
+   "qtd": 55312
   },
   {
    "nome": "Vara Criminal",
-   "qtd": 5100
+   "qtd": 51452
   },
   {
    "nome": "1ª Vara Criminal",
-   "qtd": 5004
+   "qtd": 51105
   }
  ],
  "total": 3654241,
  "mensal": [],
  "erros": {
-  "formatos": "HTTP 504: <html>\r <head><title>504 Gateway Time-out</title></head>\r <body>\r <center><h1>504 Gateway Time-out</h1></center>\r <hr><center>NSX LB</center>\r </body>\r </html>\r",
-  "sistemas": "HTTP 429: {\"error\":{\"root_cause\":[{\"type\":\"es_rejected_execution_exception\",\"reason\":\"rejected execution of TimedRunnable{original=ActionRunnable#wrap[org.elasticsearch.s",
-  "classes": "HTTP 429: {\"error\":{\"root_cause\":[{\"type\":\"es_rejected_execution_exception\",\"reason\":\"rejected execution of TimedRunnable{original=ActionRunnable#wrap[org.elasticsearch.s",
+  "formatos": "resposta parcial: 4 de 10 shards falharam",
+  "sistemas": "resposta parcial: 5 de 10 shards falharam",
   "assuntos": "HTTP 429: {\"error\":{\"root_cause\":[],\"type\":\"search_phase_execution_exception\",\"reason\":\"\",\"phase\":\"fetch\",\"grouped\":true,\"failed_shards\":[],\"caused_by\":{\"type\":\"es_reject",
-  "orgaos": "HTTP 429: {\"error\":{\"root_cause\":[{\"type\":\"es_rejected_execution_exception\",\"reason\":\"rejected execution of TimedRunnable{original=ActionRunnable#wrap[org.elasticsearch.s",
-  "anual": "HTTP 504: <html>\r <head><title>504 Gateway Time-out</title></head>\r <body>\r <center><h1>504 Gateway Time-out</h1></center>\r <hr><center>NSX LB</center>\r </body>\r </html>\r",
   "mensal": "HTTP 429: {\"error\":{\"root_cause\":[{\"type\":\"es_rejected_execution_exception\",\"reason\":\"rejected execution of TimedRunnable{original=ActionRunnable#wrap[org.elasticsearch.s",
-  "temas": "HTTP 429: {\"error\":{\"root_cause\":[{\"type\":\"es_rejected_execution_exception\",\"reason\":\"rejected execution of TimedRunnable{original=ActionRunnable#wrap[org.elasticsearch.s"
+  "temas": "HTTP 504: <html>\r <head><title>504 Gateway Time-out</title></head>\r <body>\r <center><h1>504 Gateway Time-out</h1></center>\r <hr><center>NSX LB</center>\r </body>\r </html>\r"
  },
- "atualizado_em": "2026-12-04T06:45:58+00:00",
+ "atualizado_em": "2026-12-05T14:53:53+00:00",
  "totais_partes": {
   "graus": 3654241,
   "classes": 3654241,
-  "sistemas": 3654241
+  "sistemas": 3654241,
+  "orgaos": 3654241
  },
- "parte_mais_antiga_em": ""
+ "parte_mais_antiga_em": "",
+ "anual": [
+  {
+   "ano": "2000",
+   "qtd": 5503
+  },
+  {
+   "ano": "2001",
+   "qtd": 9273
+  },
+  {
+   "ano": "2002",
+   "qtd": 11243
+  },
+  {
+   "ano": "2003",
+   "qtd": 17878
+  },
+  {
+   "ano": "2004",
+   "qtd": 18348
+  },
+  {
+   "ano": "2005",
+   "qtd": 33102
+  },
+  {
+   "ano": "2006",
+   "qtd": 9924
+  },
+  {
+   "ano": "2007",
+   "qtd": 14386
+  },
+  {
+   "ano": "2008",
+   "qtd": 32712
+  },
+  {
+   "ano": "2009",
+   "qtd": 20605
+  },
+  {
+   "ano": "2010",
+   "qtd": 26332
+  },
+  {
+   "ano": "2011",
+   "qtd": 37617
+  },
+  {
+   "ano": "2012",
+   "qtd": 34114
+  },
+  {
+   "ano": "2013",
+   "qtd": 37402
+  },
+  {
+   "ano": "2014",
+   "qtd": 43753
+  },
+  {
+   "ano": "2015",
+   "qtd": 73476
+  },
+  {
+   "ano": "2016",
+   "qtd": 76491
+  },
+  {
+   "ano": "2017",
+   "qtd": 96169
+  },
+  {
+   "ano": "2018",
+   "qtd": 126089
+  },
+  {
+   "ano": "2019",
+   "qtd": 248726
+  },
+  {
+   "ano": "2020",
+   "qtd": 385922
+  },
+  {
+   "ano": "2021",
+   "qtd": 372640
+  },
+  {
+   "ano": "2022",
+   "qtd": 421550
+  },
+  {
+   "ano": "2023",
+   "qtd": 368030
+  },
+  {
+   "ano": "2024",
+   "qtd": 373054
+  },
+  {
+   "ano": "2025",
+   "qtd": 408022
+  },
+  {
+   "ano": "2026",
+   "qtd": 322500
+  }
+ ]
 }

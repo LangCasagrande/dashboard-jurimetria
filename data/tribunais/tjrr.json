@@ -4,10 +4,10 @@
  "nome": "Tribunal de Justiça de Roraima",
  "ramo": "Estadual",
  "partes_atualizadas_em": {
-  "graus": "2026-11-21T13:23:56+00:00",
-  "formatos": "2026-11-21T13:29:17+00:00",
-  "sistemas": "2026-11-21T13:30:05+00:00",
-  "classes": "2026-11-21T13:30:56+00:00",
+  "graus": "2026-12-05T19:05:21+00:00",
+  "formatos": "2026-12-05T19:14:58+00:00",
+  "sistemas": "2026-12-05T19:16:42+00:00",
+  "classes": "2026-12-05T19:19:26+00:00",
   "assuntos": "2026-11-21T13:33:13+00:00",
   "total": "2026-11-21T13:44:29+00:00",
   "mensal": "2026-11-21T13:46:25+00:00"
@@ -177,7 +177,19 @@
  "total": 388531,
  "mensal": [],
  "erros": {
-  "orgaos": "HTTP 429: {\"error\":{\"root_cause\":[],\"type\":\"search_phase_execution_exception\",\"reason\":\"\",\"phase\":\"fetch\",\"grouped\":true,\"failed_shards\":[],\"caused_by\":{\"type\":\"es_reject"
+  "assuntos": "HTTP 504: <html>\r <head><title>504 Gateway Time-out</title></head>\r <body>\r <center><h1>504 Gateway Time-out</h1></center>\r <hr><center>NSX LB</center>\r </body>\r </html>\r",
+  "orgaos": "orçamento de tempo esgotado",
+  "total": "orçamento de tempo esgotado",
+  "anual": "orçamento de tempo esgotado",
+  "mensal": "orçamento de tempo esgotado",
+  "temas": "orçamento de tempo esgotado"
  },
- "atualizado_em": "2026-11-21T13:46:25+00:00"
+ "atualizado_em": "2026-12-05T19:19:26+00:00",
+ "totais_partes": {
+  "graus": 388531,
+  "formatos": 388531,
+  "sistemas": 388531,
+  "classes": 388531
+ },
+ "parte_mais_antiga_em": ""
 }
