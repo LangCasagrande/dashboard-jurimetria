@@ -4,31 +4,33 @@
  "nome": "Tribunal de Justiça de Sergipe",
  "ramo": "Estadual",
  "partes_atualizadas_em": {
-  "graus": "2026-11-21T14:16:12+00:00",
-  "formatos": "2026-11-21T14:16:52+00:00",
-  "sistemas": "2026-11-21T14:17:40+00:00",
-  "classes": "2026-11-21T14:20:11+00:00",
-  "assuntos": "2026-11-21T14:20:52+00:00",
-  "orgaos": "2026-11-21T14:21:53+00:00",
-  "total": "2026-11-21T14:22:24+00:00",
-  "mensal": "2026-11-21T14:22:56+00:00"
+  "graus": "2026-12-06T17:44:24+00:00",
+  "formatos": "2026-12-06T17:45:07+00:00",
+  "sistemas": "2026-12-06T17:47:02+00:00",
+  "classes": "2026-12-06T17:47:54+00:00",
+  "assuntos": "2026-12-06T17:48:50+00:00",
+  "orgaos": "2026-12-06T17:53:48+00:00",
+  "total": "2026-12-06T17:57:24+00:00",
+  "mensal": "2026-12-06T17:58:27+00:00",
+  "anual": "2026-12-06T17:58:00+00:00",
+  "temas": "2026-12-06T17:59:44+00:00"
  },
  "graus": [
   {
    "nome": "G1",
-   "qtd": 992634
+   "qtd": 1985523
   },
   {
    "nome": "JE",
-   "qtd": 341200
+   "qtd": 682388
   },
   {
    "nome": "G2",
-   "qtd": 179567
+   "qtd": 360136
   },
   {
    "nome": "TR",
-   "qtd": 167477
+   "qtd": 334820
   }
  ],
  "formatos": [
@@ -178,67 +180,373 @@
  "orgaos": [
   {
    "nome": "0 GABINETE 2 DA 1ª TURMA RECURSAL DO ESTADO DE SERGIPE",
-   "qtd": 73345
+   "qtd": 146287
   },
   {
    "nome": "1 JUIZADO ESPECIAL DA FAZENDA PÚBLICA",
-   "qtd": 27209
+   "qtd": 54218
   },
   {
    "nome": "JUIZADO ESPECIAL CÍVEL E CRIMINAL DE LAGARTO",
-   "qtd": 22072
+   "qtd": 44276
   },
   {
    "nome": "CENTRO JUDICIÁRIO DE SOLUÇÃO DE CONFLITOS E CIDADANIA",
-   "qtd": 21463
+   "qtd": 42863
   },
   {
    "nome": "22 ª VARA CÍVEL DE ARACAJU",
-   "qtd": 20786
+   "qtd": 41620
   },
   {
    "nome": "0 GABINETE 1 DA 2ª TURMA RECURSAL DO ESTADO DE SERGIPE",
-   "qtd": 20483
+   "qtd": 40745
   },
   {
    "nome": "20 ª VARA CÍVEL DE ARACAJU",
-   "qtd": 20406
+   "qtd": 40698
   },
   {
    "nome": "7 º JUIZADO ESPECIAL CÍVEL DE ARACAJU",
-   "qtd": 20397
+   "qtd": 40542
   },
   {
    "nome": "2 º JUIZADO ESPECIAL CIVEL DE ARACAJU",
-   "qtd": 20191
+   "qtd": 40442
   },
   {
    "nome": "4 º JUIZADO ESPECIAL CIVEL DE ARACAJU",
-   "qtd": 19807
-  },
-  {
-   "nome": "JUIZADO ESPECIAL CÍVEL E CRIMINAL DE ITABAIANA",
-   "qtd": 19486
+   "qtd": 39621
   },
   {
    "nome": "1 º JUIZADO ESPECIAL CÍVEL E CRIMINAL DE SOCORRO",
-   "qtd": 19454
+   "qtd": 39038
+  },
+  {
+   "nome": "JUIZADO ESPECIAL CÍVEL E CRIMINAL DE ITABAIANA",
+   "qtd": 38976
   },
   {
    "nome": "5 º JUIZADO ESPECIAL CIVEL DE ARACAJU",
-   "qtd": 19069
+   "qtd": 38094
   },
   {
    "nome": "2 º JUIZADO ESPECIAL CÍVEL E CRIMINAL DE SOCORRO",
-   "qtd": 18845
+   "qtd": 37665
   },
   {
    "nome": "3 º JUIZADO ESPECIAL CIVEL DE ARACAJU",
-   "qtd": 18632
+   "qtd": 37207
   }
  ],
  "total": 3362867,
- "mensal": [],
+ "mensal": [
+  {
+   "mes": "2023-12",
+   "qtd": 16940
+  },
+  {
+   "mes": "2024-01",
+   "qtd": 23564
+  },
+  {
+   "mes": "2024-02",
+   "qtd": 24011
+  },
+  {
+   "mes": "2024-03",
+   "qtd": 25502
+  },
+  {
+   "mes": "2024-04",
+   "qtd": 28152
+  },
+  {
+   "mes": "2024-05",
+   "qtd": 26657
+  },
+  {
+   "mes": "2024-06",
+   "qtd": 24328
+  },
+  {
+   "mes": "2024-07",
+   "qtd": 28609
+  },
+  {
+   "mes": "2024-08",
+   "qtd": 28330
+  },
+  {
+   "mes": "2024-09",
+   "qtd": 27026
+  },
+  {
+   "mes": "2024-10",
+   "qtd": 29105
+  },
+  {
+   "mes": "2024-11",
+   "qtd": 25501
+  },
+  {
+   "mes": "2024-12",
+   "qtd": 19481
+  },
+  {
+   "mes": "2025-01",
+   "qtd": 24058
+  },
+  {
+   "mes": "2025-02",
+   "qtd": 27462
+  },
+  {
+   "mes": "2025-03",
+   "qtd": 25536
+  },
+  {
+   "mes": "2025-04",
+   "qtd": 28428
+  },
+  {
+   "mes": "2025-05",
+   "qtd": 30189
+  },
+  {
+   "mes": "2025-06",
+   "qtd": 25422
+  },
+  {
+   "mes": "2025-07",
+   "qtd": 30557
+  },
+  {
+   "mes": "2025-08",
+   "qtd": 28869
+  },
+  {
+   "mes": "2025-09",
+   "qtd": 30641
+  },
+  {
+   "mes": "2025-10",
+   "qtd": 31000
+  },
+  {
+   "mes": "2025-11",
+   "qtd": 26288
+  },
+  {
+   "mes": "2025-12",
+   "qtd": 21779
+  },
+  {
+   "mes": "2026-01",
+   "qtd": 25927
+  },
+  {
+   "mes": "2026-02",
+   "qtd": 25824
+  },
+  {
+   "mes": "2026-03",
+   "qtd": 30784
+  },
+  {
+   "mes": "2026-04",
+   "qtd": 27980
+  },
+  {
+   "mes": "2026-05",
+   "qtd": 29243
+  },
+  {
+   "mes": "2026-06",
+   "qtd": 26476
+  },
+  {
+   "mes": "2026-07",
+   "qtd": 32329
+  },
+  {
+   "mes": "2026-08",
+   "qtd": 20571
+  },
+  {
+   "mes": "2026-09",
+   "qtd": 18816
+  },
+  {
+   "mes": "2026-10",
+   "qtd": 245
+  },
+  {
+   "mes": "2026-11",
+   "qtd": 0
+  },
+  {
+   "mes": "2026-12",
+   "qtd": 0
+  }
+ ],
  "erros": {},
- "atualizado_em": "2026-11-21T14:22:56+00:00"
+ "atualizado_em": "2026-12-06T17:59:44+00:00",
+ "totais_partes": {
+  "graus": 3362867,
+  "formatos": 3362867,
+  "sistemas": 3362867,
+  "classes": 3362867,
+  "assuntos": 3362867,
+  "orgaos": 3362867,
+  "temas": 10000
+ },
+ "anual": [
+  {
+   "ano": "2000",
+   "qtd": 1510
+  },
+  {
+   "ano": "2001",
+   "qtd": 2037
+  },
+  {
+   "ano": "2002",
+   "qtd": 2195
+  },
+  {
+   "ano": "2003",
+   "qtd": 2892
+  },
+  {
+   "ano": "2004",
+   "qtd": 3111
+  },
+  {
+   "ano": "2005",
+   "qtd": 4263
+  },
+  {
+   "ano": "2006",
+   "qtd": 5185
+  },
+  {
+   "ano": "2007",
+   "qtd": 7035
+  },
+  {
+   "ano": "2008",
+   "qtd": 8269
+  },
+  {
+   "ano": "2009",
+   "qtd": 14495
+  },
+  {
+   "ano": "2010",
+   "qtd": 17948
+  },
+  {
+   "ano": "2011",
+   "qtd": 32350
+  },
+  {
+   "ano": "2012",
+   "qtd": 59723
+  },
+  {
+   "ano": "2013",
+   "qtd": 87698
+  },
+  {
+   "ano": "2014",
+   "qtd": 126010
+  },
+  {
+   "ano": "2015",
+   "qtd": 203020
+  },
+  {
+   "ano": "2016",
+   "qtd": 215693
+  },
+  {
+   "ano": "2017",
+   "qtd": 220922
+  },
+  {
+   "ano": "2018",
+   "qtd": 221860
+  },
+  {
+   "ano": "2019",
+   "qtd": 253543
+  },
+  {
+   "ano": "2020",
+   "qtd": 210617
+  },
+  {
+   "ano": "2021",
+   "qtd": 242998
+  },
+  {
+   "ano": "2022",
+   "qtd": 257145
+  },
+  {
+   "ano": "2023",
+   "qtd": 275900
+  },
+  {
+   "ano": "2024",
+   "qtd": 310266
+  },
+  {
+   "ano": "2025",
+   "qtd": 330229
+  },
+  {
+   "ano": "2026",
+   "qtd": 238195
+  }
+ ],
+ "temas": {
+  "cp-121": {
+   "total": 25889,
+   "por_assunto": {
+    "3370": 11119,
+    "3371": 187,
+    "3372": 14702
+   }
+  },
+  "cp-155": {
+   "total": 26916,
+   "por_assunto": {
+    "3416": 12060,
+    "3417": 14583,
+    "5564": 82,
+    "5565": 34,
+    "9675": 167,
+    "9676": 171
+   }
+  },
+  "cp-157": {
+   "total": 29727,
+   "por_assunto": {
+    "3419": 9201,
+    "5566": 19429,
+    "5567": 1207,
+    "9678": 161
+   }
+  },
+  "ld-33": {
+   "total": 28826,
+   "por_assunto": {
+    "3608": 28287,
+    "9859": 565
+   }
+  }
+ },
+ "parte_mais_antiga_em": "2026-12-06T17:44:24+00:00"
 }

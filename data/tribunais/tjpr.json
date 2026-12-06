@@ -4,15 +4,16 @@
  "nome": "Tribunal de Justiça do Paraná",
  "ramo": "Estadual",
  "partes_atualizadas_em": {
-  "graus": "2026-12-05T15:16:17+00:00",
-  "formatos": "2026-12-05T15:17:30+00:00",
-  "sistemas": "2026-12-05T15:18:46+00:00",
-  "classes": "2026-11-20T18:40:36+00:00",
-  "assuntos": "2026-12-05T15:29:06+00:00",
-  "orgaos": "2026-12-05T15:29:56+00:00",
+  "graus": "2026-12-06T15:12:52+00:00",
+  "formatos": "2026-12-06T15:17:40+00:00",
+  "sistemas": "2026-12-06T15:18:14+00:00",
+  "classes": "2026-12-06T15:19:16+00:00",
+  "assuntos": "2026-12-06T15:21:28+00:00",
+  "orgaos": "2026-12-06T15:22:48+00:00",
   "total": "2026-12-05T15:30:29+00:00",
-  "mensal": "2026-12-05T15:45:06+00:00",
-  "anual": "2026-12-04T08:41:05+00:00"
+  "mensal": "2026-12-06T15:35:04+00:00",
+  "anual": "2026-12-06T15:33:49+00:00",
+  "temas": "2026-12-06T15:36:45+00:00"
  },
  "graus": [
   {
@@ -386,19 +387,19 @@
   }
  ],
  "erros": {
-  "classes": "HTTP 429: {\"error\":{\"root_cause\":[],\"type\":\"search_phase_execution_exception\",\"reason\":\"\",\"phase\":\"fetch\",\"grouped\":true,\"failed_shards\":[],\"caused_by\":{\"type\":\"es_reject",
-  "anual": "HTTP 429: {\"error\":{\"root_cause\":[{\"type\":\"es_rejected_execution_exception\",\"reason\":\"rejected execution of TimedRunnable{original=ActionRunnable#wrap[org.elasticsearch.s",
-  "temas": "HTTP 429: {\"error\":{\"root_cause\":[{\"type\":\"es_rejected_execution_exception\",\"reason\":\"rejected execution of TimedRunnable{original=ActionRunnable#wrap[org.elasticsearch.s"
+  "total": "HTTP 429: {\"error\":{\"root_cause\":[{\"type\":\"es_rejected_execution_exception\",\"reason\":\"rejected execution of TimedRunnable{original=ActionRunnable#wrap[org.elasticsearch.s"
  },
- "atualizado_em": "2026-12-05T15:45:06+00:00",
+ "atualizado_em": "2026-12-06T15:36:45+00:00",
  "totais_partes": {
   "graus": 13292481,
   "formatos": 13292481,
   "orgaos": 13292481,
   "sistemas": 13292481,
-  "assuntos": 13292481
+  "assuntos": 13292481,
+  "classes": 13292481,
+  "temas": 10000
  },
- "parte_mais_antiga_em": "",
+ "parte_mais_antiga_em": "2026-12-05T15:30:29+00:00",
  "anual": [
   {
    "ano": "2000",
@@ -508,5 +509,42 @@
    "ano": "2026",
    "qtd": 1148174
   }
- ]
+ ],
+ "temas": {
+  "cp-121": {
+   "total": 116698,
+   "por_assunto": {
+    "3370": 39506,
+    "3371": 459,
+    "3372": 77444
+   }
+  },
+  "cp-155": {
+   "total": 167918,
+   "por_assunto": {
+    "3416": 80013,
+    "3417": 86575,
+    "5564": 207,
+    "5565": 111,
+    "9675": 1411,
+    "9676": 499
+   }
+  },
+  "cp-157": {
+   "total": 133874,
+   "por_assunto": {
+    "3419": 59257,
+    "5566": 67961,
+    "5567": 6091,
+    "9678": 1369
+   }
+  },
+  "ld-33": {
+   "total": 289826,
+   "por_assunto": {
+    "3608": 287288,
+    "9859": 2615
+   }
+  }
+ }
 }

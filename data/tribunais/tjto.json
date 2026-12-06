@@ -5,10 +5,10 @@
  "ramo": "Estadual",
  "partes_atualizadas_em": {
   "graus": "2026-11-21T14:47:15+00:00",
-  "formatos": "2026-11-21T14:47:45+00:00",
-  "sistemas": "2026-11-21T14:49:02+00:00",
-  "classes": "2026-11-21T14:49:32+00:00",
-  "assuntos": "2026-11-21T14:50:46+00:00",
+  "formatos": "2026-12-06T19:26:29+00:00",
+  "sistemas": "2026-12-06T19:27:38+00:00",
+  "classes": "2026-12-06T19:28:32+00:00",
+  "assuntos": "2026-12-06T19:29:29+00:00",
   "orgaos": "2026-11-21T14:51:40+00:00",
   "total": "2026-11-21T14:52:05+00:00",
   "mensal": "2026-11-21T14:52:53+00:00"
@@ -112,63 +112,63 @@
  "assuntos": [
   {
    "nome": "IPTU/ Imposto Predial e Territorial Urbano",
-   "qtd": 80759
+   "qtd": 161305
   },
   {
    "nome": "Empréstimo consignado",
-   "qtd": 59808
+   "qtd": 119756
   },
   {
    "nome": "Mora",
-   "qtd": 49461
+   "qtd": 99012
   },
   {
    "nome": "Citação",
-   "qtd": 40051
+   "qtd": 80516
   },
   {
    "nome": "Ameaça ",
-   "qtd": 35222
+   "qtd": 70481
   },
   {
    "nome": "Práticas Abusivas",
-   "qtd": 34006
+   "qtd": 68494
   },
   {
    "nome": "Obrigação de Fazer / Não Fazer",
-   "qtd": 33218
+   "qtd": 66183
   },
   {
    "nome": "Assistência Judiciária Gratuita",
-   "qtd": 32016
+   "qtd": 64256
   },
   {
    "nome": "Dívida Ativa (Execução Fiscal)",
-   "qtd": 31570
+   "qtd": 63072
   },
   {
    "nome": "Violência Doméstica Contra a Mulher",
-   "qtd": 31018
+   "qtd": 62204
   },
   {
    "nome": "Direito de Imagem",
-   "qtd": 30435
+   "qtd": 61051
   },
   {
    "nome": "Intimação",
-   "qtd": 29466
+   "qtd": 58712
   },
   {
    "nome": "Contratos Bancários",
-   "qtd": 29263
+   "qtd": 58704
   },
   {
    "nome": "Acidente de Trânsito",
-   "qtd": 27665
+   "qtd": 55455
   },
   {
    "nome": "Indenização por Dano Material",
-   "qtd": 26529
+   "qtd": 53275
   }
  ],
  "orgaos": [
@@ -235,6 +235,20 @@
  ],
  "total": 2868796,
  "mensal": [],
- "erros": {},
- "atualizado_em": "2026-11-21T14:52:53+00:00"
+ "erros": {
+  "graus": "HTTP 429: {\"error\":{\"root_cause\":[],\"type\":\"search_phase_execution_exception\",\"reason\":\"\",\"phase\":\"fetch\",\"grouped\":true,\"failed_shards\":[],\"caused_by\":{\"type\":\"es_reject",
+  "orgaos": "resposta parcial: 1 de 2 shards falharam",
+  "total": "orçamento de tempo esgotado",
+  "anual": "orçamento de tempo esgotado",
+  "mensal": "orçamento de tempo esgotado",
+  "temas": "orçamento de tempo esgotado"
+ },
+ "atualizado_em": "2026-12-06T19:29:29+00:00",
+ "totais_partes": {
+  "formatos": 2868796,
+  "sistemas": 2868796,
+  "classes": 2868796,
+  "assuntos": 2868796
+ },
+ "parte_mais_antiga_em": ""
 }

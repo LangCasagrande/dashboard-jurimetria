@@ -5,13 +5,15 @@
  "ramo": "Estadual",
  "partes_atualizadas_em": {
   "graus": "2026-11-21T14:23:43+00:00",
-  "formatos": "2026-11-21T14:37:36+00:00",
-  "sistemas": "2026-11-21T14:38:36+00:00",
+  "formatos": "2026-12-06T18:13:54+00:00",
+  "sistemas": "2026-12-06T18:14:54+00:00",
   "classes": "2026-11-21T14:39:30+00:00",
   "assuntos": "2026-11-21T14:41:24+00:00",
-  "orgaos": "2026-11-21T14:42:13+00:00",
+  "orgaos": "2026-12-06T18:46:40+00:00",
   "total": "2026-11-21T14:42:44+00:00",
-  "mensal": "2026-11-21T14:44:55+00:00"
+  "mensal": "2026-11-21T14:44:55+00:00",
+  "anual": "2026-12-06T18:59:05+00:00",
+  "temas": "2026-12-06T19:14:29+00:00"
  },
  "graus": [
   {
@@ -44,15 +46,15 @@
  "sistemas": [
   {
    "nome": "SAJ",
-   "qtd": 40861541
+   "qtd": 62874484
   },
   {
    "nome": "Inválido",
-   "qtd": 3350950
+   "qtd": 5154070
   },
   {
    "nome": "Projudi",
-   "qtd": 1999844
+   "qtd": 3075925
   }
  ],
  "classes": [
@@ -304,6 +306,166 @@
    "qtd": 47323
   }
  ],
- "erros": {},
- "atualizado_em": "2026-11-21T14:44:55+00:00"
+ "erros": {
+  "graus": "HTTP 504: <html>\r <head><title>504 Gateway Time-out</title></head>\r <body>\r <center><h1>504 Gateway Time-out</h1></center>\r <hr><center>NSX LB</center>\r </body>\r </html>\r",
+  "classes": "HTTP 504: <html>\r <head><title>504 Gateway Time-out</title></head>\r <body>\r <center><h1>504 Gateway Time-out</h1></center>\r <hr><center>NSX LB</center>\r </body>\r </html>\r",
+  "assuntos": "HTTP 429: {\"error\":{\"root_cause\":[{\"type\":\"es_rejected_execution_exception\",\"reason\":\"rejected execution of TimedRunnable{original=ActionRunnable#wrap[org.elasticsearch.s",
+  "total": "HTTP 504: <html>\r <head><title>504 Gateway Time-out</title></head>\r <body>\r <center><h1>504 Gateway Time-out</h1></center>\r <hr><center>NSX LB</center>\r </body>\r </html>\r",
+  "mensal": "resposta parcial: 7 de 20 shards falharam"
+ },
+ "atualizado_em": "2026-12-06T19:14:29+00:00",
+ "totais_partes": {
+  "formatos": 76102158,
+  "sistemas": 76102158,
+  "orgaos": 76102158,
+  "temas": 10000
+ },
+ "anual": [
+  {
+   "ano": "2000",
+   "qtd": 680005
+  },
+  {
+   "ano": "2001",
+   "qtd": 628930
+  },
+  {
+   "ano": "2002",
+   "qtd": 855639
+  },
+  {
+   "ano": "2003",
+   "qtd": 923682
+  },
+  {
+   "ano": "2004",
+   "qtd": 1171256
+  },
+  {
+   "ano": "2005",
+   "qtd": 1665848
+  },
+  {
+   "ano": "2006",
+   "qtd": 1264667
+  },
+  {
+   "ano": "2007",
+   "qtd": 1290304
+  },
+  {
+   "ano": "2008",
+   "qtd": 1185495
+  },
+  {
+   "ano": "2009",
+   "qtd": 1347332
+  },
+  {
+   "ano": "2010",
+   "qtd": 1316341
+  },
+  {
+   "ano": "2011",
+   "qtd": 1309162
+  },
+  {
+   "ano": "2012",
+   "qtd": 1441696
+  },
+  {
+   "ano": "2013",
+   "qtd": 1488308
+  },
+  {
+   "ano": "2014",
+   "qtd": 1688573
+  },
+  {
+   "ano": "2015",
+   "qtd": 1394139
+  },
+  {
+   "ano": "2016",
+   "qtd": 2093190
+  },
+  {
+   "ano": "2017",
+   "qtd": 2743184
+  },
+  {
+   "ano": "2018",
+   "qtd": 2820989
+  },
+  {
+   "ano": "2019",
+   "qtd": 4363216
+  },
+  {
+   "ano": "2020",
+   "qtd": 4671747
+  },
+  {
+   "ano": "2021",
+   "qtd": 5597911
+  },
+  {
+   "ano": "2022",
+   "qtd": 5875312
+  },
+  {
+   "ano": "2023",
+   "qtd": 6086720
+  },
+  {
+   "ano": "2024",
+   "qtd": 5053180
+  },
+  {
+   "ano": "2025",
+   "qtd": 4469574
+  },
+  {
+   "ano": "2026",
+   "qtd": 3723205
+  }
+ ],
+ "temas": {
+  "cp-121": {
+   "total": 368462,
+   "por_assunto": {
+    "3370": 291913,
+    "3371": 7325,
+    "3372": 71444
+   }
+  },
+  "cp-155": {
+   "total": 769576,
+   "por_assunto": {
+    "3416": 452290,
+    "3417": 316598,
+    "5564": 2217,
+    "5565": 160,
+    "9675": 21091,
+    "9676": 86
+   }
+  },
+  "cp-157": {
+   "total": 716676,
+   "por_assunto": {
+    "3419": 602004,
+    "5566": 108408,
+    "5567": 13110,
+    "9678": 155
+   }
+  },
+  "ld-33": {
+   "total": 882732,
+   "por_assunto": {
+    "3608": 882488,
+    "9859": 248
+   }
+  }
+ },
+ "parte_mais_antiga_em": "2026-11-21T14:23:43+00:00"
 }

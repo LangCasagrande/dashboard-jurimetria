@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-05T19:20:27+00:00",
+ "gerado_em": "2026-12-06T19:31:10+00:00",
  "fonte": "API Pública do DataJud (CNJ)",
  "temas": {
   "cp-121": {
@@ -11,6 +11,19 @@
    },
    "fonte": "Códigos de assunto das Tabelas Processuais Unificadas do CNJ, conferidos na própria API do DataJud em 24/11/2026. O assunto \"Feminicídio\" (código 12091) não entra porque, desde 2024, o feminicídio é crime autônomo do art. 121-A. Nas respostas consultadas não apareceu assunto próprio para o homicídio culposo (§ 3º); os números cobrem só os assuntos listados.",
    "tribunais": [
+    {
+     "alias": "tjsp",
+     "sigla": "TJSP",
+     "nome": "Tribunal de Justiça de São Paulo",
+     "ramo": "Estadual",
+     "total": 368462,
+     "por_assunto": {
+      "3370": 291913,
+      "3371": 7325,
+      "3372": 71444
+     },
+     "coletado_em": "2026-12-06T19:14:29+00:00"
+    },
     {
      "alias": "tjmg",
      "sigla": "TJMG",
@@ -62,6 +75,45 @@
       "3372": 76463
      },
      "coletado_em": "2026-11-26T17:22:15+00:00"
+    },
+    {
+     "alias": "tjpr",
+     "sigla": "TJPR",
+     "nome": "Tribunal de Justiça do Paraná",
+     "ramo": "Estadual",
+     "total": 116698,
+     "por_assunto": {
+      "3370": 39506,
+      "3371": 459,
+      "3372": 77444
+     },
+     "coletado_em": "2026-12-06T15:36:45+00:00"
+    },
+    {
+     "alias": "tjrj",
+     "sigla": "TJRJ",
+     "nome": "Tribunal de Justiça do Rio de Janeiro",
+     "ramo": "Estadual",
+     "total": 91514,
+     "por_assunto": {
+      "3370": 37045,
+      "3371": 304,
+      "3372": 55484
+     },
+     "coletado_em": "2026-12-06T16:28:22+00:00"
+    },
+    {
+     "alias": "tjrs",
+     "sigla": "TJRS",
+     "nome": "Tribunal de Justiça do Rio Grande do Sul",
+     "ramo": "Estadual",
+     "total": 79869,
+     "por_assunto": {
+      "3370": 20425,
+      "3371": 268,
+      "3372": 59684
+     },
+     "coletado_em": "2026-12-06T17:05:01+00:00"
     },
     {
      "alias": "tjgo",
@@ -129,6 +181,19 @@
      "coletado_em": "2026-11-26T15:44:44+00:00"
     },
     {
+     "alias": "tjsc",
+     "sigla": "TJSC",
+     "nome": "Tribunal de Justiça de Santa Catarina",
+     "ramo": "Estadual",
+     "total": 42764,
+     "por_assunto": {
+      "3370": 14890,
+      "3371": 243,
+      "3372": 28114
+     },
+     "coletado_em": "2026-12-06T17:44:04+00:00"
+    },
+    {
      "alias": "tjmt",
      "sigla": "TJMT",
      "nome": "Tribunal de Justiça de Mato Grosso",
@@ -181,6 +246,19 @@
      "coletado_em": "2026-11-26T15:34:30+00:00"
     },
     {
+     "alias": "tjse",
+     "sigla": "TJSE",
+     "nome": "Tribunal de Justiça de Sergipe",
+     "ramo": "Estadual",
+     "total": 25889,
+     "por_assunto": {
+      "3370": 11119,
+      "3371": 187,
+      "3372": 14702
+     },
+     "coletado_em": "2026-12-06T17:59:44+00:00"
+    },
+    {
      "alias": "tjrn",
      "sigla": "TJRN",
      "nome": "Tribunal de Justiça do Rio Grande do Norte",
@@ -192,6 +270,19 @@
       "3372": 10570
      },
      "coletado_em": "2026-12-05T18:09:54+00:00"
+    },
+    {
+     "alias": "tjms",
+     "sigla": "TJMS",
+     "nome": "Tribunal de Justiça de Mato Grosso do Sul",
+     "ramo": "Estadual",
+     "total": 25116,
+     "por_assunto": {
+      "3370": 13563,
+      "3371": 127,
+      "3372": 11609
+     },
+     "coletado_em": "2026-12-06T15:12:28+00:00"
     },
     {
      "alias": "tjro",
@@ -244,6 +335,19 @@
       "3372": 6954
      },
      "coletado_em": "2026-11-26T16:05:21+00:00"
+    },
+    {
+     "alias": "tjrr",
+     "sigla": "TJRR",
+     "nome": "Tribunal de Justiça de Roraima",
+     "ramo": "Estadual",
+     "total": 7645,
+     "por_assunto": {
+      "3370": 2440,
+      "3371": 33,
+      "3372": 5188
+     },
+     "coletado_em": "2026-12-06T16:50:25+00:00"
     },
     {
      "alias": "tjdft",
@@ -406,6 +510,102 @@
      "coletado_em": "2026-11-29T14:54:58+00:00"
     },
     {
+     "alias": "tjsp",
+     "sigla": "TJSP",
+     "nome": "Tribunal de Justiça de São Paulo",
+     "ramo": "Estadual",
+     "total": 769576,
+     "por_assunto": {
+      "3416": 452290,
+      "3417": 316598,
+      "5564": 2217,
+      "5565": 160,
+      "9675": 21091,
+      "9676": 86
+     },
+     "coletado_em": "2026-12-06T19:14:29+00:00"
+    },
+    {
+     "alias": "tjrs",
+     "sigla": "TJRS",
+     "nome": "Tribunal de Justiça do Rio Grande do Sul",
+     "ramo": "Estadual",
+     "total": 192121,
+     "por_assunto": {
+      "3416": 148215,
+      "3417": 45889,
+      "5564": 646,
+      "5565": 116,
+      "9675": 44,
+      "9676": 23
+     },
+     "coletado_em": "2026-12-06T17:05:01+00:00"
+    },
+    {
+     "alias": "tjpr",
+     "sigla": "TJPR",
+     "nome": "Tribunal de Justiça do Paraná",
+     "ramo": "Estadual",
+     "total": 167918,
+     "por_assunto": {
+      "3416": 80013,
+      "3417": 86575,
+      "5564": 207,
+      "5565": 111,
+      "9675": 1411,
+      "9676": 499
+     },
+     "coletado_em": "2026-12-06T15:36:45+00:00"
+    },
+    {
+     "alias": "tjrj",
+     "sigla": "TJRJ",
+     "nome": "Tribunal de Justiça do Rio de Janeiro",
+     "ramo": "Estadual",
+     "total": 154427,
+     "por_assunto": {
+      "3416": 107522,
+      "3417": 47478,
+      "5564": 748,
+      "5565": 86,
+      "9675": 350,
+      "9676": 120
+     },
+     "coletado_em": "2026-12-06T16:28:22+00:00"
+    },
+    {
+     "alias": "tjsc",
+     "sigla": "TJSC",
+     "nome": "Tribunal de Justiça de Santa Catarina",
+     "ramo": "Estadual",
+     "total": 142301,
+     "por_assunto": {
+      "3416": 85533,
+      "3417": 58922,
+      "5564": 336,
+      "5565": 166,
+      "9675": 501,
+      "9676": 735
+     },
+     "coletado_em": "2026-12-06T17:44:04+00:00"
+    },
+    {
+     "alias": "tjms",
+     "sigla": "TJMS",
+     "nome": "Tribunal de Justiça de Mato Grosso do Sul",
+     "ramo": "Estadual",
+     "total": 90458,
+     "por_assunto": {
+      "3416": 47814,
+      "3417": 40560,
+      "5564": 59,
+      "5565": 82,
+      "9675": 2982,
+      "9676": 209
+     },
+     "coletado_em": "2026-12-06T15:12:28+00:00"
+    },
+    {
      "alias": "tjgo",
      "sigla": "TJGO",
      "nome": "Tribunal de Justiça de Goiás",
@@ -566,6 +766,22 @@
      "coletado_em": "2026-11-28T14:55:55+00:00"
     },
     {
+     "alias": "tjse",
+     "sigla": "TJSE",
+     "nome": "Tribunal de Justiça de Sergipe",
+     "ramo": "Estadual",
+     "total": 26916,
+     "por_assunto": {
+      "3416": 12060,
+      "3417": 14583,
+      "5564": 82,
+      "5565": 34,
+      "9675": 167,
+      "9676": 171
+     },
+     "coletado_em": "2026-12-06T17:59:44+00:00"
+    },
+    {
      "alias": "tjpb",
      "sigla": "TJPB",
      "nome": "Tribunal de Justiça da Paraíba",
@@ -678,6 +894,22 @@
      "coletado_em": "2026-11-26T18:43:15+00:00"
     },
     {
+     "alias": "tjrr",
+     "sigla": "TJRR",
+     "nome": "Tribunal de Justiça de Roraima",
+     "ramo": "Estadual",
+     "total": 10318,
+     "por_assunto": {
+      "3416": 5301,
+      "3417": 4728,
+      "5564": 32,
+      "5565": 19,
+      "9675": 134,
+      "9676": 137
+     },
+     "coletado_em": "2026-12-06T16:50:25+00:00"
+    },
+    {
      "alias": "trf6",
      "sigla": "TRF6",
      "nome": "Tribunal Regional Federal da 6ª Região",
@@ -706,6 +938,20 @@
    "fonte": "Códigos de assunto das Tabelas Processuais Unificadas do CNJ, conferidos na própria API do DataJud em 24/11/2026.",
    "tribunais": [
     {
+     "alias": "tjsp",
+     "sigla": "TJSP",
+     "nome": "Tribunal de Justiça de São Paulo",
+     "ramo": "Estadual",
+     "total": 716676,
+     "por_assunto": {
+      "3419": 602004,
+      "5566": 108408,
+      "5567": 13110,
+      "9678": 155
+     },
+     "coletado_em": "2026-12-06T19:14:29+00:00"
+    },
+    {
      "alias": "tjmg",
      "sigla": "TJMG",
      "nome": "Tribunal de Justiça de Minas Gerais",
@@ -720,32 +966,18 @@
      "coletado_em": "2026-11-29T14:54:58+00:00"
     },
     {
-     "alias": "tjsp",
-     "sigla": "TJSP",
-     "nome": "Tribunal de Justiça de São Paulo",
-     "ramo": "Estadual",
-     "total": 429648,
-     "por_assunto": {
-      "3419": 360781,
-      "5566": 65122,
-      "5567": 7830,
-      "9678": 93
-     },
-     "coletado_em": "2026-11-24T18:58:57+00:00"
-    },
-    {
      "alias": "tjrj",
      "sigla": "TJRJ",
      "nome": "Tribunal de Justiça do Rio de Janeiro",
      "ramo": "Estadual",
-     "total": 148035,
+     "total": 184764,
      "por_assunto": {
-      "3419": 59260,
-      "5566": 86305,
-      "5567": 3508,
-      "9678": 263
+      "3419": 74010,
+      "5566": 107653,
+      "5567": 4390,
+      "9678": 334
      },
-     "coletado_em": "2026-11-24T18:43:46+00:00"
+     "coletado_em": "2026-12-06T16:28:22+00:00"
     },
     {
      "alias": "stj",
@@ -773,7 +1005,7 @@
       "5567": 6091,
       "9678": 1369
      },
-     "coletado_em": "2026-11-24T18:43:03+00:00"
+     "coletado_em": "2026-12-06T15:36:45+00:00"
     },
     {
      "alias": "tjce",
@@ -801,7 +1033,7 @@
       "5567": 3813,
       "9678": 33
      },
-     "coletado_em": "2026-11-24T18:48:01+00:00"
+     "coletado_em": "2026-12-06T17:05:01+00:00"
     },
     {
      "alias": "tjba",
@@ -860,6 +1092,20 @@
      "coletado_em": "2026-12-02T03:44:04+00:00"
     },
     {
+     "alias": "tjsc",
+     "sigla": "TJSC",
+     "nome": "Tribunal de Justiça de Santa Catarina",
+     "ramo": "Estadual",
+     "total": 49314,
+     "por_assunto": {
+      "3419": 26510,
+      "5566": 21993,
+      "5567": 1805,
+      "9678": 122
+     },
+     "coletado_em": "2026-12-06T17:44:04+00:00"
+    },
+    {
      "alias": "tjam",
      "sigla": "TJAM",
      "nome": "Tribunal de Justiça do Amazonas",
@@ -902,6 +1148,20 @@
      "coletado_em": "2026-11-28T14:55:55+00:00"
     },
     {
+     "alias": "tjse",
+     "sigla": "TJSE",
+     "nome": "Tribunal de Justiça de Sergipe",
+     "ramo": "Estadual",
+     "total": 29727,
+     "por_assunto": {
+      "3419": 9201,
+      "5566": 19429,
+      "5567": 1207,
+      "9678": 161
+     },
+     "coletado_em": "2026-12-06T17:59:44+00:00"
+    },
+    {
      "alias": "tjes",
      "sigla": "TJES",
      "nome": "Tribunal de Justiça do Espírito Santo",
@@ -927,7 +1187,7 @@
       "5567": 654,
       "9678": 370
      },
-     "coletado_em": "2026-11-24T18:38:06+00:00"
+     "coletado_em": "2026-12-06T15:12:28+00:00"
     },
     {
      "alias": "tjpi",
@@ -1014,20 +1274,6 @@
      "coletado_em": "2026-11-24T18:59:26+00:00"
     },
     {
-     "alias": "tjse",
-     "sigla": "TJSE",
-     "nome": "Tribunal de Justiça de Sergipe",
-     "ramo": "Estadual",
-     "total": 14894,
-     "por_assunto": {
-      "3419": 4684,
-      "5566": 9662,
-      "5567": 612,
-      "9678": 85
-     },
-     "coletado_em": "2026-11-24T18:50:23+00:00"
-    },
-    {
      "alias": "tjac",
      "sigla": "TJAC",
      "nome": "Tribunal de Justiça do Acre",
@@ -1095,21 +1341,7 @@
       "5567": 311,
       "9678": 117
      },
-     "coletado_em": "2026-11-24T18:47:38+00:00"
-    },
-    {
-     "alias": "tjsc",
-     "sigla": "TJSC",
-     "nome": "Tribunal de Justiça de Santa Catarina",
-     "ramo": "Estadual",
-     "total": 5111,
-     "por_assunto": {
-      "3419": 2751,
-      "5566": 2276,
-      "5567": 186,
-      "9678": 14
-     },
-     "coletado_em": "2026-11-24T18:49:49+00:00"
+     "coletado_em": "2026-12-06T16:50:25+00:00"
     },
     {
      "alias": "trf4",
@@ -1596,6 +1828,42 @@
      "coletado_em": "2026-11-29T14:54:58+00:00"
     },
     {
+     "alias": "tjsp",
+     "sigla": "TJSP",
+     "nome": "Tribunal de Justiça de São Paulo",
+     "ramo": "Estadual",
+     "total": 882732,
+     "por_assunto": {
+      "3608": 882488,
+      "9859": 248
+     },
+     "coletado_em": "2026-12-06T19:14:29+00:00"
+    },
+    {
+     "alias": "tjpr",
+     "sigla": "TJPR",
+     "nome": "Tribunal de Justiça do Paraná",
+     "ramo": "Estadual",
+     "total": 289826,
+     "por_assunto": {
+      "3608": 287288,
+      "9859": 2615
+     },
+     "coletado_em": "2026-12-06T15:36:45+00:00"
+    },
+    {
+     "alias": "tjrj",
+     "sigla": "TJRJ",
+     "nome": "Tribunal de Justiça do Rio de Janeiro",
+     "ramo": "Estadual",
+     "total": 204656,
+     "por_assunto": {
+      "3608": 202421,
+      "9859": 2235
+     },
+     "coletado_em": "2026-12-06T16:28:22+00:00"
+    },
+    {
      "alias": "tjba",
      "sigla": "TJBA",
      "nome": "Tribunal de Justiça da Bahia",
@@ -1620,6 +1888,30 @@
      "coletado_em": "2026-11-26T18:01:24+00:00"
     },
     {
+     "alias": "tjsc",
+     "sigla": "TJSC",
+     "nome": "Tribunal de Justiça de Santa Catarina",
+     "ramo": "Estadual",
+     "total": 115990,
+     "por_assunto": {
+      "3608": 115807,
+      "9859": 383
+     },
+     "coletado_em": "2026-12-06T17:44:04+00:00"
+    },
+    {
+     "alias": "tjms",
+     "sigla": "TJMS",
+     "nome": "Tribunal de Justiça de Mato Grosso do Sul",
+     "ramo": "Estadual",
+     "total": 110872,
+     "por_assunto": {
+      "3608": 110564,
+      "9859": 310
+     },
+     "coletado_em": "2026-12-06T15:12:28+00:00"
+    },
+    {
      "alias": "tjgo",
      "sigla": "TJGO",
      "nome": "Tribunal de Justiça de Goiás",
@@ -1630,6 +1922,18 @@
       "9859": 3319
      },
      "coletado_em": "2026-11-27T15:47:37+00:00"
+    },
+    {
+     "alias": "tjrs",
+     "sigla": "TJRS",
+     "nome": "Tribunal de Justiça do Rio Grande do Sul",
+     "ramo": "Estadual",
+     "total": 82239,
+     "por_assunto": {
+      "3608": 82060,
+      "9859": 182
+     },
+     "coletado_em": "2026-12-06T17:05:01+00:00"
     },
     {
      "alias": "tjam",
@@ -1690,6 +1994,18 @@
       "9859": 476
      },
      "coletado_em": "2026-11-29T18:45:36+00:00"
+    },
+    {
+     "alias": "tjse",
+     "sigla": "TJSE",
+     "nome": "Tribunal de Justiça de Sergipe",
+     "ramo": "Estadual",
+     "total": 28826,
+     "por_assunto": {
+      "3608": 28287,
+      "9859": 565
+     },
+     "coletado_em": "2026-12-06T17:59:44+00:00"
     },
     {
      "alias": "tjal",
@@ -1774,6 +2090,18 @@
       "9859": 584
      },
      "coletado_em": "2026-12-03T08:49:52+00:00"
+    },
+    {
+     "alias": "tjrr",
+     "sigla": "TJRR",
+     "nome": "Tribunal de Justiça de Roraima",
+     "ramo": "Estadual",
+     "total": 12374,
+     "por_assunto": {
+      "3608": 12247,
+      "9859": 127
+     },
+     "coletado_em": "2026-12-06T16:50:25+00:00"
     },
     {
      "alias": "tjap",
