@@ -4,11 +4,16 @@
  "nome": "Tribunal Regional do Trabalho da 4ª Região",
  "ramo": "Trabalho",
  "partes_atualizadas_em": {
-  "sistemas": "2026-11-21T15:59:24+00:00",
-  "classes": "2026-11-21T16:00:18+00:00",
-  "orgaos": "2026-11-21T16:09:36+00:00",
-  "total": "2026-11-21T16:10:19+00:00",
-  "mensal": "2026-11-21T16:18:53+00:00"
+  "sistemas": "2026-12-07T17:52:54+00:00",
+  "classes": "2026-12-07T17:52:55+00:00",
+  "orgaos": "2026-12-07T17:53:18+00:00",
+  "total": "2026-12-07T17:53:39+00:00",
+  "mensal": "2026-12-07T17:54:31+00:00",
+  "graus": "2026-12-07T17:52:29+00:00",
+  "formatos": "2026-12-07T17:52:52+00:00",
+  "assuntos": "2026-12-07T17:52:57+00:00",
+  "anual": "2026-12-07T17:53:59+00:00",
+  "temas": "2026-12-07T17:54:46+00:00"
  },
  "sistemas": [
   {
@@ -145,11 +150,395 @@
   }
  ],
  "total": 2074334,
- "mensal": [],
- "erros": {
-  "graus": "HTTP 429: {\"error\":{\"root_cause\":[{\"type\":\"es_rejected_execution_exception\",\"reason\":\"rejected execution of TimedRunnable{original=ActionRunnable#wrap[org.elasticsearch.s",
-  "formatos": "HTTP 429: {\"error\":{\"root_cause\":[{\"type\":\"es_rejected_execution_exception\",\"reason\":\"rejected execution of TimedRunnable{original=ActionRunnable#wrap[org.elasticsearch.s",
-  "assuntos": "HTTP 429: {\"error\":{\"root_cause\":[{\"type\":\"es_rejected_execution_exception\",\"reason\":\"rejected execution of TimedRunnable{original=ActionRunnable#wrap[org.elasticsearch.s"
+ "mensal": [
+  {
+   "mes": "2023-12",
+   "qtd": 13627
+  },
+  {
+   "mes": "2024-01",
+   "qtd": 12598
+  },
+  {
+   "mes": "2024-02",
+   "qtd": 18549
+  },
+  {
+   "mes": "2024-03",
+   "qtd": 20549
+  },
+  {
+   "mes": "2024-04",
+   "qtd": 21740
+  },
+  {
+   "mes": "2024-05",
+   "qtd": 11278
+  },
+  {
+   "mes": "2024-06",
+   "qtd": 17651
+  },
+  {
+   "mes": "2024-07",
+   "qtd": 22416
+  },
+  {
+   "mes": "2024-08",
+   "qtd": 20373
+  },
+  {
+   "mes": "2024-09",
+   "qtd": 19020
+  },
+  {
+   "mes": "2024-10",
+   "qtd": 21471
+  },
+  {
+   "mes": "2024-11",
+   "qtd": 18189
+  },
+  {
+   "mes": "2024-12",
+   "qtd": 16019
+  },
+  {
+   "mes": "2025-01",
+   "qtd": 13645
+  },
+  {
+   "mes": "2025-02",
+   "qtd": 21010
+  },
+  {
+   "mes": "2025-03",
+   "qtd": 21562
+  },
+  {
+   "mes": "2025-04",
+   "qtd": 21486
+  },
+  {
+   "mes": "2025-05",
+   "qtd": 22726
+  },
+  {
+   "mes": "2025-06",
+   "qtd": 20893
+  },
+  {
+   "mes": "2025-07",
+   "qtd": 25545
+  },
+  {
+   "mes": "2025-08",
+   "qtd": 22540
+  },
+  {
+   "mes": "2025-09",
+   "qtd": 24260
+  },
+  {
+   "mes": "2025-10",
+   "qtd": 25079
+  },
+  {
+   "mes": "2025-11",
+   "qtd": 19534
+  },
+  {
+   "mes": "2025-12",
+   "qtd": 18047
+  },
+  {
+   "mes": "2026-01",
+   "qtd": 14782
+  },
+  {
+   "mes": "2026-02",
+   "qtd": 19552
+  },
+  {
+   "mes": "2026-03",
+   "qtd": 27475
+  },
+  {
+   "mes": "2026-04",
+   "qtd": 23080
+  },
+  {
+   "mes": "2026-05",
+   "qtd": 23550
+  },
+  {
+   "mes": "2026-06",
+   "qtd": 22585
+  },
+  {
+   "mes": "2026-07",
+   "qtd": 25165
+  },
+  {
+   "mes": "2026-08",
+   "qtd": 22769
+  },
+  {
+   "mes": "2026-09",
+   "qtd": 22964
+  },
+  {
+   "mes": "2026-10",
+   "qtd": 22873
+  },
+  {
+   "mes": "2026-11",
+   "qtd": 0
+  },
+  {
+   "mes": "2026-12",
+   "qtd": 0
+  }
+ ],
+ "erros": {},
+ "atualizado_em": "2026-12-07T17:54:46+00:00",
+ "graus": [
+  {
+   "nome": "G1",
+   "qtd": 1538448
+  },
+  {
+   "nome": "G2",
+   "qtd": 535886
+  }
+ ],
+ "totais_partes": {
+  "graus": 2074334,
+  "formatos": 2074334,
+  "sistemas": 2074334,
+  "classes": 2074334,
+  "assuntos": 2074334,
+  "orgaos": 2074334,
+  "temas": 0
  },
- "atualizado_em": "2026-11-21T16:18:53+00:00"
+ "formatos": [
+  {
+   "nome": "Eletrônico",
+   "qtd": 2073964
+  },
+  {
+   "nome": "Físico",
+   "qtd": 370
+  }
+ ],
+ "assuntos": [
+  {
+   "nome": "Adicional de Insalubridade",
+   "qtd": 452034
+  },
+  {
+   "nome": "Indenização por Dano Moral",
+   "qtd": 404249
+  },
+  {
+   "nome": "Multa de 40% do FGTS",
+   "qtd": 393853
+  },
+  {
+   "nome": "Multa do Artigo  477 da CLT",
+   "qtd": 370472
+  },
+  {
+   "nome": "Horas Extras",
+   "qtd": 355349
+  },
+  {
+   "nome": "Honorários na Justiça do Trabalho ",
+   "qtd": 346172
+  },
+  {
+   "nome": "Multa do Artigo 467 da CLT ",
+   "qtd": 322263
+  },
+  {
+   "nome": "Verbas Rescisórias",
+   "qtd": 309961
+  },
+  {
+   "nome": "Aviso Prévio",
+   "qtd": 284210
+  },
+  {
+   "nome": "Adicional de Horas Extras",
+   "qtd": 279400
+  },
+  {
+   "nome": "FGTS",
+   "qtd": 264882
+  },
+  {
+   "nome": "Reconhecimento de Relação de Emprego",
+   "qtd": 254282
+  },
+  {
+   "nome": "Intervalo Intrajornada",
+   "qtd": 245066
+  },
+  {
+   "nome": "Férias Proporcionais",
+   "qtd": 224792
+  },
+  {
+   "nome": "Décimo Terceiro Salário Proporcional",
+   "qtd": 211722
+  }
+ ],
+ "anual": [
+  {
+   "ano": "2000",
+   "qtd": 2695
+  },
+  {
+   "ano": "2001",
+   "qtd": 3235
+  },
+  {
+   "ano": "2002",
+   "qtd": 3415
+  },
+  {
+   "ano": "2003",
+   "qtd": 4284
+  },
+  {
+   "ano": "2004",
+   "qtd": 4533
+  },
+  {
+   "ano": "2005",
+   "qtd": 9197
+  },
+  {
+   "ano": "2006",
+   "qtd": 7913
+  },
+  {
+   "ano": "2007",
+   "qtd": 9395
+  },
+  {
+   "ano": "2008",
+   "qtd": 10943
+  },
+  {
+   "ano": "2009",
+   "qtd": 12545
+  },
+  {
+   "ano": "2010",
+   "qtd": 11256
+  },
+  {
+   "ano": "2011",
+   "qtd": 15668
+  },
+  {
+   "ano": "2012",
+   "qtd": 23004
+  },
+  {
+   "ano": "2013",
+   "qtd": 26792
+  },
+  {
+   "ano": "2014",
+   "qtd": 40966
+  },
+  {
+   "ano": "2015",
+   "qtd": 52197
+  },
+  {
+   "ano": "2016",
+   "qtd": 65458
+  },
+  {
+   "ano": "2017",
+   "qtd": 93375
+  },
+  {
+   "ano": "2018",
+   "qtd": 89686
+  },
+  {
+   "ano": "2019",
+   "qtd": 156264
+  },
+  {
+   "ano": "2020",
+   "qtd": 171365
+  },
+  {
+   "ano": "2021",
+   "qtd": 157106
+  },
+  {
+   "ano": "2022",
+   "qtd": 178174
+  },
+  {
+   "ano": "2023",
+   "qtd": 202997
+  },
+  {
+   "ano": "2024",
+   "qtd": 219853
+  },
+  {
+   "ano": "2025",
+   "qtd": 256327
+  },
+  {
+   "ano": "2026",
+   "qtd": 224795
+  }
+ ],
+ "temas": {
+  "cp-121": {
+   "total": 0,
+   "por_assunto": {
+    "3370": 0,
+    "3371": 0,
+    "3372": 0
+   }
+  },
+  "cp-155": {
+   "total": 0,
+   "por_assunto": {
+    "3416": 0,
+    "3417": 0,
+    "5564": 0,
+    "5565": 0,
+    "9675": 0,
+    "9676": 0
+   }
+  },
+  "cp-157": {
+   "total": 0,
+   "por_assunto": {
+    "3419": 0,
+    "5566": 0,
+    "5567": 0,
+    "9678": 0
+   }
+  },
+  "ld-33": {
+   "total": 0,
+   "por_assunto": {
+    "3608": 0,
+    "9859": 0
+   }
+  }
+ },
+ "parte_mais_antiga_em": "2026-12-07T17:52:29+00:00"
 }

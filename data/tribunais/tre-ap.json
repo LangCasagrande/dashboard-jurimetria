@@ -4,7 +4,7 @@
  "nome": "Tribunal Regional Eleitoral do Amapá",
  "ramo": "Eleitoral",
  "partes_atualizadas_em": {
-  "graus": "2026-11-22T15:19:11+00:00",
+  "graus": "2026-12-07T22:00:14+00:00",
   "formatos": "2026-11-22T15:19:45+00:00",
   "sistemas": "2026-11-22T15:22:41+00:00",
   "classes": "2026-11-22T15:25:22+00:00",
@@ -231,6 +231,20 @@
  ],
  "total": 20671,
  "mensal": [],
- "erros": {},
- "atualizado_em": "2026-11-22T15:27:57+00:00"
+ "erros": {
+  "formatos": "orçamento de tempo esgotado",
+  "sistemas": "orçamento de tempo esgotado",
+  "classes": "orçamento de tempo esgotado",
+  "assuntos": "orçamento de tempo esgotado",
+  "orgaos": "orçamento de tempo esgotado",
+  "total": "orçamento de tempo esgotado",
+  "anual": "orçamento de tempo esgotado",
+  "mensal": "orçamento de tempo esgotado",
+  "temas": "orçamento de tempo esgotado"
+ },
+ "atualizado_em": "2026-12-07T22:00:14+00:00",
+ "totais_partes": {
+  "graus": 20671
+ },
+ "parte_mais_antiga_em": ""
 }

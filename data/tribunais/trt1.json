@@ -4,13 +4,16 @@
  "nome": "Tribunal Regional do Trabalho da 1ª Região",
  "ramo": "Trabalho",
  "partes_atualizadas_em": {
-  "graus": "2026-11-21T14:54:52+00:00",
+  "graus": "2026-12-07T17:03:57+00:00",
   "formatos": "2026-11-21T14:57:27+00:00",
-  "sistemas": "2026-11-21T14:58:04+00:00",
-  "classes": "2026-11-21T14:58:45+00:00",
-  "assuntos": "2026-11-21T14:59:06+00:00",
-  "total": "2026-11-21T15:09:10+00:00",
-  "mensal": "2026-11-21T15:10:01+00:00"
+  "sistemas": "2026-12-07T17:14:10+00:00",
+  "classes": "2026-12-07T17:15:21+00:00",
+  "assuntos": "2026-12-07T17:24:26+00:00",
+  "total": "2026-12-07T17:33:51+00:00",
+  "mensal": "2026-12-07T17:34:48+00:00",
+  "orgaos": "2026-12-07T17:29:40+00:00",
+  "anual": "2026-12-07T17:34:11+00:00",
+  "temas": "2026-12-07T17:35:38+00:00"
  },
  "graus": [
   {
@@ -167,9 +170,376 @@
   }
  ],
  "total": 2681566,
- "mensal": [],
+ "mensal": [
+  {
+   "mes": "2023-12",
+   "qtd": 19407
+  },
+  {
+   "mes": "2024-01",
+   "qtd": 15118
+  },
+  {
+   "mes": "2024-02",
+   "qtd": 25025
+  },
+  {
+   "mes": "2024-03",
+   "qtd": 29061
+  },
+  {
+   "mes": "2024-04",
+   "qtd": 29376
+  },
+  {
+   "mes": "2024-05",
+   "qtd": 29390
+  },
+  {
+   "mes": "2024-06",
+   "qtd": 27262
+  },
+  {
+   "mes": "2024-07",
+   "qtd": 31709
+  },
+  {
+   "mes": "2024-08",
+   "qtd": 31167
+  },
+  {
+   "mes": "2024-09",
+   "qtd": 28844
+  },
+  {
+   "mes": "2024-10",
+   "qtd": 31693
+  },
+  {
+   "mes": "2024-11",
+   "qtd": 24929
+  },
+  {
+   "mes": "2024-12",
+   "qtd": 24419
+  },
+  {
+   "mes": "2025-01",
+   "qtd": 17632
+  },
+  {
+   "mes": "2025-02",
+   "qtd": 32119
+  },
+  {
+   "mes": "2025-03",
+   "qtd": 30128
+  },
+  {
+   "mes": "2025-04",
+   "qtd": 30964
+  },
+  {
+   "mes": "2025-05",
+   "qtd": 33837
+  },
+  {
+   "mes": "2025-06",
+   "qtd": 31735
+  },
+  {
+   "mes": "2025-07",
+   "qtd": 35566
+  },
+  {
+   "mes": "2025-08",
+   "qtd": 32089
+  },
+  {
+   "mes": "2025-09",
+   "qtd": 34993
+  },
+  {
+   "mes": "2025-10",
+   "qtd": 34268
+  },
+  {
+   "mes": "2025-11",
+   "qtd": 28532
+  },
+  {
+   "mes": "2025-12",
+   "qtd": 25200
+  },
+  {
+   "mes": "2026-01",
+   "qtd": 20334
+  },
+  {
+   "mes": "2026-02",
+   "qtd": 29220
+  },
+  {
+   "mes": "2026-03",
+   "qtd": 39378
+  },
+  {
+   "mes": "2026-04",
+   "qtd": 31060
+  },
+  {
+   "mes": "2026-05",
+   "qtd": 34945
+  },
+  {
+   "mes": "2026-06",
+   "qtd": 33451
+  },
+  {
+   "mes": "2026-07",
+   "qtd": 37806
+  },
+  {
+   "mes": "2026-08",
+   "qtd": 34548
+  },
+  {
+   "mes": "2026-09",
+   "qtd": 36408
+  },
+  {
+   "mes": "2026-10",
+   "qtd": 35
+  },
+  {
+   "mes": "2026-11",
+   "qtd": 0
+  },
+  {
+   "mes": "2026-12",
+   "qtd": 0
+  }
+ ],
  "erros": {
-  "orgaos": "HTTP 429: {\"error\":{\"root_cause\":[],\"type\":\"search_phase_execution_exception\",\"reason\":\"\",\"phase\":\"fetch\",\"grouped\":true,\"failed_shards\":[],\"caused_by\":{\"type\":\"es_reject"
+  "formatos": "HTTP 504: <html>\r <head><title>504 Gateway Time-out</title></head>\r <body>\r <center><h1>504 Gateway Time-out</h1></center>\r <hr><center>NSX LB</center>\r </body>\r </html>\r"
  },
- "atualizado_em": "2026-11-21T15:10:01+00:00"
+ "atualizado_em": "2026-12-07T17:35:38+00:00",
+ "totais_partes": {
+  "graus": 2681566,
+  "sistemas": 2681566,
+  "classes": 2681566,
+  "assuntos": 2681566,
+  "orgaos": 2681566,
+  "temas": 0
+ },
+ "orgaos": [
+  {
+   "nome": "1ª Vara do Trabalho de Macaé",
+   "qtd": 26218
+  },
+  {
+   "nome": "2ª Vara do Trabalho de Macaé",
+   "qtd": 23701
+  },
+  {
+   "nome": "3ª Vara do Trabalho de Macaé",
+   "qtd": 20370
+  },
+  {
+   "nome": "1ª Vara do Trabalho de Barra do Piraí",
+   "qtd": 19491
+  },
+  {
+   "nome": "1ª Vara do Trabalho de Angra dos Reis",
+   "qtd": 18761
+  },
+  {
+   "nome": "1ª Vara do Trabalho de Itaperuna",
+   "qtd": 18196
+  },
+  {
+   "nome": "2ª Vara do Trabalho de Duque de Caxias",
+   "qtd": 17401
+  },
+  {
+   "nome": "1ª Vara do Trabalho de Araruama",
+   "qtd": 16956
+  },
+  {
+   "nome": "1ª Vara do Trabalho de Barra Mansa",
+   "qtd": 16693
+  },
+  {
+   "nome": "1ª Vara do Trabalho de Queimados",
+   "qtd": 16659
+  },
+  {
+   "nome": "1ª Vara do Trabalho de Petrópolis",
+   "qtd": 16524
+  },
+  {
+   "nome": "7ª Vara do Trabalho de Duque de Caxias",
+   "qtd": 16455
+  },
+  {
+   "nome": "4ª Vara do Trabalho de Duque de Caxias",
+   "qtd": 15757
+  },
+  {
+   "nome": "6ª Vara do Trabalho de Duque de Caxias",
+   "qtd": 15719
+  },
+  {
+   "nome": "47ª Vara do Trabalho do Rio de Janeiro",
+   "qtd": 15689
+  }
+ ],
+ "anual": [
+  {
+   "ano": "2000",
+   "qtd": 2384
+  },
+  {
+   "ano": "2001",
+   "qtd": 2837
+  },
+  {
+   "ano": "2002",
+   "qtd": 3279
+  },
+  {
+   "ano": "2003",
+   "qtd": 3528
+  },
+  {
+   "ano": "2004",
+   "qtd": 3622
+  },
+  {
+   "ano": "2005",
+   "qtd": 5040
+  },
+  {
+   "ano": "2006",
+   "qtd": 5875
+  },
+  {
+   "ano": "2007",
+   "qtd": 6516
+  },
+  {
+   "ano": "2008",
+   "qtd": 8207
+  },
+  {
+   "ano": "2009",
+   "qtd": 9646
+  },
+  {
+   "ano": "2010",
+   "qtd": 9747
+  },
+  {
+   "ano": "2011",
+   "qtd": 11535
+  },
+  {
+   "ano": "2012",
+   "qtd": 16301
+  },
+  {
+   "ano": "2013",
+   "qtd": 32282
+  },
+  {
+   "ano": "2014",
+   "qtd": 51896
+  },
+  {
+   "ano": "2015",
+   "qtd": 62797
+  },
+  {
+   "ano": "2016",
+   "qtd": 86248
+  },
+  {
+   "ano": "2017",
+   "qtd": 123470
+  },
+  {
+   "ano": "2018",
+   "qtd": 112360
+  },
+  {
+   "ano": "2019",
+   "qtd": 210143
+  },
+  {
+   "ano": "2020",
+   "qtd": 210383
+  },
+  {
+   "ano": "2021",
+   "qtd": 206477
+  },
+  {
+   "ano": "2022",
+   "qtd": 228249
+  },
+  {
+   "ano": "2023",
+   "qtd": 263178
+  },
+  {
+   "ano": "2024",
+   "qtd": 327993
+  },
+  {
+   "ano": "2025",
+   "qtd": 367063
+  },
+  {
+   "ano": "2026",
+   "qtd": 297185
+  }
+ ],
+ "temas": {
+  "cp-121": {
+   "total": 0,
+   "por_assunto": {
+    "3370": 0,
+    "3371": 0,
+    "3372": 0
+   }
+  },
+  "cp-155": {
+   "total": 0,
+   "por_assunto": {
+    "3416": 0,
+    "3417": 0,
+    "5564": 0,
+    "5565": 0,
+    "9675": 0,
+    "9676": 0
+   }
+  },
+  "cp-157": {
+   "total": 0,
+   "por_assunto": {
+    "3419": 0,
+    "5566": 0,
+    "5567": 0,
+    "9678": 0
+   }
+  },
+  "ld-33": {
+   "total": 0,
+   "por_assunto": {
+    "3608": 0,
+    "9859": 0
+   }
+  }
+ },
+ "parte_mais_antiga_em": "2026-11-21T14:57:27+00:00"
 }

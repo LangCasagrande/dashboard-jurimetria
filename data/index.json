@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-06T19:31:10+00:00",
+ "gerado_em": "2026-12-07T22:00:14+00:00",
  "fonte": "API Pública do DataJud (CNJ)",
  "tribunais": [
   {
@@ -874,10 +874,11 @@
    "total": 2868796,
    "pct_eletronico": 100.0,
    "classe_principal": "Procedimento Comum Cível",
-   "ultimo_mes": null,
-   "ultimo_ano": null,
-   "atualizado_em": "2026-12-06T19:29:29+00:00",
+   "ultimo_mes": "2026-10",
+   "ultimo_ano": 2026,
+   "atualizado_em": "2026-12-07T17:02:25+00:00",
    "partes": [
+    "anual",
     "assuntos",
     "classes",
     "formatos",
@@ -885,6 +886,7 @@
     "mensal",
     "orgaos",
     "sistemas",
+    "temas",
     "total"
    ]
   },
@@ -896,16 +898,19 @@
    "total": 2681566,
    "pct_eletronico": 99.5,
    "classe_principal": "Ação Trabalhista - Rito Ordinário",
-   "ultimo_mes": null,
-   "ultimo_ano": null,
-   "atualizado_em": "2026-11-21T15:10:01+00:00",
+   "ultimo_mes": "2026-09",
+   "ultimo_ano": 2026,
+   "atualizado_em": "2026-12-07T17:35:38+00:00",
    "partes": [
+    "anual",
     "assuntos",
     "classes",
     "formatos",
     "graus",
     "mensal",
+    "orgaos",
     "sistemas",
+    "temas",
     "total"
    ]
   },
@@ -914,13 +919,14 @@
    "sigla": "TRT2",
    "nome": "Tribunal Regional do Trabalho da 2ª Região",
    "ramo": "Trabalho",
-   "total": 2171513,
+   "total": 5432427,
    "pct_eletronico": 100.0,
    "classe_principal": "Ação Trabalhista - Rito Ordinário",
-   "ultimo_mes": null,
-   "ultimo_ano": null,
-   "atualizado_em": "2026-11-21T15:31:49+00:00",
+   "ultimo_mes": "2026-09",
+   "ultimo_ano": 2026,
+   "atualizado_em": "2026-12-07T17:48:04+00:00",
    "partes": [
+    "anual",
     "assuntos",
     "classes",
     "formatos",
@@ -928,6 +934,7 @@
     "mensal",
     "orgaos",
     "sistemas",
+    "temas",
     "total"
    ]
   },
@@ -939,10 +946,11 @@
    "total": 4327695,
    "pct_eletronico": 82.9,
    "classe_principal": "Ação Trabalhista - Rito Sumaríssimo",
-   "ultimo_mes": "2025-04",
-   "ultimo_ano": null,
-   "atualizado_em": "2026-11-21T15:40:11+00:00",
+   "ultimo_mes": "2026-10",
+   "ultimo_ano": 2026,
+   "atualizado_em": "2026-12-07T17:50:30+00:00",
    "partes": [
+    "anual",
     "assuntos",
     "classes",
     "formatos",
@@ -950,6 +958,7 @@
     "mensal",
     "orgaos",
     "sistemas",
+    "temas",
     "total"
    ]
   },
@@ -959,16 +968,21 @@
    "nome": "Tribunal Regional do Trabalho da 4ª Região",
    "ramo": "Trabalho",
    "total": 2074334,
-   "pct_eletronico": null,
+   "pct_eletronico": 100.0,
    "classe_principal": "Ação Trabalhista - Rito Ordinário",
-   "ultimo_mes": null,
-   "ultimo_ano": null,
-   "atualizado_em": "2026-11-21T16:18:53+00:00",
+   "ultimo_mes": "2026-10",
+   "ultimo_ano": 2026,
+   "atualizado_em": "2026-12-07T17:54:46+00:00",
    "partes": [
+    "anual",
+    "assuntos",
     "classes",
+    "formatos",
+    "graus",
     "mensal",
     "orgaos",
     "sistemas",
+    "temas",
     "total"
    ]
   },
@@ -977,12 +991,12 @@
    "sigla": "TRT5",
    "nome": "Tribunal Regional do Trabalho da 5ª Região",
    "ramo": "Trabalho",
-   "total": 134062,
+   "total": 1346803,
    "pct_eletronico": 100.0,
    "classe_principal": "Ação Trabalhista - Rito Ordinário",
-   "ultimo_mes": null,
+   "ultimo_mes": "2026-10",
    "ultimo_ano": null,
-   "atualizado_em": "2026-11-21T16:28:28+00:00",
+   "atualizado_em": "2026-12-07T18:29:47+00:00",
    "partes": [
     "assuntos",
     "classes",
@@ -1002,10 +1016,11 @@
    "total": 1023226,
    "pct_eletronico": 100.0,
    "classe_principal": "Ação Trabalhista - Rito Ordinário",
-   "ultimo_mes": null,
-   "ultimo_ano": null,
-   "atualizado_em": "2026-11-21T16:57:12+00:00",
+   "ultimo_mes": "2026-09",
+   "ultimo_ano": 2026,
+   "atualizado_em": "2026-12-07T18:52:01+00:00",
    "partes": [
+    "anual",
     "assuntos",
     "classes",
     "formatos",
@@ -1013,6 +1028,7 @@
     "mensal",
     "orgaos",
     "sistemas",
+    "temas",
     "total"
    ]
   },
@@ -1024,10 +1040,11 @@
    "total": 726204,
    "pct_eletronico": 100.0,
    "classe_principal": "Ação Trabalhista - Rito Sumaríssimo",
-   "ultimo_mes": "2025-03",
-   "ultimo_ano": null,
-   "atualizado_em": "2026-11-21T17:09:39+00:00",
+   "ultimo_mes": "2026-09",
+   "ultimo_ano": 2026,
+   "atualizado_em": "2026-12-07T19:14:27+00:00",
    "partes": [
+    "anual",
     "assuntos",
     "classes",
     "formatos",
@@ -1035,6 +1052,7 @@
     "mensal",
     "orgaos",
     "sistemas",
+    "temas",
     "total"
    ]
   },
@@ -1046,10 +1064,11 @@
    "total": 605467,
    "pct_eletronico": 99.6,
    "classe_principal": "Ação Trabalhista - Rito Ordinário",
-   "ultimo_mes": null,
-   "ultimo_ano": null,
-   "atualizado_em": "2026-11-21T17:22:22+00:00",
+   "ultimo_mes": "2026-10",
+   "ultimo_ano": 2026,
+   "atualizado_em": "2026-12-07T19:19:07+00:00",
    "partes": [
+    "anual",
     "assuntos",
     "classes",
     "formatos",
@@ -1057,6 +1076,7 @@
     "mensal",
     "orgaos",
     "sistemas",
+    "temas",
     "total"
    ]
   },
@@ -1068,10 +1088,11 @@
    "total": 1623704,
    "pct_eletronico": 100.0,
    "classe_principal": "Ação Trabalhista - Rito Ordinário",
-   "ultimo_mes": null,
-   "ultimo_ano": null,
-   "atualizado_em": "2026-11-21T17:35:57+00:00",
+   "ultimo_mes": "2026-10",
+   "ultimo_ano": 2026,
+   "atualizado_em": "2026-12-07T19:24:09+00:00",
    "partes": [
+    "anual",
     "assuntos",
     "classes",
     "formatos",
@@ -1079,6 +1100,7 @@
     "mensal",
     "orgaos",
     "sistemas",
+    "temas",
     "total"
    ]
   },
@@ -1087,20 +1109,23 @@
    "sigla": "TRT10",
    "nome": "Tribunal Regional do Trabalho da 10ª Região",
    "ramo": "Trabalho",
-   "total": null,
+   "total": 651842,
    "pct_eletronico": 100.0,
    "classe_principal": "Ação Trabalhista - Rito Ordinário",
-   "ultimo_mes": null,
-   "ultimo_ano": null,
-   "atualizado_em": "2026-11-21T18:07:23+00:00",
+   "ultimo_mes": "2026-10",
+   "ultimo_ano": 2026,
+   "atualizado_em": "2026-12-07T19:28:34+00:00",
    "partes": [
+    "anual",
     "assuntos",
     "classes",
     "formatos",
     "graus",
     "mensal",
     "orgaos",
-    "sistemas"
+    "sistemas",
+    "temas",
+    "total"
    ]
   },
   {
@@ -1111,10 +1136,11 @@
    "total": 407942,
    "pct_eletronico": 100.0,
    "classe_principal": "Ação Trabalhista - Rito Ordinário",
-   "ultimo_mes": null,
-   "ultimo_ano": null,
-   "atualizado_em": "2026-11-21T18:23:31+00:00",
+   "ultimo_mes": "2026-10",
+   "ultimo_ano": 2026,
+   "atualizado_em": "2026-12-07T19:32:45+00:00",
    "partes": [
+    "anual",
     "assuntos",
     "classes",
     "formatos",
@@ -1122,6 +1148,7 @@
     "mensal",
     "orgaos",
     "sistemas",
+    "temas",
     "total"
    ]
   },
@@ -1133,10 +1160,11 @@
    "total": 1005717,
    "pct_eletronico": 100.0,
    "classe_principal": "Ação Trabalhista - Rito Ordinário",
-   "ultimo_mes": null,
-   "ultimo_ano": null,
-   "atualizado_em": "2026-11-21T18:49:45+00:00",
+   "ultimo_mes": "2026-09",
+   "ultimo_ano": 2026,
+   "atualizado_em": "2026-12-07T19:35:22+00:00",
    "partes": [
+    "anual",
     "assuntos",
     "classes",
     "formatos",
@@ -1144,6 +1172,7 @@
     "mensal",
     "orgaos",
     "sistemas",
+    "temas",
     "total"
    ]
   },
@@ -1155,10 +1184,11 @@
    "total": 355331,
    "pct_eletronico": 100.0,
    "classe_principal": "Ação Trabalhista - Rito Sumaríssimo",
-   "ultimo_mes": "2025-04",
-   "ultimo_ano": null,
-   "atualizado_em": "2026-11-22T13:12:46+00:00",
+   "ultimo_mes": "2026-09",
+   "ultimo_ano": 2026,
+   "atualizado_em": "2026-12-07T19:38:10+00:00",
    "partes": [
+    "anual",
     "assuntos",
     "classes",
     "formatos",
@@ -1166,6 +1196,7 @@
     "mensal",
     "orgaos",
     "sistemas",
+    "temas",
     "total"
    ]
   },
@@ -1174,20 +1205,23 @@
    "sigla": "TRT14",
    "nome": "Tribunal Regional do Trabalho da 14ª Região",
    "ramo": "Trabalho",
-   "total": null,
+   "total": 271388,
    "pct_eletronico": 99.9,
    "classe_principal": "Ação Trabalhista - Rito Ordinário",
-   "ultimo_mes": null,
-   "ultimo_ano": null,
-   "atualizado_em": "2026-11-22T13:28:45+00:00",
+   "ultimo_mes": "2026-09",
+   "ultimo_ano": 2026,
+   "atualizado_em": "2026-12-07T19:41:55+00:00",
    "partes": [
+    "anual",
     "assuntos",
     "classes",
     "formatos",
     "graus",
     "mensal",
     "orgaos",
-    "sistemas"
+    "sistemas",
+    "temas",
+    "total"
    ]
   },
   {
@@ -1198,10 +1232,11 @@
    "total": 3846488,
    "pct_eletronico": 99.8,
    "classe_principal": "Ação Trabalhista - Rito Ordinário",
-   "ultimo_mes": null,
-   "ultimo_ano": null,
-   "atualizado_em": "2026-11-22T13:39:03+00:00",
+   "ultimo_mes": "2026-10",
+   "ultimo_ano": 2026,
+   "atualizado_em": "2026-12-07T19:49:55+00:00",
    "partes": [
+    "anual",
     "assuntos",
     "classes",
     "formatos",
@@ -1209,6 +1244,7 @@
     "mensal",
     "orgaos",
     "sistemas",
+    "temas",
     "total"
    ]
   },
@@ -1220,10 +1256,11 @@
    "total": 442095,
    "pct_eletronico": 100.0,
    "classe_principal": "Ação Trabalhista - Rito Ordinário",
-   "ultimo_mes": "2025-04",
-   "ultimo_ano": null,
-   "atualizado_em": "2026-11-22T13:51:26+00:00",
+   "ultimo_mes": "2026-10",
+   "ultimo_ano": 2026,
+   "atualizado_em": "2026-12-07T19:52:43+00:00",
    "partes": [
+    "anual",
     "assuntos",
     "classes",
     "formatos",
@@ -1231,6 +1268,7 @@
     "mensal",
     "orgaos",
     "sistemas",
+    "temas",
     "total"
    ]
   },
@@ -1242,10 +1280,11 @@
    "total": 625108,
    "pct_eletronico": 100.0,
    "classe_principal": "Ação Trabalhista - Rito Ordinário",
-   "ultimo_mes": "2025-05",
-   "ultimo_ano": null,
-   "atualizado_em": "2026-11-22T14:04:00+00:00",
+   "ultimo_mes": "2026-10",
+   "ultimo_ano": 2026,
+   "atualizado_em": "2026-12-07T20:09:46+00:00",
    "partes": [
+    "anual",
     "assuntos",
     "classes",
     "formatos",
@@ -1253,6 +1292,7 @@
     "mensal",
     "orgaos",
     "sistemas",
+    "temas",
     "total"
    ]
   },
@@ -1264,10 +1304,11 @@
    "total": 854676,
    "pct_eletronico": 100.0,
    "classe_principal": "Ação Trabalhista - Rito Ordinário",
-   "ultimo_mes": null,
-   "ultimo_ano": null,
-   "atualizado_em": "2026-11-22T14:18:02+00:00",
+   "ultimo_mes": "2026-10",
+   "ultimo_ano": 2026,
+   "atualizado_em": "2026-12-07T20:11:12+00:00",
    "partes": [
+    "anual",
     "assuntos",
     "classes",
     "formatos",
@@ -1275,6 +1316,7 @@
     "mensal",
     "orgaos",
     "sistemas",
+    "temas",
     "total"
    ]
   },
@@ -1286,10 +1328,11 @@
    "total": 454624,
    "pct_eletronico": 100.0,
    "classe_principal": "Ação Trabalhista - Rito Ordinário",
-   "ultimo_mes": null,
-   "ultimo_ano": null,
-   "atualizado_em": "2026-11-22T14:25:45+00:00",
+   "ultimo_mes": "2026-10",
+   "ultimo_ano": 2026,
+   "atualizado_em": "2026-12-07T20:14:58+00:00",
    "partes": [
+    "anual",
     "assuntos",
     "classes",
     "formatos",
@@ -1297,6 +1340,7 @@
     "mensal",
     "orgaos",
     "sistemas",
+    "temas",
     "total"
    ]
   },
@@ -1308,10 +1352,11 @@
    "total": 245333,
    "pct_eletronico": 100.0,
    "classe_principal": "Ação Trabalhista - Rito Ordinário",
-   "ultimo_mes": null,
-   "ultimo_ano": null,
-   "atualizado_em": "2026-11-22T14:30:03+00:00",
+   "ultimo_mes": "2026-10",
+   "ultimo_ano": 2026,
+   "atualizado_em": "2026-12-07T20:26:00+00:00",
    "partes": [
+    "anual",
     "assuntos",
     "classes",
     "formatos",
@@ -1319,6 +1364,7 @@
     "mensal",
     "orgaos",
     "sistemas",
+    "temas",
     "total"
    ]
   },
@@ -1330,10 +1376,11 @@
    "total": 274794,
    "pct_eletronico": 100.0,
    "classe_principal": "Ação Trabalhista - Rito Sumaríssimo",
-   "ultimo_mes": null,
-   "ultimo_ano": null,
-   "atualizado_em": "2026-11-22T14:35:57+00:00",
+   "ultimo_mes": "2026-10",
+   "ultimo_ano": 2026,
+   "atualizado_em": "2026-12-07T20:38:03+00:00",
    "partes": [
+    "anual",
     "assuntos",
     "classes",
     "formatos",
@@ -1341,6 +1388,7 @@
     "mensal",
     "orgaos",
     "sistemas",
+    "temas",
     "total"
    ]
   },
@@ -1352,10 +1400,11 @@
    "total": 281154,
    "pct_eletronico": 100.0,
    "classe_principal": "Ação Trabalhista - Rito Ordinário",
-   "ultimo_mes": null,
-   "ultimo_ano": null,
-   "atualizado_em": "2026-11-22T14:40:08+00:00",
+   "ultimo_mes": "2026-11",
+   "ultimo_ano": 2026,
+   "atualizado_em": "2026-12-07T20:49:11+00:00",
    "partes": [
+    "anual",
     "assuntos",
     "classes",
     "formatos",
@@ -1363,6 +1412,7 @@
     "mensal",
     "orgaos",
     "sistemas",
+    "temas",
     "total"
    ]
   },
@@ -1374,10 +1424,11 @@
    "total": 370319,
    "pct_eletronico": 100.0,
    "classe_principal": "Ação Trabalhista - Rito Ordinário",
-   "ultimo_mes": null,
-   "ultimo_ano": null,
-   "atualizado_em": "2026-11-22T14:47:31+00:00",
+   "ultimo_mes": "2026-10",
+   "ultimo_ano": 2026,
+   "atualizado_em": "2026-12-07T20:57:19+00:00",
    "partes": [
+    "anual",
     "assuntos",
     "classes",
     "formatos",
@@ -1385,6 +1436,7 @@
     "mensal",
     "orgaos",
     "sistemas",
+    "temas",
     "total"
    ]
   },
@@ -1396,10 +1448,11 @@
    "total": 344561,
    "pct_eletronico": 100.0,
    "classe_principal": "Ação Trabalhista - Rito Ordinário",
-   "ultimo_mes": null,
-   "ultimo_ano": null,
-   "atualizado_em": "2026-11-22T14:54:26+00:00",
+   "ultimo_mes": "2026-10",
+   "ultimo_ano": 2026,
+   "atualizado_em": "2026-12-07T21:14:50+00:00",
    "partes": [
+    "anual",
     "assuntos",
     "classes",
     "formatos",
@@ -1407,6 +1460,7 @@
     "mensal",
     "orgaos",
     "sistemas",
+    "temas",
     "total"
    ]
   },
@@ -1418,10 +1472,11 @@
    "total": 22487,
    "pct_eletronico": 98.7,
    "classe_principal": "Registro de Candidatura",
-   "ultimo_mes": null,
-   "ultimo_ano": null,
-   "atualizado_em": "2026-11-22T14:58:58+00:00",
+   "ultimo_mes": "2026-09",
+   "ultimo_ano": 2026,
+   "atualizado_em": "2026-12-07T21:38:32+00:00",
    "partes": [
+    "anual",
     "assuntos",
     "classes",
     "formatos",
@@ -1429,6 +1484,7 @@
     "mensal",
     "orgaos",
     "sistemas",
+    "temas",
     "total"
    ]
   },
@@ -1440,10 +1496,11 @@
    "total": 60802,
    "pct_eletronico": 96.4,
    "classe_principal": "Registro de Candidatura",
-   "ultimo_mes": null,
-   "ultimo_ano": null,
-   "atualizado_em": "2026-11-22T15:09:19+00:00",
+   "ultimo_mes": "2026-07",
+   "ultimo_ano": 2026,
+   "atualizado_em": "2026-12-07T21:42:08+00:00",
    "partes": [
+    "anual",
     "assuntos",
     "classes",
     "formatos",
@@ -1451,6 +1508,7 @@
     "mensal",
     "orgaos",
     "sistemas",
+    "temas",
     "total"
    ]
   },
@@ -1462,10 +1520,11 @@
    "total": 81011,
    "pct_eletronico": 93.4,
    "classe_principal": "Registro de Candidatura",
-   "ultimo_mes": null,
-   "ultimo_ano": null,
-   "atualizado_em": "2026-11-22T15:18:28+00:00",
+   "ultimo_mes": "2026-07",
+   "ultimo_ano": 2026,
+   "atualizado_em": "2026-12-07T21:59:15+00:00",
    "partes": [
+    "anual",
     "assuntos",
     "classes",
     "formatos",
@@ -1473,6 +1532,7 @@
     "mensal",
     "orgaos",
     "sistemas",
+    "temas",
     "total"
    ]
   },
@@ -1486,7 +1546,7 @@
    "classe_principal": "Registro de Candidatura",
    "ultimo_mes": null,
    "ultimo_ano": null,
-   "atualizado_em": "2026-11-22T15:27:57+00:00",
+   "atualizado_em": "2026-12-07T22:00:14+00:00",
    "partes": [
     "assuntos",
     "classes",
