@@ -1,4 +1,4 @@
-// Direito Penal anotado: índice de artigos (dados/indice.json) e, para cada artigo, abas com
+// Lei anotada (Direito Penal, Direito Civil…): índice de artigos (dados/indice.json) e, para cada artigo, abas com
 // Texto da lei, Jurisprudência, Notas da doutrina, Jurimetria e Fontes.
 // Regra do projeto: nada é escrito aqui à mão; tudo vem dos dados conferidos, cada item com fonte e data.
 (function () {
@@ -107,7 +107,7 @@
   function blocoDoutrina(d) {
     const notas = (d.notas || []).filter(n => n.aba === 'doutrina');
     const pend = (d.pendentes || []).filter(p => /doutrina/i.test(p.o_que));
-    return `<div class="aviso-doutrina"><strong>Como funcionam estas notas.</strong> Só entra doutrina que aparece em fonte oficial que pode ser aberta e conferida, como as explicações do STJ nos seus informativos e acórdãos, com o trecho original ao lado. Nada é atribuído a um autor sem que a fonte o cite.</div>
+    return `<div class="aviso-doutrina"><strong>Como funcionam estas notas.</strong> Só entra doutrina que aparece em fonte oficial que pode ser aberta e conferida, como as explicações do STJ nos seus informativos e acórdãos e os enunciados das Jornadas de Direito Civil do CJF, com o trecho original ao lado. Nada é atribuído a um autor sem que a fonte o cite.</div>
       <section class="bloco"><h3>Notas da doutrina</h3>
       ${notas.length ? `<div class="notas">${notas.map(cartaoNota).join('')}</div>` : '<p class="muted">Ainda não há notas de doutrina conferidas para este artigo.</p>'}</section>
       ${pend.length ? `<p class="muted" style="margin-top:1rem">${pend.map(p => `<strong>${esc(p.o_que)}:</strong> ${esc(p.motivo)}`).join('<br>')}</p>` : ''}`;
@@ -116,6 +116,7 @@
   // ---------- Jurimetria ----------
   function blocoJurimetria(d, temas) {
     const tema = temas?.temas?.[d.tema_jurimetria];
+    if (!d.tema_jurimetria) return '<p class="muted">Este tema ainda não tem contagem de processos por assunto no JusLab.IA.</p>';
     if (!tema?.tribunais?.length) return '<p class="muted">Os números deste artigo ainda não foram coletados. O coletor do JusLab.IA busca esses dados na API Pública do DataJud toda madrugada.</p>';
     const ts = tema.tribunais.filter(t => t.total > 0);
     const total = ts.reduce((s, t) => s + t.total, 0);
@@ -154,7 +155,7 @@
   function abaAtual() { const h = location.hash.replace('#', ''); return ABAS.some(([id]) => id === h) ? h : 'texto'; }
 
   function render(indice, d, temas, artigoId) {
-    document.title = `${d.artigo} · ${d.rubrica} · Direito Penal anotado`;
+    document.title = `${d.artigo} · ${d.rubrica} · ${indice.area || 'Direito Penal'} anotado`;
     const atual = abaAtual();
     const conteudo = { texto: blocoTexto(d), jurisprudencia: blocoJuris(d), doutrina: blocoDoutrina(d), jurimetria: blocoJurimetria(d, temas), fontes: blocoFontes(d) };
     const contagem = { jurisprudencia: (d.sumulas || []).length + (d.temas || []).length + (d.notas || []).filter(n => n.aba === 'jurisprudencia').length, doutrina: (d.notas || []).filter(n => n.aba === 'doutrina').length };
