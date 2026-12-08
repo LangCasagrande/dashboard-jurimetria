@@ -4,14 +4,16 @@
  "nome": "Tribunal Regional do Trabalho da 5ª Região",
  "ramo": "Trabalho",
  "partes_atualizadas_em": {
-  "graus": "2026-12-07T17:55:16+00:00",
-  "formatos": "2026-12-07T17:55:30+00:00",
-  "sistemas": "2026-12-07T18:05:13+00:00",
-  "classes": "2026-12-07T18:06:50+00:00",
+  "graus": "2026-12-08T16:13:31+00:00",
+  "formatos": "2026-12-08T16:19:17+00:00",
+  "sistemas": "2026-12-08T16:19:52+00:00",
+  "classes": "2026-12-08T16:29:21+00:00",
   "assuntos": "2026-12-07T18:07:21+00:00",
-  "orgaos": "2026-11-21T16:25:33+00:00",
-  "total": "2026-12-07T18:18:13+00:00",
-  "mensal": "2026-12-07T18:29:47+00:00"
+  "orgaos": "2026-12-08T16:42:01+00:00",
+  "total": "2026-12-08T16:53:42+00:00",
+  "mensal": "2026-12-08T16:57:11+00:00",
+  "anual": "2026-12-08T16:55:40+00:00",
+  "temas": "2026-12-08T16:58:05+00:00"
  },
  "graus": [
   {
@@ -166,63 +168,63 @@
  "orgaos": [
   {
    "nome": "Vara do Trabalho de Itapetinga",
-   "qtd": 10855
+   "qtd": 18090
   },
   {
    "nome": "Vara do Trabalho de Porto Seguro",
-   "qtd": 10665
+   "qtd": 18044
   },
   {
    "nome": "Vara do Trabalho de Conceição do Coité",
-   "qtd": 10578
+   "qtd": 17581
   },
   {
    "nome": "Vara do Trabalho de Barreiras",
-   "qtd": 10570
+   "qtd": 17471
   },
   {
    "nome": "2ª Vara do Trabalho de Alagoinhas",
-   "qtd": 9216
+   "qtd": 15433
   },
   {
    "nome": "1ª Vara do Trabalho de Alagoinhas",
-   "qtd": 9196
+   "qtd": 15246
   },
   {
    "nome": "1ª Vara do Trabalho de Vitória da Conquista",
-   "qtd": 9103
+   "qtd": 15145
   },
   {
    "nome": "2ª Vara do Trabalho de Vitória da Conquista",
-   "qtd": 9057
+   "qtd": 15100
   },
   {
    "nome": "Vara do Trabalho de Guanambi",
-   "qtd": 8903
+   "qtd": 14751
   },
   {
    "nome": "Vara do Trabalho de Santo Antônio de Jesus",
-   "qtd": 8760
+   "qtd": 14635
   },
   {
    "nome": "Gab. Des. Marcelo Rodrigues Prata",
-   "qtd": 8680
+   "qtd": 14426
   },
   {
    "nome": "Gab. Des. Margareth Rodrigues Costa",
-   "qtd": 8629
-  },
-  {
-   "nome": "Vara do Trabalho de Eunápolis",
-   "qtd": 8600
+   "qtd": 14406
   },
   {
    "nome": "1ª Vara do Trabalho de Candeias",
-   "qtd": 8584
+   "qtd": 14393
+  },
+  {
+   "nome": "Vara do Trabalho de Eunápolis",
+   "qtd": 14259
   },
   {
    "nome": "Vara do Trabalho de Santo Amaro",
-   "qtd": 8455
+   "qtd": 14206
   }
  ],
  "total": 1346803,
@@ -377,17 +379,164 @@
   }
  ],
  "erros": {
-  "orgaos": "HTTP 429: {\"error\":{\"root_cause\":[],\"type\":\"search_phase_execution_exception\",\"reason\":\"\",\"phase\":\"fetch\",\"grouped\":true,\"failed_shards\":[],\"caused_by\":{\"type\":\"es_reject",
-  "anual": "resposta parcial: 4 de 10 shards falharam",
-  "temas": "HTTP 429: {\"error\":{\"root_cause\":[{\"type\":\"es_rejected_execution_exception\",\"reason\":\"rejected execution of TimedRunnable{original=ActionRunnable#wrap[org.elasticsearch.s"
+  "assuntos": "HTTP 504: <html>\r <head><title>504 Gateway Time-out</title></head>\r <body>\r <center><h1>504 Gateway Time-out</h1></center>\r <hr><center>NSX LB</center>\r </body>\r </html>\r"
  },
- "atualizado_em": "2026-12-07T18:29:47+00:00",
+ "atualizado_em": "2026-12-08T16:58:05+00:00",
  "totais_partes": {
   "graus": 1346803,
   "formatos": 1346803,
   "sistemas": 1346803,
   "classes": 1346803,
-  "assuntos": 1346803
+  "assuntos": 1346803,
+  "orgaos": 1346803,
+  "temas": 0
  },
- "parte_mais_antiga_em": ""
+ "parte_mais_antiga_em": "2026-12-07T18:07:21+00:00",
+ "anual": [
+  {
+   "ano": "2000",
+   "qtd": 1324
+  },
+  {
+   "ano": "2001",
+   "qtd": 1556
+  },
+  {
+   "ano": "2002",
+   "qtd": 1508
+  },
+  {
+   "ano": "2003",
+   "qtd": 1762
+  },
+  {
+   "ano": "2004",
+   "qtd": 2379
+  },
+  {
+   "ano": "2005",
+   "qtd": 4420
+  },
+  {
+   "ano": "2006",
+   "qtd": 5246
+  },
+  {
+   "ano": "2007",
+   "qtd": 5401
+  },
+  {
+   "ano": "2008",
+   "qtd": 6575
+  },
+  {
+   "ano": "2009",
+   "qtd": 8271
+  },
+  {
+   "ano": "2010",
+   "qtd": 9758
+  },
+  {
+   "ano": "2011",
+   "qtd": 13450
+  },
+  {
+   "ano": "2012",
+   "qtd": 15911
+  },
+  {
+   "ano": "2013",
+   "qtd": 25646
+  },
+  {
+   "ano": "2014",
+   "qtd": 34310
+  },
+  {
+   "ano": "2015",
+   "qtd": 40671
+  },
+  {
+   "ano": "2016",
+   "qtd": 52726
+  },
+  {
+   "ano": "2017",
+   "qtd": 70793
+  },
+  {
+   "ano": "2018",
+   "qtd": 57012
+  },
+  {
+   "ano": "2019",
+   "qtd": 104208
+  },
+  {
+   "ano": "2020",
+   "qtd": 98030
+  },
+  {
+   "ano": "2021",
+   "qtd": 92754
+  },
+  {
+   "ano": "2022",
+   "qtd": 101800
+  },
+  {
+   "ano": "2023",
+   "qtd": 115238
+  },
+  {
+   "ano": "2024",
+   "qtd": 144496
+  },
+  {
+   "ano": "2025",
+   "qtd": 167386
+  },
+  {
+   "ano": "2026",
+   "qtd": 137364
+  }
+ ],
+ "temas": {
+  "cp-121": {
+   "total": 0,
+   "por_assunto": {
+    "3370": 0,
+    "3371": 0,
+    "3372": 0
+   }
+  },
+  "cp-155": {
+   "total": 0,
+   "por_assunto": {
+    "3416": 0,
+    "3417": 0,
+    "5564": 0,
+    "5565": 0,
+    "9675": 0,
+    "9676": 0
+   }
+  },
+  "cp-157": {
+   "total": 0,
+   "por_assunto": {
+    "3419": 0,
+    "5566": 0,
+    "5567": 0,
+    "9678": 0
+   }
+  },
+  "ld-33": {
+   "total": 0,
+   "por_assunto": {
+    "3608": 0,
+    "9859": 0
+   }
+  }
+ }
 }

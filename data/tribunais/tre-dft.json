@@ -7,5 +7,6 @@
  "erros": {
   "graus": "HTTP 404: {\"error\":{\"root_cause\":[{\"type\":\"index_not_found_exception\",\"reason\":\"no such index [api_publica_tre-dft]\",\"resource.type\":\"index_or_alias\",\"resource.id\":\"api_p"
  },
- "atualizado_em": null
+ "atualizado_em": null,
+ "parte_mais_antiga_em": ""
 }

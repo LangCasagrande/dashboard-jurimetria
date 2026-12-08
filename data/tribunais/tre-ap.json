@@ -4,29 +4,31 @@
  "nome": "Tribunal Regional Eleitoral do Amapá",
  "ramo": "Eleitoral",
  "partes_atualizadas_em": {
-  "graus": "2026-12-07T22:00:14+00:00",
-  "formatos": "2026-11-22T15:19:45+00:00",
-  "sistemas": "2026-11-22T15:22:41+00:00",
-  "classes": "2026-11-22T15:25:22+00:00",
-  "assuntos": "2026-11-22T15:26:14+00:00",
-  "orgaos": "2026-11-22T15:26:56+00:00",
-  "total": "2026-11-22T15:27:25+00:00",
-  "mensal": "2026-11-22T15:27:57+00:00"
+  "graus": "2026-12-08T16:58:46+00:00",
+  "formatos": "2026-12-08T16:58:55+00:00",
+  "sistemas": "2026-12-08T16:59:20+00:00",
+  "classes": "2026-12-08T16:59:24+00:00",
+  "assuntos": "2026-12-08T16:59:51+00:00",
+  "orgaos": "2026-12-08T16:59:58+00:00",
+  "total": "2026-12-08T17:04:24+00:00",
+  "mensal": "2026-12-08T17:07:29+00:00",
+  "anual": "2026-12-08T17:07:24+00:00",
+  "temas": "2026-12-08T17:07:37+00:00"
  },
  "graus": [
   {
    "nome": "G1",
-   "qtd": 15124
+   "qtd": 15122
   },
   {
    "nome": "G2",
-   "qtd": 5547
+   "qtd": 5546
   }
  ],
  "formatos": [
   {
    "nome": "Eletrônico",
-   "qtd": 20181
+   "qtd": 20178
   },
   {
    "nome": "Físico",
@@ -36,7 +38,7 @@
  "sistemas": [
   {
    "nome": "PJe",
-   "qtd": 20181
+   "qtd": 20178
   },
   {
    "nome": "Inválido",
@@ -94,7 +96,7 @@
   },
   {
    "nome": "Inquérito Policial",
-   "qtd": 183
+   "qtd": 182
   },
   {
    "nome": "Filiação Partidária",
@@ -178,11 +180,11 @@
   },
   {
    "nome": "6 ª ZONA ELEITORAL - SANTANA- AP",
-   "qtd": 1694
+   "qtd": 1693
   },
   {
    "nome": "7 ª ZONA ELEITORAL - LARANJAL DO JARI- AP",
-   "qtd": 1610
+   "qtd": 1609
   },
   {
    "nome": "12 ª ZONA ELEITORAL - PORTO GRANDE- AP",
@@ -229,22 +231,314 @@
    "qtd": 630
   }
  ],
- "total": 20671,
- "mensal": [],
- "erros": {
-  "formatos": "orçamento de tempo esgotado",
-  "sistemas": "orçamento de tempo esgotado",
-  "classes": "orçamento de tempo esgotado",
-  "assuntos": "orçamento de tempo esgotado",
-  "orgaos": "orçamento de tempo esgotado",
-  "total": "orçamento de tempo esgotado",
-  "anual": "orçamento de tempo esgotado",
-  "mensal": "orçamento de tempo esgotado",
-  "temas": "orçamento de tempo esgotado"
- },
- "atualizado_em": "2026-12-07T22:00:14+00:00",
+ "total": 20668,
+ "mensal": [
+  {
+   "mes": "2023-12",
+   "qtd": 22
+  },
+  {
+   "mes": "2024-01",
+   "qtd": 37
+  },
+  {
+   "mes": "2024-02",
+   "qtd": 105
+  },
+  {
+   "mes": "2024-03",
+   "qtd": 72
+  },
+  {
+   "mes": "2024-04",
+   "qtd": 91
+  },
+  {
+   "mes": "2024-05",
+   "qtd": 130
+  },
+  {
+   "mes": "2024-06",
+   "qtd": 214
+  },
+  {
+   "mes": "2024-07",
+   "qtd": 154
+  },
+  {
+   "mes": "2024-08",
+   "qtd": 1809
+  },
+  {
+   "mes": "2024-09",
+   "qtd": 1780
+  },
+  {
+   "mes": "2024-10",
+   "qtd": 153
+  },
+  {
+   "mes": "2024-11",
+   "qtd": 192
+  },
+  {
+   "mes": "2024-12",
+   "qtd": 62
+  },
+  {
+   "mes": "2025-01",
+   "qtd": 41
+  },
+  {
+   "mes": "2025-02",
+   "qtd": 47
+  },
+  {
+   "mes": "2025-03",
+   "qtd": 49
+  },
+  {
+   "mes": "2025-04",
+   "qtd": 21
+  },
+  {
+   "mes": "2025-05",
+   "qtd": 37
+  },
+  {
+   "mes": "2025-06",
+   "qtd": 218
+  },
+  {
+   "mes": "2025-07",
+   "qtd": 160
+  },
+  {
+   "mes": "2025-08",
+   "qtd": 57
+  },
+  {
+   "mes": "2025-09",
+   "qtd": 30
+  },
+  {
+   "mes": "2025-10",
+   "qtd": 24
+  },
+  {
+   "mes": "2025-11",
+   "qtd": 47
+  },
+  {
+   "mes": "2025-12",
+   "qtd": 22
+  },
+  {
+   "mes": "2026-01",
+   "qtd": 32
+  },
+  {
+   "mes": "2026-02",
+   "qtd": 62
+  },
+  {
+   "mes": "2026-03",
+   "qtd": 80
+  },
+  {
+   "mes": "2026-04",
+   "qtd": 80
+  },
+  {
+   "mes": "2026-05",
+   "qtd": 94
+  },
+  {
+   "mes": "2026-06",
+   "qtd": 103
+  },
+  {
+   "mes": "2026-07",
+   "qtd": 283
+  },
+  {
+   "mes": "2026-08",
+   "qtd": 252
+  },
+  {
+   "mes": "2026-09",
+   "qtd": 531
+  },
+  {
+   "mes": "2026-10",
+   "qtd": 111
+  },
+  {
+   "mes": "2026-11",
+   "qtd": 64
+  },
+  {
+   "mes": "2026-12",
+   "qtd": 0
+  }
+ ],
+ "erros": {},
+ "atualizado_em": "2026-12-08T17:07:37+00:00",
  "totais_partes": {
-  "graus": 20671
+  "graus": 20668,
+  "formatos": 20668,
+  "sistemas": 20668,
+  "classes": 20668,
+  "assuntos": 20668,
+  "orgaos": 20668,
+  "temas": 2
  },
- "parte_mais_antiga_em": ""
+ "parte_mais_antiga_em": "2026-12-08T16:58:46+00:00",
+ "anual": [
+  {
+   "ano": "2000",
+   "qtd": 0
+  },
+  {
+   "ano": "2001",
+   "qtd": 0
+  },
+  {
+   "ano": "2002",
+   "qtd": 0
+  },
+  {
+   "ano": "2003",
+   "qtd": 0
+  },
+  {
+   "ano": "2004",
+   "qtd": 0
+  },
+  {
+   "ano": "2005",
+   "qtd": 0
+  },
+  {
+   "ano": "2006",
+   "qtd": 12
+  },
+  {
+   "ano": "2007",
+   "qtd": 2
+  },
+  {
+   "ano": "2008",
+   "qtd": 4
+  },
+  {
+   "ano": "2009",
+   "qtd": 0
+  },
+  {
+   "ano": "2010",
+   "qtd": 2
+  },
+  {
+   "ano": "2011",
+   "qtd": 4
+  },
+  {
+   "ano": "2012",
+   "qtd": 81
+  },
+  {
+   "ano": "2013",
+   "qtd": 17
+  },
+  {
+   "ano": "2014",
+   "qtd": 61
+  },
+  {
+   "ano": "2015",
+   "qtd": 23
+  },
+  {
+   "ano": "2016",
+   "qtd": 101
+  },
+  {
+   "ano": "2017",
+   "qtd": 50
+  },
+  {
+   "ano": "2018",
+   "qtd": 1164
+  },
+  {
+   "ano": "2019",
+   "qtd": 493
+  },
+  {
+   "ano": "2020",
+   "qtd": 7096
+  },
+  {
+   "ano": "2021",
+   "qtd": 907
+  },
+  {
+   "ano": "2022",
+   "qtd": 2618
+  },
+  {
+   "ano": "2023",
+   "qtd": 789
+  },
+  {
+   "ano": "2024",
+   "qtd": 4799
+  },
+  {
+   "ano": "2025",
+   "qtd": 753
+  },
+  {
+   "ano": "2026",
+   "qtd": 1692
+  }
+ ],
+ "temas": {
+  "cp-121": {
+   "total": 0,
+   "por_assunto": {
+    "3370": 0,
+    "3371": 0,
+    "3372": 0
+   }
+  },
+  "cp-155": {
+   "total": 0,
+   "por_assunto": {
+    "3416": 0,
+    "3417": 0,
+    "5564": 0,
+    "5565": 0,
+    "9675": 0,
+    "9676": 0
+   }
+  },
+  "cp-157": {
+   "total": 0,
+   "por_assunto": {
+    "3419": 0,
+    "5566": 0,
+    "5567": 0,
+    "9678": 0
+   }
+  },
+  "ld-33": {
+   "total": 2,
+   "por_assunto": {
+    "3608": 2,
+    "9859": 0
+   }
+  }
+ }
 }

@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-07T22:00:14+00:00",
+ "gerado_em": "2026-12-08T21:33:29+00:00",
  "fonte": "API Pública do DataJud (CNJ)",
  "tribunais": [
   {
@@ -995,9 +995,10 @@
    "pct_eletronico": 100.0,
    "classe_principal": "Ação Trabalhista - Rito Ordinário",
    "ultimo_mes": "2026-10",
-   "ultimo_ano": null,
-   "atualizado_em": "2026-12-07T18:29:47+00:00",
+   "ultimo_ano": 2026,
+   "atualizado_em": "2026-12-08T16:58:05+00:00",
    "partes": [
+    "anual",
     "assuntos",
     "classes",
     "formatos",
@@ -1005,6 +1006,7 @@
     "mensal",
     "orgaos",
     "sistemas",
+    "temas",
     "total"
    ]
   },
@@ -1541,13 +1543,14 @@
    "sigla": "TRE-AP",
    "nome": "Tribunal Regional Eleitoral do Amapá",
    "ramo": "Eleitoral",
-   "total": 20671,
+   "total": 20668,
    "pct_eletronico": 97.6,
    "classe_principal": "Registro de Candidatura",
-   "ultimo_mes": null,
-   "ultimo_ano": null,
-   "atualizado_em": "2026-12-07T22:00:14+00:00",
+   "ultimo_mes": "2026-10",
+   "ultimo_ano": 2026,
+   "atualizado_em": "2026-12-08T17:07:37+00:00",
    "partes": [
+    "anual",
     "assuntos",
     "classes",
     "formatos",
@@ -1555,6 +1558,7 @@
     "mensal",
     "orgaos",
     "sistemas",
+    "temas",
     "total"
    ]
   },
@@ -1563,13 +1567,14 @@
    "sigla": "TRE-BA",
    "nome": "Tribunal Regional Eleitoral da Bahia",
    "ramo": "Eleitoral",
-   "total": 309973,
+   "total": 309970,
    "pct_eletronico": 99.2,
    "classe_principal": "Prestação de Contas Eleitorais",
-   "ultimo_mes": null,
-   "ultimo_ano": null,
-   "atualizado_em": "2026-11-22T15:43:25+00:00",
+   "ultimo_mes": "2026-09",
+   "ultimo_ano": 2026,
+   "atualizado_em": "2026-12-08T17:21:05+00:00",
    "partes": [
+    "anual",
     "assuntos",
     "classes",
     "formatos",
@@ -1577,6 +1582,7 @@
     "mensal",
     "orgaos",
     "sistemas",
+    "temas",
     "total"
    ]
   },
@@ -1585,19 +1591,22 @@
    "sigla": "TRE-CE",
    "nome": "Tribunal Regional Eleitoral do Ceará",
    "ramo": "Eleitoral",
-   "total": 145710,
-   "pct_eletronico": null,
+   "total": 145696,
+   "pct_eletronico": 96.4,
    "classe_principal": "Prestação de Contas Eleitorais",
-   "ultimo_mes": null,
-   "ultimo_ano": null,
-   "atualizado_em": "2026-11-22T16:01:23+00:00",
+   "ultimo_mes": "2026-09",
+   "ultimo_ano": 2026,
+   "atualizado_em": "2026-12-08T17:28:27+00:00",
    "partes": [
+    "anual",
     "assuntos",
     "classes",
+    "formatos",
     "graus",
     "mensal",
     "orgaos",
     "sistemas",
+    "temas",
     "total"
    ]
   },
@@ -1609,10 +1618,11 @@
    "total": 90818,
    "pct_eletronico": 100.0,
    "classe_principal": "Registro de Candidatura",
-   "ultimo_mes": null,
-   "ultimo_ano": null,
-   "atualizado_em": "2026-11-22T16:08:55+00:00",
+   "ultimo_mes": "2026-10",
+   "ultimo_ano": 2026,
+   "atualizado_em": "2026-12-08T17:41:46+00:00",
    "partes": [
+    "anual",
     "assuntos",
     "classes",
     "formatos",
@@ -1620,6 +1630,7 @@
     "mensal",
     "orgaos",
     "sistemas",
+    "temas",
     "total"
    ]
   },
@@ -1631,10 +1642,11 @@
    "total": 229704,
    "pct_eletronico": 85.9,
    "classe_principal": "Registro de Candidatura",
-   "ultimo_mes": null,
-   "ultimo_ano": null,
-   "atualizado_em": "2026-11-22T16:13:40+00:00",
+   "ultimo_mes": "2026-09",
+   "ultimo_ano": 2026,
+   "atualizado_em": "2026-12-08T17:57:22+00:00",
    "partes": [
+    "anual",
     "assuntos",
     "classes",
     "formatos",
@@ -1642,6 +1654,7 @@
     "mensal",
     "orgaos",
     "sistemas",
+    "temas",
     "total"
    ]
   },
@@ -1653,10 +1666,11 @@
    "total": 228032,
    "pct_eletronico": 67.1,
    "classe_principal": "Prestação de Contas Eleitorais",
-   "ultimo_mes": null,
-   "ultimo_ano": null,
-   "atualizado_em": "2026-11-22T16:20:49+00:00",
+   "ultimo_mes": "2026-09",
+   "ultimo_ano": 2026,
+   "atualizado_em": "2026-12-08T18:27:05+00:00",
    "partes": [
+    "anual",
     "assuntos",
     "classes",
     "formatos",
@@ -1664,6 +1678,7 @@
     "mensal",
     "orgaos",
     "sistemas",
+    "temas",
     "total"
    ]
   },
@@ -1675,10 +1690,11 @@
    "total": 615742,
    "pct_eletronico": 93.3,
    "classe_principal": "Registro de Candidatura",
-   "ultimo_mes": null,
-   "ultimo_ano": null,
-   "atualizado_em": "2026-11-22T16:42:00+00:00",
+   "ultimo_mes": "2026-09",
+   "ultimo_ano": 2026,
+   "atualizado_em": "2026-12-08T18:57:03+00:00",
    "partes": [
+    "anual",
     "assuntos",
     "classes",
     "formatos",
@@ -1686,6 +1702,7 @@
     "mensal",
     "orgaos",
     "sistemas",
+    "temas",
     "total"
    ]
   },
@@ -1694,13 +1711,14 @@
    "sigla": "TRE-MS",
    "nome": "Tribunal Regional Eleitoral de Mato Grosso do Sul",
    "ramo": "Eleitoral",
-   "total": 106118,
+   "total": 106116,
    "pct_eletronico": 61.0,
    "classe_principal": "Registro de Candidatura",
-   "ultimo_mes": null,
-   "ultimo_ano": null,
-   "atualizado_em": "2026-11-22T16:46:39+00:00",
+   "ultimo_mes": "2026-09",
+   "ultimo_ano": 2026,
+   "atualizado_em": "2026-12-08T19:14:20+00:00",
    "partes": [
+    "anual",
     "assuntos",
     "classes",
     "formatos",
@@ -1708,6 +1726,7 @@
     "mensal",
     "orgaos",
     "sistemas",
+    "temas",
     "total"
    ]
   },
@@ -1716,13 +1735,14 @@
    "sigla": "TRE-MT",
    "nome": "Tribunal Regional Eleitoral de Mato Grosso",
    "ramo": "Eleitoral",
-   "total": 107992,
+   "total": 107991,
    "pct_eletronico": 93.4,
    "classe_principal": "Prestação de Contas Eleitorais",
-   "ultimo_mes": "2024-11",
-   "ultimo_ano": null,
-   "atualizado_em": "2026-11-22T16:52:13+00:00",
+   "ultimo_mes": "2026-09",
+   "ultimo_ano": 2026,
+   "atualizado_em": "2026-12-08T19:22:03+00:00",
    "partes": [
+    "anual",
     "assuntos",
     "classes",
     "formatos",
@@ -1730,6 +1750,7 @@
     "mensal",
     "orgaos",
     "sistemas",
+    "temas",
     "total"
    ]
   },
@@ -1741,9 +1762,9 @@
    "total": 219292,
    "pct_eletronico": 72.7,
    "classe_principal": "Registro de Candidatura",
-   "ultimo_mes": null,
+   "ultimo_mes": "2026-09",
    "ultimo_ano": null,
-   "atualizado_em": "2026-11-22T16:57:40+00:00",
+   "atualizado_em": "2026-12-08T19:45:48+00:00",
    "partes": [
     "assuntos",
     "classes",
@@ -1760,13 +1781,14 @@
    "sigla": "TRE-PB",
    "nome": "Tribunal Regional Eleitoral da Paraíba",
    "ramo": "Eleitoral",
-   "total": 99897,
+   "total": 99882,
    "pct_eletronico": 100.0,
    "classe_principal": "Prestação de Contas Eleitorais",
    "ultimo_mes": null,
-   "ultimo_ano": null,
-   "atualizado_em": "2026-11-22T17:01:14+00:00",
+   "ultimo_ano": 2026,
+   "atualizado_em": "2026-12-08T20:08:58+00:00",
    "partes": [
+    "anual",
     "assuntos",
     "classes",
     "formatos",
@@ -1774,6 +1796,7 @@
     "mensal",
     "orgaos",
     "sistemas",
+    "temas",
     "total"
    ]
   },
@@ -1785,10 +1808,11 @@
    "total": 150334,
    "pct_eletronico": 98.8,
    "classe_principal": "Registro de Candidatura",
-   "ultimo_mes": null,
-   "ultimo_ano": null,
-   "atualizado_em": "2026-11-22T17:10:44+00:00",
+   "ultimo_mes": "2026-09",
+   "ultimo_ano": 2026,
+   "atualizado_em": "2026-12-08T20:37:54+00:00",
    "partes": [
+    "anual",
     "assuntos",
     "classes",
     "formatos",
@@ -1796,6 +1820,7 @@
     "mensal",
     "orgaos",
     "sistemas",
+    "temas",
     "total"
    ]
   },
@@ -1808,9 +1833,10 @@
    "pct_eletronico": 95.4,
    "classe_principal": "Registro de Candidatura",
    "ultimo_mes": null,
-   "ultimo_ano": null,
-   "atualizado_em": "2026-11-22T17:20:00+00:00",
+   "ultimo_ano": 2026,
+   "atualizado_em": "2026-12-08T21:33:29+00:00",
    "partes": [
+    "anual",
     "assuntos",
     "classes",
     "formatos",
@@ -1818,6 +1844,7 @@
     "mensal",
     "orgaos",
     "sistemas",
+    "temas",
     "total"
    ]
   },

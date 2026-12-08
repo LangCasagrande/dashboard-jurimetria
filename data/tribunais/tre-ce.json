@@ -4,28 +4,31 @@
  "nome": "Tribunal Regional Eleitoral do Ceará",
  "ramo": "Eleitoral",
  "partes_atualizadas_em": {
-  "graus": "2026-11-22T15:44:00+00:00",
-  "sistemas": "2026-11-22T15:54:52+00:00",
-  "classes": "2026-11-22T15:57:30+00:00",
-  "assuntos": "2026-11-22T15:58:20+00:00",
-  "orgaos": "2026-11-22T16:00:08+00:00",
-  "total": "2026-11-22T16:00:54+00:00",
-  "mensal": "2026-11-22T16:01:23+00:00"
+  "graus": "2026-12-08T17:23:38+00:00",
+  "sistemas": "2026-12-08T17:24:25+00:00",
+  "classes": "2026-12-08T17:24:50+00:00",
+  "assuntos": "2026-12-08T17:24:55+00:00",
+  "orgaos": "2026-12-08T17:25:29+00:00",
+  "total": "2026-12-08T17:26:34+00:00",
+  "mensal": "2026-12-08T17:28:25+00:00",
+  "formatos": "2026-12-08T17:24:11+00:00",
+  "anual": "2026-12-08T17:27:15+00:00",
+  "temas": "2026-12-08T17:28:27+00:00"
  },
  "graus": [
   {
    "nome": "G1",
-   "qtd": 127778
+   "qtd": 127766
   },
   {
    "nome": "G2",
-   "qtd": 17932
+   "qtd": 17930
   }
  ],
  "sistemas": [
   {
    "nome": "PJe",
-   "qtd": 140506
+   "qtd": 140492
   },
   {
    "nome": "Inválido",
@@ -51,7 +54,7 @@
   },
   {
    "nome": "Prestação de Contas Anual",
-   "qtd": 14666
+   "qtd": 14665
   },
   {
    "nome": "Representação",
@@ -59,7 +62,7 @@
   },
   {
    "nome": "Recurso Eleitoral",
-   "qtd": 5701
+   "qtd": 5700
   },
   {
    "nome": "Notícia de Irregularidade em Propaganda Eleitoral",
@@ -95,7 +98,7 @@
   },
   {
    "nome": "Cumprimento de sentença",
-   "qtd": 2401
+   "qtd": 2400
   },
   {
    "nome": "Requerimento de Regularização de Omissão de Prestação de Contas Eleitorais",
@@ -117,7 +120,7 @@
   },
   {
    "nome": "Prestação de Contas - De Exercício Financeiro",
-   "qtd": 15330
+   "qtd": 15329
   },
   {
    "nome": "Prestação de Contas - de Partido Político",
@@ -179,7 +182,7 @@
   },
   {
    "nome": "GABINETE DO JURISTA 1",
-   "qtd": 2818
+   "qtd": 2817
   },
   {
    "nome": "119 ª ZONA ELEITORAL - JUAZEIRO DO NORTE",
@@ -187,7 +190,7 @@
   },
   {
    "nome": "13 ª ZONA ELEITORAL - IGUATU",
-   "qtd": 2507
+   "qtd": 2506
   },
   {
    "nome": "4 ª ZONA ELEITORAL - MARANGUAPE",
@@ -226,10 +229,324 @@
    "qtd": 1865
   }
  ],
- "total": 145710,
- "mensal": [],
- "erros": {
-  "formatos": "HTTP 429: {\"error\":{\"root_cause\":[],\"type\":\"search_phase_execution_exception\",\"reason\":\"\",\"phase\":\"fetch\",\"grouped\":true,\"failed_shards\":[],\"caused_by\":{\"type\":\"es_reject"
+ "total": 145696,
+ "mensal": [
+  {
+   "mes": "2023-12",
+   "qtd": 439
+  },
+  {
+   "mes": "2024-01",
+   "qtd": 240
+  },
+  {
+   "mes": "2024-02",
+   "qtd": 521
+  },
+  {
+   "mes": "2024-03",
+   "qtd": 648
+  },
+  {
+   "mes": "2024-04",
+   "qtd": 1130
+  },
+  {
+   "mes": "2024-05",
+   "qtd": 990
+  },
+  {
+   "mes": "2024-06",
+   "qtd": 2666
+  },
+  {
+   "mes": "2024-07",
+   "qtd": 2564
+  },
+  {
+   "mes": "2024-08",
+   "qtd": 16288
+  },
+  {
+   "mes": "2024-09",
+   "qtd": 17781
+  },
+  {
+   "mes": "2024-10",
+   "qtd": 2542
+  },
+  {
+   "mes": "2024-11",
+   "qtd": 1695
+  },
+  {
+   "mes": "2024-12",
+   "qtd": 376
+  },
+  {
+   "mes": "2025-01",
+   "qtd": 578
+  },
+  {
+   "mes": "2025-02",
+   "qtd": 651
+  },
+  {
+   "mes": "2025-03",
+   "qtd": 616
+  },
+  {
+   "mes": "2025-04",
+   "qtd": 468
+  },
+  {
+   "mes": "2025-05",
+   "qtd": 583
+  },
+  {
+   "mes": "2025-06",
+   "qtd": 1186
+  },
+  {
+   "mes": "2025-07",
+   "qtd": 1610
+  },
+  {
+   "mes": "2025-08",
+   "qtd": 384
+  },
+  {
+   "mes": "2025-09",
+   "qtd": 556
+  },
+  {
+   "mes": "2025-10",
+   "qtd": 547
+  },
+  {
+   "mes": "2025-11",
+   "qtd": 346
+  },
+  {
+   "mes": "2025-12",
+   "qtd": 329
+  },
+  {
+   "mes": "2026-01",
+   "qtd": 188
+  },
+  {
+   "mes": "2026-02",
+   "qtd": 240
+  },
+  {
+   "mes": "2026-03",
+   "qtd": 528
+  },
+  {
+   "mes": "2026-04",
+   "qtd": 358
+  },
+  {
+   "mes": "2026-05",
+   "qtd": 438
+  },
+  {
+   "mes": "2026-06",
+   "qtd": 783
+  },
+  {
+   "mes": "2026-07",
+   "qtd": 1261
+  },
+  {
+   "mes": "2026-08",
+   "qtd": 1506
+  },
+  {
+   "mes": "2026-09",
+   "qtd": 2279
+  },
+  {
+   "mes": "2026-10",
+   "qtd": 671
+  },
+  {
+   "mes": "2026-11",
+   "qtd": 285
+  },
+  {
+   "mes": "2026-12",
+   "qtd": 0
+  }
+ ],
+ "erros": {},
+ "atualizado_em": "2026-12-08T17:28:27+00:00",
+ "totais_partes": {
+  "graus": 145696,
+  "formatos": 145696,
+  "sistemas": 145696,
+  "classes": 145696,
+  "assuntos": 145696,
+  "orgaos": 145696,
+  "temas": 2
  },
- "atualizado_em": "2026-11-22T16:01:23+00:00"
+ "formatos": [
+  {
+   "nome": "Eletrônico",
+   "qtd": 140493
+  },
+  {
+   "nome": "Físico",
+   "qtd": 5203
+  }
+ ],
+ "anual": [
+  {
+   "ano": "2000",
+   "qtd": 1
+  },
+  {
+   "ano": "2001",
+   "qtd": 0
+  },
+  {
+   "ano": "2002",
+   "qtd": 2
+  },
+  {
+   "ano": "2003",
+   "qtd": 1
+  },
+  {
+   "ano": "2004",
+   "qtd": 4
+  },
+  {
+   "ano": "2005",
+   "qtd": 2
+  },
+  {
+   "ano": "2006",
+   "qtd": 1
+  },
+  {
+   "ano": "2007",
+   "qtd": 5
+  },
+  {
+   "ano": "2008",
+   "qtd": 286
+  },
+  {
+   "ano": "2009",
+   "qtd": 40
+  },
+  {
+   "ano": "2010",
+   "qtd": 118
+  },
+  {
+   "ano": "2011",
+   "qtd": 48
+  },
+  {
+   "ano": "2012",
+   "qtd": 187
+  },
+  {
+   "ano": "2013",
+   "qtd": 75
+  },
+  {
+   "ano": "2014",
+   "qtd": 506
+  },
+  {
+   "ano": "2015",
+   "qtd": 213
+  },
+  {
+   "ano": "2016",
+   "qtd": 2101
+  },
+  {
+   "ano": "2017",
+   "qtd": 434
+  },
+  {
+   "ano": "2018",
+   "qtd": 1399
+  },
+  {
+   "ano": "2019",
+   "qtd": 2662
+  },
+  {
+   "ano": "2020",
+   "qtd": 47748
+  },
+  {
+   "ano": "2021",
+   "qtd": 7755
+  },
+  {
+   "ano": "2022",
+   "qtd": 11488
+  },
+  {
+   "ano": "2023",
+   "qtd": 6787
+  },
+  {
+   "ano": "2024",
+   "qtd": 47441
+  },
+  {
+   "ano": "2025",
+   "qtd": 7854
+  },
+  {
+   "ano": "2026",
+   "qtd": 8537
+  }
+ ],
+ "temas": {
+  "cp-121": {
+   "total": 0,
+   "por_assunto": {
+    "3370": 0,
+    "3371": 0,
+    "3372": 0
+   }
+  },
+  "cp-155": {
+   "total": 2,
+   "por_assunto": {
+    "3416": 1,
+    "3417": 1,
+    "5564": 0,
+    "5565": 0,
+    "9675": 0,
+    "9676": 0
+   }
+  },
+  "cp-157": {
+   "total": 0,
+   "por_assunto": {
+    "3419": 0,
+    "5566": 0,
+    "5567": 0,
+    "9678": 0
+   }
+  },
+  "ld-33": {
+   "total": 0,
+   "por_assunto": {
+    "3608": 0,
+    "9859": 0
+   }
+  }
+ },
+ "parte_mais_antiga_em": "2026-12-08T17:23:38+00:00"
 }

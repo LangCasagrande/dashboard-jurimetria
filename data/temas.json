@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-07T22:00:14+00:00",
+ "gerado_em": "2026-12-08T21:33:29+00:00",
  "fonte": "API Pública do DataJud (CNJ)",
  "temas": {
   "cp-121": {
@@ -467,6 +467,58 @@
      "coletado_em": "2026-11-25T16:54:09+00:00"
     },
     {
+     "alias": "tre-ma",
+     "sigla": "TRE-MA",
+     "nome": "Tribunal Regional Eleitoral do Maranhão",
+     "ramo": "Eleitoral",
+     "total": 1,
+     "por_assunto": {
+      "3370": 0,
+      "3371": 0,
+      "3372": 1
+     },
+     "coletado_em": "2026-12-08T18:27:05+00:00"
+    },
+    {
+     "alias": "tre-pb",
+     "sigla": "TRE-PB",
+     "nome": "Tribunal Regional Eleitoral da Paraíba",
+     "ramo": "Eleitoral",
+     "total": 1,
+     "por_assunto": {
+      "3370": 0,
+      "3371": 0,
+      "3372": 1
+     },
+     "coletado_em": "2026-12-08T20:08:58+00:00"
+    },
+    {
+     "alias": "tre-pe",
+     "sigla": "TRE-PE",
+     "nome": "Tribunal Regional Eleitoral de Pernambuco",
+     "ramo": "Eleitoral",
+     "total": 1,
+     "por_assunto": {
+      "3370": 0,
+      "3371": 0,
+      "3372": 1
+     },
+     "coletado_em": "2026-12-08T20:37:54+00:00"
+    },
+    {
+     "alias": "tre-pi",
+     "sigla": "TRE-PI",
+     "nome": "Tribunal Regional Eleitoral do Piauí",
+     "ramo": "Eleitoral",
+     "total": 1,
+     "por_assunto": {
+      "3370": 0,
+      "3371": 0,
+      "3372": 1
+     },
+     "coletado_em": "2026-12-08T21:33:29+00:00"
+    },
+    {
      "alias": "tst",
      "sigla": "TST",
      "nome": "Tribunal Superior do Trabalho",
@@ -543,6 +595,19 @@
       "3372": 0
      },
      "coletado_em": "2026-12-07T17:54:46+00:00"
+    },
+    {
+     "alias": "trt5",
+     "sigla": "TRT5",
+     "nome": "Tribunal Regional do Trabalho da 5ª Região",
+     "ramo": "Trabalho",
+     "total": 0,
+     "por_assunto": {
+      "3370": 0,
+      "3371": 0,
+      "3372": 0
+     },
+     "coletado_em": "2026-12-08T16:58:05+00:00"
     },
     {
      "alias": "trt6",
@@ -829,6 +894,110 @@
       "3372": 0
      },
      "coletado_em": "2026-12-07T21:59:15+00:00"
+    },
+    {
+     "alias": "tre-ap",
+     "sigla": "TRE-AP",
+     "nome": "Tribunal Regional Eleitoral do Amapá",
+     "ramo": "Eleitoral",
+     "total": 0,
+     "por_assunto": {
+      "3370": 0,
+      "3371": 0,
+      "3372": 0
+     },
+     "coletado_em": "2026-12-08T17:07:37+00:00"
+    },
+    {
+     "alias": "tre-ba",
+     "sigla": "TRE-BA",
+     "nome": "Tribunal Regional Eleitoral da Bahia",
+     "ramo": "Eleitoral",
+     "total": 0,
+     "por_assunto": {
+      "3370": 0,
+      "3371": 0,
+      "3372": 0
+     },
+     "coletado_em": "2026-12-08T17:21:05+00:00"
+    },
+    {
+     "alias": "tre-ce",
+     "sigla": "TRE-CE",
+     "nome": "Tribunal Regional Eleitoral do Ceará",
+     "ramo": "Eleitoral",
+     "total": 0,
+     "por_assunto": {
+      "3370": 0,
+      "3371": 0,
+      "3372": 0
+     },
+     "coletado_em": "2026-12-08T17:28:27+00:00"
+    },
+    {
+     "alias": "tre-es",
+     "sigla": "TRE-ES",
+     "nome": "Tribunal Regional Eleitoral do Espírito Santo",
+     "ramo": "Eleitoral",
+     "total": 0,
+     "por_assunto": {
+      "3370": 0,
+      "3371": 0,
+      "3372": 0
+     },
+     "coletado_em": "2026-12-08T17:41:46+00:00"
+    },
+    {
+     "alias": "tre-go",
+     "sigla": "TRE-GO",
+     "nome": "Tribunal Regional Eleitoral de Goiás",
+     "ramo": "Eleitoral",
+     "total": 0,
+     "por_assunto": {
+      "3370": 0,
+      "3371": 0,
+      "3372": 0
+     },
+     "coletado_em": "2026-12-08T17:57:22+00:00"
+    },
+    {
+     "alias": "tre-mg",
+     "sigla": "TRE-MG",
+     "nome": "Tribunal Regional Eleitoral de Minas Gerais",
+     "ramo": "Eleitoral",
+     "total": 0,
+     "por_assunto": {
+      "3370": 0,
+      "3371": 0,
+      "3372": 0
+     },
+     "coletado_em": "2026-12-08T18:57:03+00:00"
+    },
+    {
+     "alias": "tre-ms",
+     "sigla": "TRE-MS",
+     "nome": "Tribunal Regional Eleitoral de Mato Grosso do Sul",
+     "ramo": "Eleitoral",
+     "total": 0,
+     "por_assunto": {
+      "3370": 0,
+      "3371": 0,
+      "3372": 0
+     },
+     "coletado_em": "2026-12-08T19:14:20+00:00"
+    },
+    {
+     "alias": "tre-mt",
+     "sigla": "TRE-MT",
+     "nome": "Tribunal Regional Eleitoral de Mato Grosso",
+     "ramo": "Eleitoral",
+     "total": 0,
+     "por_assunto": {
+      "3370": 0,
+      "3371": 0,
+      "3372": 0
+     },
+     "coletado_em": "2026-12-08T19:22:03+00:00"
     }
    ]
   },
@@ -1309,6 +1478,118 @@
      "coletado_em": "2026-12-07T21:59:15+00:00"
     },
     {
+     "alias": "tre-pe",
+     "sigla": "TRE-PE",
+     "nome": "Tribunal Regional Eleitoral de Pernambuco",
+     "ramo": "Eleitoral",
+     "total": 3,
+     "por_assunto": {
+      "3416": 3,
+      "3417": 0,
+      "5564": 0,
+      "5565": 0,
+      "9675": 0,
+      "9676": 0
+     },
+     "coletado_em": "2026-12-08T20:37:54+00:00"
+    },
+    {
+     "alias": "tre-ce",
+     "sigla": "TRE-CE",
+     "nome": "Tribunal Regional Eleitoral do Ceará",
+     "ramo": "Eleitoral",
+     "total": 2,
+     "por_assunto": {
+      "3416": 1,
+      "3417": 1,
+      "5564": 0,
+      "5565": 0,
+      "9675": 0,
+      "9676": 0
+     },
+     "coletado_em": "2026-12-08T17:28:27+00:00"
+    },
+    {
+     "alias": "tre-mt",
+     "sigla": "TRE-MT",
+     "nome": "Tribunal Regional Eleitoral de Mato Grosso",
+     "ramo": "Eleitoral",
+     "total": 2,
+     "por_assunto": {
+      "3416": 2,
+      "3417": 1,
+      "5564": 0,
+      "5565": 0,
+      "9675": 0,
+      "9676": 0
+     },
+     "coletado_em": "2026-12-08T19:22:03+00:00"
+    },
+    {
+     "alias": "tre-ba",
+     "sigla": "TRE-BA",
+     "nome": "Tribunal Regional Eleitoral da Bahia",
+     "ramo": "Eleitoral",
+     "total": 1,
+     "por_assunto": {
+      "3416": 1,
+      "3417": 0,
+      "5564": 0,
+      "5565": 0,
+      "9675": 0,
+      "9676": 0
+     },
+     "coletado_em": "2026-12-08T17:21:05+00:00"
+    },
+    {
+     "alias": "tre-es",
+     "sigla": "TRE-ES",
+     "nome": "Tribunal Regional Eleitoral do Espírito Santo",
+     "ramo": "Eleitoral",
+     "total": 1,
+     "por_assunto": {
+      "3416": 1,
+      "3417": 0,
+      "5564": 0,
+      "5565": 0,
+      "9675": 0,
+      "9676": 0
+     },
+     "coletado_em": "2026-12-08T17:41:46+00:00"
+    },
+    {
+     "alias": "tre-go",
+     "sigla": "TRE-GO",
+     "nome": "Tribunal Regional Eleitoral de Goiás",
+     "ramo": "Eleitoral",
+     "total": 1,
+     "por_assunto": {
+      "3416": 0,
+      "3417": 1,
+      "5564": 0,
+      "5565": 0,
+      "9675": 0,
+      "9676": 0
+     },
+     "coletado_em": "2026-12-08T17:57:22+00:00"
+    },
+    {
+     "alias": "tre-mg",
+     "sigla": "TRE-MG",
+     "nome": "Tribunal Regional Eleitoral de Minas Gerais",
+     "ramo": "Eleitoral",
+     "total": 1,
+     "por_assunto": {
+      "3416": 1,
+      "3417": 0,
+      "5564": 0,
+      "5565": 0,
+      "9675": 0,
+      "9676": 0
+     },
+     "coletado_em": "2026-12-08T18:57:03+00:00"
+    },
+    {
      "alias": "trt1",
      "sigla": "TRT1",
      "nome": "Tribunal Regional do Trabalho da 1ª Região",
@@ -1371,6 +1652,22 @@
       "9676": 0
      },
      "coletado_em": "2026-12-07T17:54:46+00:00"
+    },
+    {
+     "alias": "trt5",
+     "sigla": "TRT5",
+     "nome": "Tribunal Regional do Trabalho da 5ª Região",
+     "ramo": "Trabalho",
+     "total": 0,
+     "por_assunto": {
+      "3416": 0,
+      "3417": 0,
+      "5564": 0,
+      "5565": 0,
+      "9675": 0,
+      "9676": 0
+     },
+     "coletado_em": "2026-12-08T16:58:05+00:00"
     },
     {
      "alias": "trt6",
@@ -1707,6 +2004,86 @@
       "9676": 0
      },
      "coletado_em": "2026-12-07T21:42:08+00:00"
+    },
+    {
+     "alias": "tre-ap",
+     "sigla": "TRE-AP",
+     "nome": "Tribunal Regional Eleitoral do Amapá",
+     "ramo": "Eleitoral",
+     "total": 0,
+     "por_assunto": {
+      "3416": 0,
+      "3417": 0,
+      "5564": 0,
+      "5565": 0,
+      "9675": 0,
+      "9676": 0
+     },
+     "coletado_em": "2026-12-08T17:07:37+00:00"
+    },
+    {
+     "alias": "tre-ma",
+     "sigla": "TRE-MA",
+     "nome": "Tribunal Regional Eleitoral do Maranhão",
+     "ramo": "Eleitoral",
+     "total": 0,
+     "por_assunto": {
+      "3416": 0,
+      "3417": 0,
+      "5564": 0,
+      "5565": 0,
+      "9675": 0,
+      "9676": 0
+     },
+     "coletado_em": "2026-12-08T18:27:05+00:00"
+    },
+    {
+     "alias": "tre-ms",
+     "sigla": "TRE-MS",
+     "nome": "Tribunal Regional Eleitoral de Mato Grosso do Sul",
+     "ramo": "Eleitoral",
+     "total": 0,
+     "por_assunto": {
+      "3416": 0,
+      "3417": 0,
+      "5564": 0,
+      "5565": 0,
+      "9675": 0,
+      "9676": 0
+     },
+     "coletado_em": "2026-12-08T19:14:20+00:00"
+    },
+    {
+     "alias": "tre-pb",
+     "sigla": "TRE-PB",
+     "nome": "Tribunal Regional Eleitoral da Paraíba",
+     "ramo": "Eleitoral",
+     "total": 0,
+     "por_assunto": {
+      "3416": 0,
+      "3417": 0,
+      "5564": 0,
+      "5565": 0,
+      "9675": 0,
+      "9676": 0
+     },
+     "coletado_em": "2026-12-08T20:08:58+00:00"
+    },
+    {
+     "alias": "tre-pi",
+     "sigla": "TRE-PI",
+     "nome": "Tribunal Regional Eleitoral do Piauí",
+     "ramo": "Eleitoral",
+     "total": 0,
+     "por_assunto": {
+      "3416": 0,
+      "3417": 0,
+      "5564": 0,
+      "5565": 0,
+      "9675": 0,
+      "9676": 0
+     },
+     "coletado_em": "2026-12-08T21:33:29+00:00"
     }
    ]
   },
@@ -2306,7 +2683,7 @@
       "5567": 0,
       "9678": 0
      },
-     "coletado_em": "2026-11-24T19:07:25+00:00"
+     "coletado_em": "2026-12-08T16:58:05+00:00"
     },
     {
      "alias": "trt6",
@@ -2615,6 +2992,174 @@
       "9678": 0
      },
      "coletado_em": "2026-12-07T21:59:15+00:00"
+    },
+    {
+     "alias": "tre-ap",
+     "sigla": "TRE-AP",
+     "nome": "Tribunal Regional Eleitoral do Amapá",
+     "ramo": "Eleitoral",
+     "total": 0,
+     "por_assunto": {
+      "3419": 0,
+      "5566": 0,
+      "5567": 0,
+      "9678": 0
+     },
+     "coletado_em": "2026-12-08T17:07:37+00:00"
+    },
+    {
+     "alias": "tre-ba",
+     "sigla": "TRE-BA",
+     "nome": "Tribunal Regional Eleitoral da Bahia",
+     "ramo": "Eleitoral",
+     "total": 0,
+     "por_assunto": {
+      "3419": 0,
+      "5566": 0,
+      "5567": 0,
+      "9678": 0
+     },
+     "coletado_em": "2026-12-08T17:21:05+00:00"
+    },
+    {
+     "alias": "tre-ce",
+     "sigla": "TRE-CE",
+     "nome": "Tribunal Regional Eleitoral do Ceará",
+     "ramo": "Eleitoral",
+     "total": 0,
+     "por_assunto": {
+      "3419": 0,
+      "5566": 0,
+      "5567": 0,
+      "9678": 0
+     },
+     "coletado_em": "2026-12-08T17:28:27+00:00"
+    },
+    {
+     "alias": "tre-es",
+     "sigla": "TRE-ES",
+     "nome": "Tribunal Regional Eleitoral do Espírito Santo",
+     "ramo": "Eleitoral",
+     "total": 0,
+     "por_assunto": {
+      "3419": 0,
+      "5566": 0,
+      "5567": 0,
+      "9678": 0
+     },
+     "coletado_em": "2026-12-08T17:41:46+00:00"
+    },
+    {
+     "alias": "tre-go",
+     "sigla": "TRE-GO",
+     "nome": "Tribunal Regional Eleitoral de Goiás",
+     "ramo": "Eleitoral",
+     "total": 0,
+     "por_assunto": {
+      "3419": 0,
+      "5566": 0,
+      "5567": 0,
+      "9678": 0
+     },
+     "coletado_em": "2026-12-08T17:57:22+00:00"
+    },
+    {
+     "alias": "tre-ma",
+     "sigla": "TRE-MA",
+     "nome": "Tribunal Regional Eleitoral do Maranhão",
+     "ramo": "Eleitoral",
+     "total": 0,
+     "por_assunto": {
+      "3419": 0,
+      "5566": 0,
+      "5567": 0,
+      "9678": 0
+     },
+     "coletado_em": "2026-12-08T18:27:05+00:00"
+    },
+    {
+     "alias": "tre-mg",
+     "sigla": "TRE-MG",
+     "nome": "Tribunal Regional Eleitoral de Minas Gerais",
+     "ramo": "Eleitoral",
+     "total": 0,
+     "por_assunto": {
+      "3419": 0,
+      "5566": 0,
+      "5567": 0,
+      "9678": 0
+     },
+     "coletado_em": "2026-12-08T18:57:03+00:00"
+    },
+    {
+     "alias": "tre-ms",
+     "sigla": "TRE-MS",
+     "nome": "Tribunal Regional Eleitoral de Mato Grosso do Sul",
+     "ramo": "Eleitoral",
+     "total": 0,
+     "por_assunto": {
+      "3419": 0,
+      "5566": 0,
+      "5567": 0,
+      "9678": 0
+     },
+     "coletado_em": "2026-12-08T19:14:20+00:00"
+    },
+    {
+     "alias": "tre-mt",
+     "sigla": "TRE-MT",
+     "nome": "Tribunal Regional Eleitoral de Mato Grosso",
+     "ramo": "Eleitoral",
+     "total": 0,
+     "por_assunto": {
+      "3419": 0,
+      "5566": 0,
+      "5567": 0,
+      "9678": 0
+     },
+     "coletado_em": "2026-12-08T19:22:03+00:00"
+    },
+    {
+     "alias": "tre-pb",
+     "sigla": "TRE-PB",
+     "nome": "Tribunal Regional Eleitoral da Paraíba",
+     "ramo": "Eleitoral",
+     "total": 0,
+     "por_assunto": {
+      "3419": 0,
+      "5566": 0,
+      "5567": 0,
+      "9678": 0
+     },
+     "coletado_em": "2026-12-08T20:08:58+00:00"
+    },
+    {
+     "alias": "tre-pe",
+     "sigla": "TRE-PE",
+     "nome": "Tribunal Regional Eleitoral de Pernambuco",
+     "ramo": "Eleitoral",
+     "total": 0,
+     "por_assunto": {
+      "3419": 0,
+      "5566": 0,
+      "5567": 0,
+      "9678": 0
+     },
+     "coletado_em": "2026-12-08T20:37:54+00:00"
+    },
+    {
+     "alias": "tre-pi",
+     "sigla": "TRE-PI",
+     "nome": "Tribunal Regional Eleitoral do Piauí",
+     "ramo": "Eleitoral",
+     "total": 0,
+     "por_assunto": {
+      "3419": 0,
+      "5566": 0,
+      "5567": 0,
+      "9678": 0
+     },
+     "coletado_em": "2026-12-08T21:33:29+00:00"
     }
    ]
   },
@@ -2963,6 +3508,18 @@
      "coletado_em": "2026-11-26T14:58:14+00:00"
     },
     {
+     "alias": "tre-ap",
+     "sigla": "TRE-AP",
+     "nome": "Tribunal Regional Eleitoral do Amapá",
+     "ramo": "Eleitoral",
+     "total": 2,
+     "por_assunto": {
+      "3608": 2,
+      "9859": 0
+     },
+     "coletado_em": "2026-12-08T17:07:37+00:00"
+    },
+    {
      "alias": "trt1",
      "sigla": "TRT1",
      "nome": "Tribunal Regional do Trabalho da 1ª Região",
@@ -3009,6 +3566,18 @@
       "9859": 0
      },
      "coletado_em": "2026-12-07T17:54:46+00:00"
+    },
+    {
+     "alias": "trt5",
+     "sigla": "TRT5",
+     "nome": "Tribunal Regional do Trabalho da 5ª Região",
+     "ramo": "Trabalho",
+     "total": 0,
+     "por_assunto": {
+      "3608": 0,
+      "9859": 0
+     },
+     "coletado_em": "2026-12-08T16:58:05+00:00"
     },
     {
      "alias": "trt6",
@@ -3273,6 +3842,138 @@
       "9859": 0
      },
      "coletado_em": "2026-12-07T21:59:15+00:00"
+    },
+    {
+     "alias": "tre-ba",
+     "sigla": "TRE-BA",
+     "nome": "Tribunal Regional Eleitoral da Bahia",
+     "ramo": "Eleitoral",
+     "total": 0,
+     "por_assunto": {
+      "3608": 0,
+      "9859": 0
+     },
+     "coletado_em": "2026-12-08T17:21:05+00:00"
+    },
+    {
+     "alias": "tre-ce",
+     "sigla": "TRE-CE",
+     "nome": "Tribunal Regional Eleitoral do Ceará",
+     "ramo": "Eleitoral",
+     "total": 0,
+     "por_assunto": {
+      "3608": 0,
+      "9859": 0
+     },
+     "coletado_em": "2026-12-08T17:28:27+00:00"
+    },
+    {
+     "alias": "tre-es",
+     "sigla": "TRE-ES",
+     "nome": "Tribunal Regional Eleitoral do Espírito Santo",
+     "ramo": "Eleitoral",
+     "total": 0,
+     "por_assunto": {
+      "3608": 0,
+      "9859": 0
+     },
+     "coletado_em": "2026-12-08T17:41:46+00:00"
+    },
+    {
+     "alias": "tre-go",
+     "sigla": "TRE-GO",
+     "nome": "Tribunal Regional Eleitoral de Goiás",
+     "ramo": "Eleitoral",
+     "total": 0,
+     "por_assunto": {
+      "3608": 0,
+      "9859": 0
+     },
+     "coletado_em": "2026-12-08T17:57:22+00:00"
+    },
+    {
+     "alias": "tre-ma",
+     "sigla": "TRE-MA",
+     "nome": "Tribunal Regional Eleitoral do Maranhão",
+     "ramo": "Eleitoral",
+     "total": 0,
+     "por_assunto": {
+      "3608": 0,
+      "9859": 0
+     },
+     "coletado_em": "2026-12-08T18:27:05+00:00"
+    },
+    {
+     "alias": "tre-mg",
+     "sigla": "TRE-MG",
+     "nome": "Tribunal Regional Eleitoral de Minas Gerais",
+     "ramo": "Eleitoral",
+     "total": 0,
+     "por_assunto": {
+      "3608": 0,
+      "9859": 0
+     },
+     "coletado_em": "2026-12-08T18:57:03+00:00"
+    },
+    {
+     "alias": "tre-ms",
+     "sigla": "TRE-MS",
+     "nome": "Tribunal Regional Eleitoral de Mato Grosso do Sul",
+     "ramo": "Eleitoral",
+     "total": 0,
+     "por_assunto": {
+      "3608": 0,
+      "9859": 0
+     },
+     "coletado_em": "2026-12-08T19:14:20+00:00"
+    },
+    {
+     "alias": "tre-mt",
+     "sigla": "TRE-MT",
+     "nome": "Tribunal Regional Eleitoral de Mato Grosso",
+     "ramo": "Eleitoral",
+     "total": 0,
+     "por_assunto": {
+      "3608": 0,
+      "9859": 0
+     },
+     "coletado_em": "2026-12-08T19:22:03+00:00"
+    },
+    {
+     "alias": "tre-pb",
+     "sigla": "TRE-PB",
+     "nome": "Tribunal Regional Eleitoral da Paraíba",
+     "ramo": "Eleitoral",
+     "total": 0,
+     "por_assunto": {
+      "3608": 0,
+      "9859": 0
+     },
+     "coletado_em": "2026-12-08T20:08:58+00:00"
+    },
+    {
+     "alias": "tre-pe",
+     "sigla": "TRE-PE",
+     "nome": "Tribunal Regional Eleitoral de Pernambuco",
+     "ramo": "Eleitoral",
+     "total": 0,
+     "por_assunto": {
+      "3608": 0,
+      "9859": 0
+     },
+     "coletado_em": "2026-12-08T20:37:54+00:00"
+    },
+    {
+     "alias": "tre-pi",
+     "sigla": "TRE-PI",
+     "nome": "Tribunal Regional Eleitoral do Piauí",
+     "ramo": "Eleitoral",
+     "total": 0,
+     "por_assunto": {
+      "3608": 0,
+      "9859": 0
+     },
+     "coletado_em": "2026-12-08T21:33:29+00:00"
     }
    ]
   }
