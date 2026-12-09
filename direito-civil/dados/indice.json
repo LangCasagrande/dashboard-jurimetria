@@ -16,6 +16,13 @@
    "arquivo": "dados/cc-115.json"
   },
   {
+   "id": "cc-121",
+   "artigo": "Arts. 121 a 137",
+   "rubrica": "Condição, termo e encargo",
+   "lei": "Código Civil",
+   "arquivo": "dados/cc-121.json"
+  },
+  {
    "id": "cc-138",
    "artigo": "Arts. 138 a 150",
    "rubrica": "Erro e dolo",
@@ -35,6 +42,20 @@
    "rubrica": "Fraude contra credores",
    "lei": "Código Civil",
    "arquivo": "dados/cc-158.json"
+  },
+  {
+   "id": "cc-166",
+   "artigo": "Arts. 166 a 184",
+   "rubrica": "Invalidade do negócio jurídico",
+   "lei": "Código Civil",
+   "arquivo": "dados/cc-166.json"
+  },
+  {
+   "id": "cc-185",
+   "artigo": "Arts. 185 a 188",
+   "rubrica": "Atos lícitos e ilícitos",
+   "lei": "Código Civil",
+   "arquivo": "dados/cc-185.json"
   }
  ]
 }

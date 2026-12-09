@@ -1,0 +1,863 @@
+{
+ "id": "cc-166",
+ "lei": "Código Civil (Lei nº 10.406, de 10 de janeiro de 2002)",
+ "local": "Parte Geral · Livro III — Dos Fatos Jurídicos · Título I — Do Negócio Jurídico · Capítulo V — Da Invalidade do Negócio Jurídico",
+ "artigo": "Arts. 166 a 184",
+ "rubrica": "Da Invalidade do Negócio Jurídico",
+ "tema_jurimetria": null,
+ "texto": {
+  "fonte": "Compilação do Código Civil feita pela Câmara dos Deputados, publicada no portal Normas.leg.br",
+  "url": "https://normas.leg.br/?urn=urn:lex:br:federal:lei:2002-01-10;10406",
+  "documento_atualizado_em": "2024-06-28",
+  "consultado_em": "2026-12-08",
+  "aviso": "Compilações não têm valor oficial: o texto que vale é o publicado no Diário Oficial da União. O texto compilado do Planalto não pôde ser aberto nesta verificação. A compilação consultada traz notas de alteração até a Lei nº 15.068, de 23/12/2024; mudanças posteriores no Código, se houver, não aparecem nela. O nome do tema é o título do Capítulo V do próprio Código.",
+  "dispositivos": [
+   {
+    "rotulo": "caput",
+    "texto": "Art. 166. É nulo o negócio jurídico quando:",
+    "alteracao": "",
+    "referencia": "art. 166, caput"
+   },
+   {
+    "rotulo": "I",
+    "texto": "I - celebrado por pessoa absolutamente incapaz;",
+    "alteracao": "",
+    "referencia": "art. 166, I"
+   },
+   {
+    "rotulo": "II",
+    "texto": "II - for ilícito, impossível ou indeterminável o seu objeto;",
+    "alteracao": "",
+    "referencia": "art. 166, II"
+   },
+   {
+    "rotulo": "III",
+    "texto": "III - o motivo determinante, comum a ambas as partes, for ilícito;",
+    "alteracao": "",
+    "referencia": "art. 166, III"
+   },
+   {
+    "rotulo": "IV",
+    "texto": "IV - não revestir a forma prescrita em lei;",
+    "alteracao": "",
+    "referencia": "art. 166, IV"
+   },
+   {
+    "rotulo": "V",
+    "texto": "V - for preterida alguma solenidade que a lei considere essencial para a sua validade;",
+    "alteracao": "",
+    "referencia": "art. 166, V"
+   },
+   {
+    "rotulo": "VI",
+    "texto": "VI - tiver por objetivo fraudar lei imperativa;",
+    "alteracao": "",
+    "referencia": "art. 166, VI"
+   },
+   {
+    "rotulo": "VII",
+    "texto": "VII - a lei taxativamente o declarar nulo, ou proibir-lhe a prática, sem cominar sanção.",
+    "alteracao": "",
+    "referencia": "art. 166, VII"
+   },
+   {
+    "rotulo": "caput",
+    "texto": "Art. 167. É nulo o negócio jurídico simulado, mas subsistirá o que se dissimulou, se válido for na substância e na forma.",
+    "alteracao": "",
+    "referencia": "art. 167, caput"
+   },
+   {
+    "rotulo": "§ 1º",
+    "texto": "§ 1º Haverá simulação nos negócios jurídicos quando:",
+    "alteracao": "",
+    "referencia": "art. 167, § 1º"
+   },
+   {
+    "rotulo": "I",
+    "texto": "I - aparentarem conferir ou transmitir direitos a pessoas diversas daquelas às quais realmente se conferem, ou transmitem;",
+    "alteracao": "",
+    "referencia": "art. 167, § 1º, I"
+   },
+   {
+    "rotulo": "II",
+    "texto": "II - contiverem declaração, confissão, condição ou cláusula não verdadeira;",
+    "alteracao": "",
+    "referencia": "art. 167, § 1º, II"
+   },
+   {
+    "rotulo": "III",
+    "texto": "III - os instrumentos particulares forem antedatados, ou pós-datados.",
+    "alteracao": "",
+    "referencia": "art. 167, § 1º, III"
+   },
+   {
+    "rotulo": "§ 2º",
+    "texto": "§ 2º Ressalvam-se os direitos de terceiros de boa-fé em face dos contraentes do negócio jurídico simulado.",
+    "alteracao": "",
+    "referencia": "art. 167, § 2º"
+   },
+   {
+    "rotulo": "caput",
+    "texto": "Art. 168. As nulidades dos artigos antecedentes podem ser alegadas por qualquer interessado, ou pelo Ministério Público, quando lhe couber intervir.",
+    "alteracao": "",
+    "referencia": "art. 168, caput"
+   },
+   {
+    "rotulo": "parágrafo único",
+    "texto": "Parágrafo único. As nulidades devem ser pronunciadas pelo juiz, quando conhecer do negócio jurídico ou dos seus efeitos e as encontrar provadas, não lhe sendo permitido supri-las, ainda que a requerimento das partes.",
+    "alteracao": "",
+    "referencia": "art. 168, parágrafo único"
+   },
+   {
+    "rotulo": "caput",
+    "texto": "Art. 169. O negócio jurídico nulo não é suscetível de confirmação, nem convalesce pelo decurso do tempo.",
+    "alteracao": "",
+    "referencia": "art. 169"
+   },
+   {
+    "rotulo": "caput",
+    "texto": "Art. 170. Se, porém, o negócio jurídico nulo contiver os requisitos de outro, subsistirá este quando o fim a que visavam as partes permitir supor que o teriam querido, se houvessem previsto a nulidade.",
+    "alteracao": "",
+    "referencia": "art. 170"
+   },
+   {
+    "rotulo": "caput",
+    "texto": "Art. 171. Além dos casos expressamente declarados na lei, é anulável o negócio jurídico:",
+    "alteracao": "",
+    "referencia": "art. 171, caput"
+   },
+   {
+    "rotulo": "I",
+    "texto": "I - por incapacidade relativa do agente;",
+    "alteracao": "",
+    "referencia": "art. 171, I"
+   },
+   {
+    "rotulo": "II",
+    "texto": "II - por vício resultante de erro, dolo, coação, estado de perigo, lesão ou fraude contra credores.",
+    "alteracao": "",
+    "referencia": "art. 171, II"
+   },
+   {
+    "rotulo": "caput",
+    "texto": "Art. 172. O negócio anulável pode ser confirmado pelas partes, salvo direito de terceiro.",
+    "alteracao": "",
+    "referencia": "art. 172"
+   },
+   {
+    "rotulo": "caput",
+    "texto": "Art. 173. O ato de confirmação deve conter a substância do negócio celebrado e a vontade expressa de mantê-lo.",
+    "alteracao": "",
+    "referencia": "art. 173"
+   },
+   {
+    "rotulo": "caput",
+    "texto": "Art. 174. É escusada a confirmação expressa, quando o negócio já foi cumprido em parte pelo devedor, ciente do vício que o inquinava.",
+    "alteracao": "",
+    "referencia": "art. 174"
+   },
+   {
+    "rotulo": "caput",
+    "texto": "Art. 175. A confirmação expressa, ou a execução voluntária de negócio anulável, nos termos dos arts. 172 a 174, importa a extinção de todas as ações, ou exceções, de que contra ele dispusesse o devedor.",
+    "alteracao": "",
+    "referencia": "art. 175"
+   },
+   {
+    "rotulo": "caput",
+    "texto": "Art. 176. Quando a anulabilidade do ato resultar da falta de autorização de terceiro, será validado se este a der posteriormente.",
+    "alteracao": "",
+    "referencia": "art. 176"
+   },
+   {
+    "rotulo": "caput",
+    "texto": "Art. 177. A anulabilidade não tem efeito antes de julgada por sentença, nem se pronuncia de ofício; só os interessados a podem alegar, e aproveita exclusivamente aos que a alegarem, salvo o caso de solidariedade ou indivisibilidade.",
+    "alteracao": "",
+    "referencia": "art. 177"
+   },
+   {
+    "rotulo": "caput",
+    "texto": "Art. 178. É de quatro anos o prazo de decadência para pleitear-se a anulação do negócio jurídico, contado:",
+    "alteracao": "",
+    "referencia": "art. 178, caput"
+   },
+   {
+    "rotulo": "I",
+    "texto": "I - no caso de coação, do dia em que ela cessar;",
+    "alteracao": "",
+    "referencia": "art. 178, I"
+   },
+   {
+    "rotulo": "II",
+    "texto": "II - no de erro, dolo, fraude contra credores, estado de perigo ou lesão, do dia em que se realizou o negócio jurídico;",
+    "alteracao": "",
+    "referencia": "art. 178, II"
+   },
+   {
+    "rotulo": "III",
+    "texto": "III - no de atos de incapazes, do dia em que cessar a incapacidade.",
+    "alteracao": "",
+    "referencia": "art. 178, III"
+   },
+   {
+    "rotulo": "caput",
+    "texto": "Art. 179. Quando a lei dispuser que determinado ato é anulável, sem estabelecer prazo para pleitear-se a anulação, será este de dois anos, a contar da data da conclusão do ato.",
+    "alteracao": "",
+    "referencia": "art. 179"
+   },
+   {
+    "rotulo": "caput",
+    "texto": "Art. 180. O menor, entre dezesseis e dezoito anos, não pode, para eximir-se de uma obrigação, invocar a sua idade se dolosamente a ocultou quando inquirido pela outra parte, ou se, no ato de obrigar-se, declarou-se maior.",
+    "alteracao": "",
+    "referencia": "art. 180"
+   },
+   {
+    "rotulo": "caput",
+    "texto": "Art. 181. Ninguém pode reclamar o que, por uma obrigação anulada, pagou a um incapaz, se não provar que reverteu em proveito dele a importância paga.",
+    "alteracao": "",
+    "referencia": "art. 181"
+   },
+   {
+    "rotulo": "caput",
+    "texto": "Art. 182. Anulado o negócio jurídico, restituir-se-ão as partes ao estado em que antes dele se achavam, e, não sendo possível restituí-las, serão indenizadas com o equivalente.",
+    "alteracao": "",
+    "referencia": "art. 182"
+   },
+   {
+    "rotulo": "caput",
+    "texto": "Art. 183. A invalidade do instrumento não induz a do negócio jurídico sempre que este puder provar-se por outro meio.",
+    "alteracao": "",
+    "referencia": "art. 183"
+   },
+   {
+    "rotulo": "caput",
+    "texto": "Art. 184. Respeitada a intenção das partes, a invalidade parcial de um negócio jurídico não o prejudicará na parte válida, se esta for separável; a invalidade da obrigação principal implica a das obrigações acessórias, mas a destas não induz a da obrigação principal.",
+    "alteracao": "",
+    "referencia": "art. 184"
+   }
+  ]
+ },
+ "alteracoes": [],
+ "sumulas": [
+  {
+   "tribunal": "STJ",
+   "numero": 195,
+   "texto": "Em embargos de terceiro não se anula ato jurídico, por fraude contra credores.",
+   "dados": "CORTE ESPECIAL, julgado em 01/10/1997, DJ 09/10/1997, p. 50798",
+   "tema": "Anulação por fraude contra credores e embargos de terceiro",
+   "observacao": "Súmula de processo: trata do meio processual para anular o negócio. A fraude contra credores é uma das causas de anulabilidade do art. 171, II; suas regras próprias estão nos arts. 158 a 165.",
+   "fonte": "https://www.stj.jus.br/docs_internet/jurisprudencia/tematica/download/SU/Verbetes/VerbetesSTJ.pdf",
+   "verificacao": {
+    "em": "2026-12-09",
+    "como": "Texto copiado do documento oficial \"Enunciados das Súmulas do STJ\" (arquivo gerado em 05/12/2025).",
+    "revisao_humana": null
+   }
+  }
+ ],
+ "temas": [
+  {
+   "tribunal": "STJ",
+   "tipo": "Recurso repetitivo",
+   "numero": 1414,
+   "questao": "I - Definir se os alegados vícios que atingem os contratos de cartão de crédito com reserva de margem consignável (RMC) sujeitam a pretensão do autor: a) ao prazo decadencial do art. 178 do Código Civil, com fixação do termo inicial de contagem desse prazo; ou b) não se sujeitam a prazos extintivos em razão de nulidade, conforme o art. 169 do CC. II - Definir parâmetros objetivos para a aferição da validade e eventual caráter abusivo dos contratos de cartão de crédito consignado, considerando: a) o dever de prestar informações suficientes, claras e adequadas ao consumidor, em especial quando este alega que pretendia contratar simples empréstimo consignado; e b) o prolongamento indeterminado da dívida, ante a aparente insuficiência dos descontos mensais para amortizá-la, frente aos juros rotativos aplicados no refinanciamento do saldo. III - Em caso de vício no contrato, aferir se a consequência a ser adotada deverá ser: a) a restituição das partes ao estado anterior; b) a conversão do contrato em empréstimo consignado; ou c) a revisão de cláusulas contratuais; e d) se haverá configuração de dano moral in re ipsa.",
+   "tese": [],
+   "processo": "REsp 2.224.599/PE",
+   "outros_processos": [
+    "REsp 2.215.851/RJ",
+    "REsp 2.224.598/PE",
+    "REsp 2.215.853/GO",
+    "REsp 2.145.244/SC",
+    "REsp 2.245.437/MG"
+   ],
+   "relator": "Min. Raul Araújo",
+   "orgao": "Segunda Seção",
+   "situacao": "Afetado",
+   "observacao": "Tema ainda sem tese: na página oficial (última atualização em 26/11/2026) a situação é \"Afetado\", sem data de julgamento. A questão I trata diretamente da escolha entre o prazo decadencial do art. 178 e a regra do art. 169 (o nulo não convalesce pelo decurso do tempo).",
+   "fonte": "https://processo.stj.jus.br/repetitivos/temas_repetitivos/pesquisa.jsp?novaConsulta=true&tipo_pesquisa=T&cod_tema_inicial=1414&cod_tema_final=1414",
+   "verificacao": {
+    "em": "2026-12-09",
+    "como": "Questão, processos, relator, órgão e situação copiados da página oficial do tema no STJ (baixada em 08/12/2026).",
+    "revisao_humana": null
+   }
+  },
+  {
+   "tribunal": "STJ",
+   "tipo": "Recurso repetitivo",
+   "numero": 1418,
+   "questao": "Definir se é possível: i) a cessão de crédito oriundo de ação previdenciária inscrito em precatório e ii) se cabe o controle judicial, ex officio, da regularidade do negócio jurídico, nos termos do art. 168, parágrafo único, do Código Civil.",
+   "tese": [],
+   "processo": "REsp 2.216.815/RS",
+   "outros_processos": [
+    "REsp 2.217.133/RS",
+    "REsp 2.217.137/RS"
+   ],
+   "relator": "Min. Paulo Sérgio Domingues",
+   "orgao": "Primeira Seção",
+   "situacao": "Afetado",
+   "observacao": "Tema ainda sem tese: na página oficial (última atualização em 23/11/2026) a situação é \"Afetado\", sem data de julgamento. O item ii trata do art. 168, parágrafo único (nulidade pronunciada pelo juiz).",
+   "fonte": "https://processo.stj.jus.br/repetitivos/temas_repetitivos/pesquisa.jsp?novaConsulta=true&tipo_pesquisa=T&cod_tema_inicial=1418&cod_tema_final=1418",
+   "verificacao": {
+    "em": "2026-12-09",
+    "como": "Questão, processos, relator, órgão e situação copiados da página oficial do tema no STJ (baixada em 08/12/2026).",
+    "revisao_humana": null
+   }
+  }
+ ],
+ "notas": [
+  {
+   "id": "anulabilidade-regime-857",
+   "aba": "doutrina",
+   "tipo": "Fundamentação do STJ",
+   "titulo": "O regime do negócio anulável, item por item (arts. 172, 173, 177, 178 e 179)",
+   "resumo": "No REsp 2.185.015-SC (Terceira Turma, julgado em 5/8/2025), o STJ decidiu que a cláusula de não-concorrência sem limitação temporal é inválida, e que o grau dessa invalidade é a anulabilidade, não a nulidade, porque o que se protege é a ordem privada: a restrição atinge diretamente apenas o contratante. A partir daí, o tribunal enumerou as consequências de o vício ser de anulabilidade: é sanável e pode ser confirmado pelas partes, salvo direito de terceiro (arts. 172 e 173); não tem efeito antes de julgado por sentença (art. 177); não pode ser reconhecido de ofício (art. 177); deve ser alegado pelos interessados (art. 177); e decai, passado o prazo legal (arts. 178 e 179).",
+   "citacoes": [
+    {
+     "texto": "REsp 2.185.015-SC, Rel. Ministra Nancy Andrighi, Terceira Turma, por unanimidade, julgado em 5/8/2025.",
+     "fonte_nome": "STJ, Informativo de Jurisprudência nº 857 (REsp 2.185.015-SC, cabeçalho do julgado)",
+     "fonte": "https://processo.stj.jus.br/jurisprudencia/externo/informativo/?acao=pesquisarumaedicao&livre=0857.cod."
+    },
+    {
+     "texto": "A cláusula de não-concorrência ilimitada no tempo é anulável.",
+     "fonte_nome": "STJ, Informativo de Jurisprudência nº 857 (REsp 2.185.015-SC, destaque)",
+     "fonte": "https://processo.stj.jus.br/jurisprudencia/externo/informativo/?acao=pesquisarumaedicao&livre=0857.cod."
+    },
+    {
+     "texto": "Quanto à espécie de invalidade, na vedação à cláusula de não-concorrência sem limitação temporal, embora se reconheça haver interesse social na preservação da livre concorrência e da livre iniciativa, o que se protege é a ordem privada. A restrição concorrencial contratualmente prevista atinge diretamente apenas o contratante; é o seu direito particular que não afronta à lei. Assim, a cláusula de não-concorrência em que ausente a necessária limitação temporal é inválida, sendo o grau de intensidade de tal invalidade a anulabilidade, não a nulidade.",
+     "fonte_nome": "STJ, Informativo de Jurisprudência nº 857 (REsp 2.185.015-SC)",
+     "fonte": "https://processo.stj.jus.br/jurisprudencia/externo/informativo/?acao=pesquisarumaedicao&livre=0857.cod."
+    },
+    {
+     "texto": "Sendo anulável, a ausência de limitação temporal na cláusula de não-concorrência: (i) é sanável e pode ser confirmada pelas partes, salvo direito de terceiro (arts. 172 e 173 do CC/2002); (ii) não tem efeito antes de julgada por sentença (art. 177 do CC/2002); (iii) não pode ser reconhecida de ofício (art. 177 do CC/2002); (iv) deve ser alegada pelos interessados (art. 177 do CC/2002); (v) decai, passado o prazo legal (arts. 178 e 179 do CC/2002).",
+     "fonte_nome": "STJ, Informativo de Jurisprudência nº 857 (REsp 2.185.015-SC)",
+     "fonte": "https://processo.stj.jus.br/jurisprudencia/externo/informativo/?acao=pesquisarumaedicao&livre=0857.cod."
+    }
+   ],
+   "verificacao": {
+    "em": "2026-12-09",
+    "como": "Trechos copiados do Informativo oficial do STJ nº 857.",
+    "revisao_humana": null
+   }
+  },
+  {
+   "id": "simulacao-alegada-pelos-simuladores-885",
+   "aba": "jurisprudencia",
+   "tipo": "Entendimento do STJ (informativo)",
+   "titulo": "Simulação (art. 167): os próprios contratantes podem alegá-la?",
+   "resumo": "No AgInt no AREsp 3.067.152-MG (Terceira Turma, julgado em 30/3/2026), o STJ reafirmou que, com o Código Civil de 2002, ficou superada a regra do art. 104 do Código de 1916, pela qual os simuladores não podiam alegar o vício um contra o outro. Como o art. 167 fez da simulação causa de nulidade do negócio, ela pode ser alegada por uma das partes contra a outra; o informativo reproduz trecho do REsp 2.037.095/SP, que cita o Enunciado 294 da IV Jornada de Direito Civil. O tribunal de origem havia entendido que a simulação não pode ser alegada por quem participou do ato simulado, sob pena de violação à segurança jurídica e à vedação ao comportamento contraditório; o STJ cassou o acórdão para que a existência da simulação fosse analisada de novo sem essa premissa. O art. 167 também ressalva os direitos de terceiros de boa-fé em face dos contraentes (§ 2º), e as nulidades podem ser alegadas por qualquer interessado e devem ser pronunciadas pelo juiz (art. 168).",
+   "citacoes": [
+    {
+     "texto": "AgInt no AREsp 3.067.152-MG, Rel. Ministro Humberto Martins, Terceira Turma, por unanimidade, julgado em 30/3/2026, DJEN 7/4/2026.",
+     "fonte_nome": "STJ, Informativo de Jurisprudência nº 885 (AgInt no AREsp 3.067.152-MG, cabeçalho do julgado)",
+     "fonte": "https://processo.stj.jus.br/jurisprudencia/externo/informativo/?acao=pesquisarumaedicao&livre=0885.cod."
+    },
+    {
+     "texto": "Com o advento do Código Civil de 2002, ficou superada a regra que constava do art. 104 do Código Civil de 1916, pela qual, na simulação, os simuladores não poderiam alegar o vício um contra o outro.",
+     "fonte_nome": "STJ, Informativo de Jurisprudência nº 885 (AgInt no AREsp 3.067.152-MG, destaque)",
+     "fonte": "https://processo.stj.jus.br/jurisprudencia/externo/informativo/?acao=pesquisarumaedicao&livre=0885.cod."
+    },
+    {
+     "texto": "O Tribunal de origem entendeu que \"a simulação não pode ser alegada por quem participou do ato simulado, sob pena de violação ao princípio da segurança jurídica e vedação ao comportamento contraditório (nemo potest venire contra factum proprium)\".",
+     "fonte_nome": "STJ, Informativo de Jurisprudência nº 885 (AgInt no AREsp 3.067.152-MG)",
+     "fonte": "https://processo.stj.jus.br/jurisprudencia/externo/informativo/?acao=pesquisarumaedicao&livre=0885.cod."
+    },
+    {
+     "texto": "O art. 167 do CC/2002 alçou a simulação como motivo de nulidade do negócio jurídico. Sendo a simulação uma causa de nulidade do negócio jurídico, pode ser alegada por uma das partes contra a outra (Enunciado n. 294/CJF da IV Jornada de Direito Civil)\" (REsp n. 2.037.095/SP, rel. Ministro Moura Ribeiro, Terceira Turma, DJe 11/4/2024).",
+     "fonte_nome": "STJ, Informativo de Jurisprudência nº 885 (AgInt no AREsp 3.067.152-MG)",
+     "fonte": "https://processo.stj.jus.br/jurisprudencia/externo/informativo/?acao=pesquisarumaedicao&livre=0885.cod."
+    },
+    {
+     "texto": "Com efeito, a simulação do negócio jurídico torna o ato nulo de pleno direito, nos termos do art. 167 do Código Civil, independentemente de quem o alegue ou das consequências posteriores. Assim, impõe-se a cassação do acórdão recorrido para que o Tribunal de origem promova nova análise da alegada existência, ou não, de simulação do negócio jurídico sem que se ampare na premissa de que os contratantes não podem suscitar o referido vício, pois não mais subsiste esse entendimento após a vigência do Código Civil de 2002.",
+     "fonte_nome": "STJ, Informativo de Jurisprudência nº 885 (AgInt no AREsp 3.067.152-MG)",
+     "fonte": "https://processo.stj.jus.br/jurisprudencia/externo/informativo/?acao=pesquisarumaedicao&livre=0885.cod."
+    },
+    {
+     "texto": "Art. 167. É nulo o negócio jurídico simulado, mas subsistirá o que se dissimulou, se válido for na substância e na forma. § 1º Haverá simulação nos negócios jurídicos quando: I - aparentarem conferir ou transmitir direitos a pessoas diversas daquelas às quais realmente se conferem, ou transmitem; II - contiverem declaração, confissão, condição ou cláusula não verdadeira; III - os instrumentos particulares forem antedatados, ou pós-datados. § 2º Ressalvam-se os direitos de terceiros de boa-fé em face dos contraentes do negócio jurídico simulado.",
+     "fonte_nome": "Código Civil, art. 167",
+     "fonte": "https://normas.leg.br/?urn=urn:lex:br:federal:lei:2002-01-10;10406"
+    },
+    {
+     "texto": "Art. 168. As nulidades dos artigos antecedentes podem ser alegadas por qualquer interessado, ou pelo Ministério Público, quando lhe couber intervir. Parágrafo único. As nulidades devem ser pronunciadas pelo juiz, quando conhecer do negócio jurídico ou dos seus efeitos e as encontrar provadas, não lhe sendo permitido supri-las, ainda que a requerimento das partes.",
+     "fonte_nome": "Código Civil, art. 168",
+     "fonte": "https://normas.leg.br/?urn=urn:lex:br:federal:lei:2002-01-10;10406"
+    }
+   ],
+   "verificacao": {
+    "em": "2026-12-09",
+    "como": "Trechos copiados do Informativo oficial do STJ nº 885; arts. 167 e 168 copiados da compilação do Código Civil.",
+    "revisao_humana": null
+   }
+  },
+  {
+   "id": "venda-ascendente-interposta-pessoa-667",
+   "aba": "jurisprudencia",
+   "tipo": "Entendimento do STJ (informativo)",
+   "titulo": "Venda de ascendente a descendente por interposta pessoa: prazo do art. 179",
+   "resumo": "No REsp 1.679.501-GO (Terceira Turma, julgado em 10/03/2020), o STJ decidiu que a venda de bem entre ascendente e descendente por meio de interposta pessoa é ato anulável, sujeito ao prazo decadencial de 2 anos do art. 179. O tribunal partiu do art. 496, que declara anulável a venda direta de ascendente a descendente sem o consentimento dos outros descendentes e do cônjuge, e entendeu que a venda por interposta pessoa é tentativa de contornar essa exigência e deve receber o mesmo tratamento. Para o STJ, a causa real da anulabilidade não é a simulação em si, mas a infringência ao art. 496; por isso, não se aplicam os arts. 167, § 1º, I, e 169.",
+   "citacoes": [
+    {
+     "texto": "REsp 1.679.501-GO, Rel. Min. Nancy Andrighi, Terceira Turma, por unanimidade, julgado em 10/03/2020, DJe 13/03/2020",
+     "fonte_nome": "STJ, Informativo de Jurisprudência nº 667 (REsp 1.679.501-GO, cabeçalho do julgado)",
+     "fonte": "https://processo.stj.jus.br/jurisprudencia/externo/informativo/?acao=pesquisarumaedicao&livre=0667.cod."
+    },
+    {
+     "texto": "A venda de bem entre ascendente e descendente, por meio de interposta pessoa, é ato jurídico anulável, aplicando-se o prazo decadencial de 2 (dois) anos previsto no art. 179 do CC/2002.",
+     "fonte_nome": "STJ, Informativo de Jurisprudência nº 667 (REsp 1.679.501-GO, destaque)",
+     "fonte": "https://processo.stj.jus.br/jurisprudencia/externo/informativo/?acao=pesquisarumaedicao&livre=0667.cod."
+    },
+    {
+     "texto": "Quando ocorrida a venda direta, não pairam dúvidas acerca do prazo para pleitear a desconstituição do ato, pois o CC/2002 declara expressamente a natureza do vício da venda - qual seja, o de anulabilidade (art. 496) -, bem como o prazo decadencial para providenciar a sua anulação - 2 (dois) anos, a contar da data da conclusão do ato (art. 179).",
+     "fonte_nome": "STJ, Informativo de Jurisprudência nº 667 (REsp 1.679.501-GO)",
+     "fonte": "https://processo.stj.jus.br/jurisprudencia/externo/informativo/?acao=pesquisarumaedicao&livre=0667.cod."
+    },
+    {
+     "texto": "Destarte, considerando que a venda por interposta pessoa não é outra coisa que não a tentativa reprovável de contornar-se a exigência da concordância dos demais descendentes, bem como do cônjuge, para que seja hígida a venda de ascendente a descendente, deverá receber o mesmo tratamento conferido à venda direta que se faça sem tal aquiescência. Assim, considerando igualmente anulável a venda, será aplicável o art. 179 do CC/2002, que prevê o prazo decadencial de 2 (dois) anos para a anulação do negócio. Destaca-se que a causa real de anulabilidade do negócio jurídico não é propriamente a simulação em si, mas a infringência taxativa ao preceito legal contido no art. 496 do CC/2002. Por esta razão, não há se falar na aplicabilidade dos arts. 167, § 1º, I, e 169 do CC/2002.",
+     "fonte_nome": "STJ, Informativo de Jurisprudência nº 667 (REsp 1.679.501-GO)",
+     "fonte": "https://processo.stj.jus.br/jurisprudencia/externo/informativo/?acao=pesquisarumaedicao&livre=0667.cod."
+    },
+    {
+     "texto": "Art. 496. É anulável a venda de ascendente a descendente, salvo se os outros descendentes e o cônjuge do alienante expressamente houverem consentido.",
+     "fonte_nome": "Código Civil, art. 496, caput",
+     "fonte": "https://normas.leg.br/?urn=urn:lex:br:federal:lei:2002-01-10;10406"
+    },
+    {
+     "texto": "Art. 179. Quando a lei dispuser que determinado ato é anulável, sem estabelecer prazo para pleitear-se a anulação, será este de dois anos, a contar da data da conclusão do ato.",
+     "fonte_nome": "Código Civil, art. 179",
+     "fonte": "https://normas.leg.br/?urn=urn:lex:br:federal:lei:2002-01-10;10406"
+    }
+   ],
+   "verificacao": {
+    "em": "2026-12-09",
+    "como": "Trechos copiados do Informativo oficial do STJ nº 667; arts. 496 e 179 copiados da compilação do Código Civil.",
+    "revisao_humana": null
+   }
+  },
+  {
+   "id": "sem-alteracoes",
+   "aba": "lei",
+   "tipo": "Evolução legislativa",
+   "titulo": "Arts. 166 a 184: nenhuma alteração desde 2002",
+   "resumo": "A compilação da Câmara não traz nota de alteração em nenhum dispositivo dos arts. 166 a 184; cada um deles foi conferido, por script, com a mesma redação na publicação original do Código (DOU de 11/01/2002). O Código entrou em vigor um ano após a sua publicação (art. 2.044).",
+   "citacoes": [
+    {
+     "texto": "Art. 2.044. Este Código entrará em vigor 1 (um) ano após a sua publicação.",
+     "fonte_nome": "Código Civil, art. 2.044",
+     "fonte": "https://normas.leg.br/?urn=urn:lex:br:federal:lei:2002-01-10;10406"
+    },
+    {
+     "texto": "Publicação Original [Lei nº 10.406 de 10/01/2002] [Diário Oficial da União de 11/01/2002] (p. 1, col. 1)",
+     "fonte_nome": "Normas.leg.br, metadados do Código Civil (publicação original)",
+     "fonte": "https://normas.leg.br/?urn=urn:lex:br:federal:lei:2002-01-10;10406"
+    }
+   ],
+   "verificacao": {
+    "em": "2026-12-09",
+    "como": "Compilação e publicação original de 2002 do Código Civil no Normas.leg.br, comparadas por script; art. 2.044 copiado da compilação.",
+    "revisao_humana": null
+   }
+  },
+  {
+   "id": "nulo-x-anulavel",
+   "aba": "lei",
+   "tipo": "Remissão",
+   "titulo": "Negócio nulo (arts. 166 a 170) e negócio anulável (arts. 171 a 179): o que diz cada artigo",
+   "resumo": "É nulo o negócio nas hipóteses do art. 166 e o negócio simulado (art. 167). As nulidades podem ser alegadas por qualquer interessado, ou pelo Ministério Público quando lhe couber intervir, e devem ser pronunciadas pelo juiz quando ele conhecer do negócio ou dos seus efeitos e as encontrar provadas, sem poder supri-las, ainda que a requerimento das partes (art. 168); o negócio nulo não é suscetível de confirmação nem convalesce pelo decurso do tempo (art. 169). Já o negócio anulável (art. 171) pode ser confirmado pelas partes, salvo direito de terceiro (art. 172); a anulabilidade não tem efeito antes de julgada por sentença, nem se pronuncia de ofício, só os interessados a podem alegar, e aproveita exclusivamente aos que a alegarem, salvo o caso de solidariedade ou indivisibilidade (art. 177); e o direito de pleitear a anulação tem prazo de decadência (arts. 178 e 179).",
+   "citacoes": [
+    {
+     "texto": "Art. 168. As nulidades dos artigos antecedentes podem ser alegadas por qualquer interessado, ou pelo Ministério Público, quando lhe couber intervir. Parágrafo único. As nulidades devem ser pronunciadas pelo juiz, quando conhecer do negócio jurídico ou dos seus efeitos e as encontrar provadas, não lhe sendo permitido supri-las, ainda que a requerimento das partes.",
+     "fonte_nome": "Código Civil, art. 168",
+     "fonte": "https://normas.leg.br/?urn=urn:lex:br:federal:lei:2002-01-10;10406"
+    },
+    {
+     "texto": "Art. 169. O negócio jurídico nulo não é suscetível de confirmação, nem convalesce pelo decurso do tempo.",
+     "fonte_nome": "Código Civil, art. 169",
+     "fonte": "https://normas.leg.br/?urn=urn:lex:br:federal:lei:2002-01-10;10406"
+    },
+    {
+     "texto": "Art. 171. Além dos casos expressamente declarados na lei, é anulável o negócio jurídico:",
+     "fonte_nome": "Código Civil, art. 171, caput",
+     "fonte": "https://normas.leg.br/?urn=urn:lex:br:federal:lei:2002-01-10;10406"
+    },
+    {
+     "texto": "Art. 172. O negócio anulável pode ser confirmado pelas partes, salvo direito de terceiro.",
+     "fonte_nome": "Código Civil, art. 172",
+     "fonte": "https://normas.leg.br/?urn=urn:lex:br:federal:lei:2002-01-10;10406"
+    },
+    {
+     "texto": "Art. 177. A anulabilidade não tem efeito antes de julgada por sentença, nem se pronuncia de ofício; só os interessados a podem alegar, e aproveita exclusivamente aos que a alegarem, salvo o caso de solidariedade ou indivisibilidade.",
+     "fonte_nome": "Código Civil, art. 177",
+     "fonte": "https://normas.leg.br/?urn=urn:lex:br:federal:lei:2002-01-10;10406"
+    },
+    {
+     "texto": "Art. 178. É de quatro anos o prazo de decadência para pleitear-se a anulação do negócio jurídico, contado:",
+     "fonte_nome": "Código Civil, art. 178, caput",
+     "fonte": "https://normas.leg.br/?urn=urn:lex:br:federal:lei:2002-01-10;10406"
+    },
+    {
+     "texto": "Art. 179. Quando a lei dispuser que determinado ato é anulável, sem estabelecer prazo para pleitear-se a anulação, será este de dois anos, a contar da data da conclusão do ato.",
+     "fonte_nome": "Código Civil, art. 179",
+     "fonte": "https://normas.leg.br/?urn=urn:lex:br:federal:lei:2002-01-10;10406"
+    }
+   ],
+   "verificacao": {
+    "em": "2026-12-09",
+    "como": "Textos copiados da compilação do Código Civil no Normas.leg.br.",
+    "revisao_humana": null
+   }
+  },
+  {
+   "id": "incapacidade",
+   "aba": "lei",
+   "tipo": "Remissão",
+   "titulo": "Incapacidade do agente: arts. 3º, 4º, 166, I, 171, I, 178, III, 180 e 181",
+   "resumo": "É nulo o negócio celebrado por pessoa absolutamente incapaz (art. 166, I) e anulável o celebrado por incapacidade relativa do agente (art. 171, I). Hoje são absolutamente incapazes de exercer pessoalmente os atos da vida civil só os menores de 16 anos (art. 3º, com a redação dada pela Lei nº 13.146/2015, segundo a nota da compilação); o art. 4º lista os relativamente incapazes. O prazo de decadência para anular os atos de incapazes conta-se do dia em que cessar a incapacidade (art. 178, III). O menor entre dezesseis e dezoito anos não pode invocar a idade para eximir-se de uma obrigação se dolosamente a ocultou quando inquirido pela outra parte, ou se, no ato de obrigar-se, declarou-se maior (art. 180). E ninguém pode reclamar o que, por uma obrigação anulada, pagou a um incapaz, se não provar que reverteu em proveito dele a importância paga (art. 181).",
+   "citacoes": [
+    {
+     "texto": "Art. 3º São absolutamente incapazes de exercer pessoalmente os atos da vida civil os menores de 16 (dezesseis) anos. (Artigo com redação dada pela Lei nº 13.146, de 6/7/2015, publicada no DOU de 7/7/2015, em vigor 180 dias após a publicação) I - (Revogado pela Lei nº 13.146, de 6/7/2015, publicada no DOU de 7/7/2015, em vigor 180 dias após a publicação) II - (Revogado pela Lei nº 13.146, de 6/7/2015, publicada no DOU de 7/7/2015, em vigor 180 dias após a publicação) III - (Revogado pela Lei nº 13.146, de 6/7/2015, publicada no DOU de 7/7/2015, em vigor 180 dias após a publicação)",
+     "fonte_nome": "Código Civil, art. 3º (com as notas da compilação)",
+     "fonte": "https://normas.leg.br/?urn=urn:lex:br:federal:lei:2002-01-10;10406"
+    },
+    {
+     "texto": "Art. 4º São incapazes, relativamente a certos atos ou à maneira de os exercer: I - os maiores de dezesseis e menores de dezoito anos; II - os ébrios habituais e os viciados em tóxico; III - aqueles que, por causa transitória ou permanente, não puderem exprimir sua vontade; IV - os pródigos.",
+     "fonte_nome": "Código Civil, art. 4º, caput e I a IV",
+     "fonte": "https://normas.leg.br/?urn=urn:lex:br:federal:lei:2002-01-10;10406"
+    },
+    {
+     "texto": "Art. 166. É nulo o negócio jurídico quando: I - celebrado por pessoa absolutamente incapaz;",
+     "fonte_nome": "Código Civil, art. 166, caput e I",
+     "fonte": "https://normas.leg.br/?urn=urn:lex:br:federal:lei:2002-01-10;10406"
+    },
+    {
+     "texto": "Art. 171. Além dos casos expressamente declarados na lei, é anulável o negócio jurídico: I - por incapacidade relativa do agente;",
+     "fonte_nome": "Código Civil, art. 171, caput e I",
+     "fonte": "https://normas.leg.br/?urn=urn:lex:br:federal:lei:2002-01-10;10406"
+    },
+    {
+     "texto": "III - no de atos de incapazes, do dia em que cessar a incapacidade.",
+     "fonte_nome": "Código Civil, art. 178, III",
+     "fonte": "https://normas.leg.br/?urn=urn:lex:br:federal:lei:2002-01-10;10406"
+    },
+    {
+     "texto": "Art. 180. O menor, entre dezesseis e dezoito anos, não pode, para eximir-se de uma obrigação, invocar a sua idade se dolosamente a ocultou quando inquirido pela outra parte, ou se, no ato de obrigar-se, declarou-se maior.",
+     "fonte_nome": "Código Civil, art. 180",
+     "fonte": "https://normas.leg.br/?urn=urn:lex:br:federal:lei:2002-01-10;10406"
+    },
+    {
+     "texto": "Art. 181. Ninguém pode reclamar o que, por uma obrigação anulada, pagou a um incapaz, se não provar que reverteu em proveito dele a importância paga.",
+     "fonte_nome": "Código Civil, art. 181",
+     "fonte": "https://normas.leg.br/?urn=urn:lex:br:federal:lei:2002-01-10;10406"
+    }
+   ],
+   "verificacao": {
+    "em": "2026-12-09",
+    "como": "Textos copiados da compilação do Código Civil no Normas.leg.br.",
+    "revisao_humana": null
+   }
+  },
+  {
+   "id": "vicios-171-ii",
+   "aba": "lei",
+   "tipo": "Remissão",
+   "titulo": "Os vícios do art. 171, II, e o início do prazo de quatro anos (art. 178, I e II)",
+   "resumo": "O art. 171, II, torna anulável o negócio por vício resultante de erro, dolo, coação, estado de perigo, lesão ou fraude contra credores. Cada vício tem regra própria no Código: são anuláveis os negócios quando as declarações de vontade emanarem de erro substancial que poderia ser percebido por pessoa de diligência normal (art. 138); são anuláveis por dolo quando este for a sua causa (art. 145); a coação há de incutir ao paciente fundado temor de dano iminente e considerável à sua pessoa, à sua família ou aos seus bens (art. 151); o estado de perigo e a lesão estão definidos nos arts. 156 e 157; e os negócios de transmissão gratuita de bens ou remissão de dívida praticados pelo devedor insolvente podem ser anulados pelos credores quirografários (art. 158). O prazo de decadência de quatro anos conta-se, na coação, do dia em que ela cessar, e, no erro, dolo, fraude contra credores, estado de perigo ou lesão, do dia em que se realizou o negócio (art. 178, I e II). Na lesão, não se decretará a anulação se for oferecido suplemento suficiente, ou se a parte favorecida concordar com a redução do proveito (art. 157, § 2º).",
+   "citacoes": [
+    {
+     "texto": "Art. 171. Além dos casos expressamente declarados na lei, é anulável o negócio jurídico: I - por incapacidade relativa do agente; II - por vício resultante de erro, dolo, coação, estado de perigo, lesão ou fraude contra credores.",
+     "fonte_nome": "Código Civil, art. 171",
+     "fonte": "https://normas.leg.br/?urn=urn:lex:br:federal:lei:2002-01-10;10406"
+    },
+    {
+     "texto": "Art. 178. É de quatro anos o prazo de decadência para pleitear-se a anulação do negócio jurídico, contado: I - no caso de coação, do dia em que ela cessar; II - no de erro, dolo, fraude contra credores, estado de perigo ou lesão, do dia em que se realizou o negócio jurídico;",
+     "fonte_nome": "Código Civil, art. 178, caput, I e II",
+     "fonte": "https://normas.leg.br/?urn=urn:lex:br:federal:lei:2002-01-10;10406"
+    },
+    {
+     "texto": "Art. 138. São anuláveis os negócios jurídicos, quando as declarações de vontade emanarem de erro substancial que poderia ser percebido por pessoa de diligência normal, em face das circunstâncias do negócio.",
+     "fonte_nome": "Código Civil, art. 138",
+     "fonte": "https://normas.leg.br/?urn=urn:lex:br:federal:lei:2002-01-10;10406"
+    },
+    {
+     "texto": "Art. 145. São os negócios jurídicos anuláveis por dolo, quando este for a sua causa.",
+     "fonte_nome": "Código Civil, art. 145",
+     "fonte": "https://normas.leg.br/?urn=urn:lex:br:federal:lei:2002-01-10;10406"
+    },
+    {
+     "texto": "Art. 151. A coação, para viciar a declaração da vontade, há de ser tal que incuta ao paciente fundado temor de dano iminente e considerável à sua pessoa, à sua família, ou aos seus bens.",
+     "fonte_nome": "Código Civil, art. 151, caput",
+     "fonte": "https://normas.leg.br/?urn=urn:lex:br:federal:lei:2002-01-10;10406"
+    },
+    {
+     "texto": "Art. 156. Configura-se o estado de perigo quando alguém, premido da necessidade de salvar-se, ou a pessoa de sua família, de grave dano conhecido pela outra parte, assume obrigação excessivamente onerosa.",
+     "fonte_nome": "Código Civil, art. 156, caput",
+     "fonte": "https://normas.leg.br/?urn=urn:lex:br:federal:lei:2002-01-10;10406"
+    },
+    {
+     "texto": "Art. 157. Ocorre a lesão quando uma pessoa, sob premente necessidade, ou por inexperiência, se obriga a prestação manifestamente desproporcional ao valor da prestação oposta.",
+     "fonte_nome": "Código Civil, art. 157, caput",
+     "fonte": "https://normas.leg.br/?urn=urn:lex:br:federal:lei:2002-01-10;10406"
+    },
+    {
+     "texto": "§ 2º Não se decretará a anulação do negócio, se for oferecido suplemento suficiente, ou se a parte favorecida concordar com a redução do proveito.",
+     "fonte_nome": "Código Civil, art. 157, § 2º",
+     "fonte": "https://normas.leg.br/?urn=urn:lex:br:federal:lei:2002-01-10;10406"
+    },
+    {
+     "texto": "Art. 158. Os negócios de transmissão gratuita de bens ou remissão de dívida, se os praticar o devedor já insolvente, ou por eles reduzido à insolvência, ainda quando o ignore, poderão ser anulados pelos credores quirografários, como lesivos dos seus direitos.",
+     "fonte_nome": "Código Civil, art. 158, caput",
+     "fonte": "https://normas.leg.br/?urn=urn:lex:br:federal:lei:2002-01-10;10406"
+    }
+   ],
+   "verificacao": {
+    "em": "2026-12-09",
+    "como": "Textos copiados da compilação do Código Civil no Normas.leg.br.",
+    "revisao_humana": null
+   }
+  },
+  {
+   "id": "motivo-166-iii-140",
+   "aba": "lei",
+   "tipo": "Remissão",
+   "titulo": "Motivo do negócio: art. 166, III, e art. 140",
+   "resumo": "Duas regras do Código tratam do motivo do negócio. Pelo art. 166, III, é nulo o negócio quando o motivo determinante, comum a ambas as partes, for ilícito. Pelo art. 140, no capítulo dos defeitos do negócio jurídico, o falso motivo só vicia a declaração de vontade quando expresso como razão determinante.",
+   "citacoes": [
+    {
+     "texto": "III - o motivo determinante, comum a ambas as partes, for ilícito;",
+     "fonte_nome": "Código Civil, art. 166, III",
+     "fonte": "https://normas.leg.br/?urn=urn:lex:br:federal:lei:2002-01-10;10406"
+    },
+    {
+     "texto": "Art. 140. O falso motivo só vicia a declaração de vontade quando expresso como razão determinante.",
+     "fonte_nome": "Código Civil, art. 140",
+     "fonte": "https://normas.leg.br/?urn=urn:lex:br:federal:lei:2002-01-10;10406"
+    }
+   ],
+   "verificacao": {
+    "em": "2026-12-09",
+    "como": "Textos copiados da compilação do Código Civil no Normas.leg.br.",
+    "revisao_humana": null
+   }
+  },
+  {
+   "id": "prazos-decadencia",
+   "aba": "lei",
+   "tipo": "Remissão",
+   "titulo": "Prazos para anular: arts. 178 e 179, prazos especiais (arts. 119 e 1.649) e regras da decadência (arts. 207 a 211)",
+   "resumo": "O prazo geral para pleitear a anulação é de quatro anos, nos casos do art. 178. Quando a lei disser que um ato é anulável sem estabelecer prazo, o prazo é de dois anos a contar da data da conclusão do ato (art. 179). Há prazos especiais: cento e oitenta dias para anular o negócio concluído pelo representante em conflito de interesses com o representado (art. 119, parágrafo único) e até dois anos depois de terminada a sociedade conjugal para o cônjuge anular o ato praticado sem a sua autorização (art. 1.649). São prazos de decadência, à qual, salvo disposição legal em contrário, não se aplicam as normas que impedem, suspendem ou interrompem a prescrição (art. 207); é nula a renúncia à decadência fixada em lei (art. 209); o juiz deve conhecer de ofício da decadência estabelecida por lei (art. 210); e, se a decadência for convencional, a parte a quem aproveita pode alegá-la em qualquer grau de jurisdição, mas o juiz não pode suprir a alegação (art. 211).",
+   "citacoes": [
+    {
+     "texto": "Art. 178. É de quatro anos o prazo de decadência para pleitear-se a anulação do negócio jurídico, contado:",
+     "fonte_nome": "Código Civil, art. 178, caput",
+     "fonte": "https://normas.leg.br/?urn=urn:lex:br:federal:lei:2002-01-10;10406"
+    },
+    {
+     "texto": "Art. 179. Quando a lei dispuser que determinado ato é anulável, sem estabelecer prazo para pleitear-se a anulação, será este de dois anos, a contar da data da conclusão do ato.",
+     "fonte_nome": "Código Civil, art. 179",
+     "fonte": "https://normas.leg.br/?urn=urn:lex:br:federal:lei:2002-01-10;10406"
+    },
+    {
+     "texto": "Art. 119. É anulável o negócio concluído pelo representante em conflito de interesses com o representado, se tal fato era ou devia ser do conhecimento de quem com aquele tratou. Parágrafo único. É de cento e oitenta dias, a contar da conclusão do negócio ou da cessação da incapacidade, o prazo de decadência para pleitear-se a anulação prevista neste artigo.",
+     "fonte_nome": "Código Civil, art. 119",
+     "fonte": "https://normas.leg.br/?urn=urn:lex:br:federal:lei:2002-01-10;10406"
+    },
+    {
+     "texto": "Art. 1.649. A falta de autorização, não suprida pelo juiz, quando necessária (art. 1.647), tornará anulável o ato praticado, podendo o outro cônjuge pleitear-lhe a anulação, até dois anos depois de terminada a sociedade conjugal.",
+     "fonte_nome": "Código Civil, art. 1.649, caput",
+     "fonte": "https://normas.leg.br/?urn=urn:lex:br:federal:lei:2002-01-10;10406"
+    },
+    {
+     "texto": "Art. 207. Salvo disposição legal em contrário, não se aplicam à decadência as normas que impedem, suspendem ou interrompem a prescrição.",
+     "fonte_nome": "Código Civil, art. 207",
+     "fonte": "https://normas.leg.br/?urn=urn:lex:br:federal:lei:2002-01-10;10406"
+    },
+    {
+     "texto": "Art. 209. É nula a renúncia à decadência fixada em lei.",
+     "fonte_nome": "Código Civil, art. 209",
+     "fonte": "https://normas.leg.br/?urn=urn:lex:br:federal:lei:2002-01-10;10406"
+    },
+    {
+     "texto": "Art. 210. Deve o juiz, de ofício, conhecer da decadência, quando estabelecida por lei.",
+     "fonte_nome": "Código Civil, art. 210",
+     "fonte": "https://normas.leg.br/?urn=urn:lex:br:federal:lei:2002-01-10;10406"
+    },
+    {
+     "texto": "Art. 211. Se a decadência for convencional, a parte a quem aproveita pode alegá-la em qualquer grau de jurisdição, mas o juiz não pode suprir a alegação.",
+     "fonte_nome": "Código Civil, art. 211",
+     "fonte": "https://normas.leg.br/?urn=urn:lex:br:federal:lei:2002-01-10;10406"
+    }
+   ],
+   "verificacao": {
+    "em": "2026-12-09",
+    "como": "Textos copiados da compilação do Código Civil no Normas.leg.br.",
+    "revisao_humana": null
+   }
+  },
+  {
+   "id": "confirmacao-autorizacao",
+   "aba": "lei",
+   "tipo": "Remissão",
+   "titulo": "Confirmação do negócio anulável e autorização de terceiro: arts. 172 a 176, 220, 1.647 e 1.649",
+   "resumo": "O negócio anulável pode ser confirmado pelas partes, salvo direito de terceiro (art. 172). O ato de confirmação deve conter a substância do negócio e a vontade expressa de mantê-lo (art. 173), mas a confirmação expressa é dispensada quando o negócio já foi cumprido em parte pelo devedor, ciente do vício (art. 174); a confirmação expressa ou a execução voluntária extingue todas as ações ou exceções de que o devedor dispusesse contra o negócio (art. 175). Quando a anulabilidade resultar da falta de autorização de terceiro, o ato será validado se este a der posteriormente (art. 176). Um exemplo do próprio Código: nenhum dos cônjuges pode, sem autorização do outro, exceto no regime da separação absoluta, praticar os atos do art. 1.647 (como alienar ou gravar de ônus real os bens imóveis); a falta de autorização, não suprida pelo juiz, torna o ato anulável, e a aprovação o torna válido, desde que feita por instrumento público ou particular autenticado (art. 1.649). A anuência ou a autorização de outrem necessária à validade de um ato prova-se do mesmo modo que este e consta, sempre que se possa, do próprio instrumento (art. 220).",
+   "citacoes": [
+    {
+     "texto": "Art. 172. O negócio anulável pode ser confirmado pelas partes, salvo direito de terceiro.",
+     "fonte_nome": "Código Civil, art. 172",
+     "fonte": "https://normas.leg.br/?urn=urn:lex:br:federal:lei:2002-01-10;10406"
+    },
+    {
+     "texto": "Art. 173. O ato de confirmação deve conter a substância do negócio celebrado e a vontade expressa de mantê-lo.",
+     "fonte_nome": "Código Civil, art. 173",
+     "fonte": "https://normas.leg.br/?urn=urn:lex:br:federal:lei:2002-01-10;10406"
+    },
+    {
+     "texto": "Art. 174. É escusada a confirmação expressa, quando o negócio já foi cumprido em parte pelo devedor, ciente do vício que o inquinava.",
+     "fonte_nome": "Código Civil, art. 174",
+     "fonte": "https://normas.leg.br/?urn=urn:lex:br:federal:lei:2002-01-10;10406"
+    },
+    {
+     "texto": "Art. 175. A confirmação expressa, ou a execução voluntária de negócio anulável, nos termos dos arts. 172 a 174, importa a extinção de todas as ações, ou exceções, de que contra ele dispusesse o devedor.",
+     "fonte_nome": "Código Civil, art. 175",
+     "fonte": "https://normas.leg.br/?urn=urn:lex:br:federal:lei:2002-01-10;10406"
+    },
+    {
+     "texto": "Art. 176. Quando a anulabilidade do ato resultar da falta de autorização de terceiro, será validado se este a der posteriormente.",
+     "fonte_nome": "Código Civil, art. 176",
+     "fonte": "https://normas.leg.br/?urn=urn:lex:br:federal:lei:2002-01-10;10406"
+    },
+    {
+     "texto": "Art. 1.647. Ressalvado o disposto no art. 1.648, nenhum dos cônjuges pode, sem autorização do outro, exceto no regime da separação absoluta: I - alienar ou gravar de ônus real os bens imóveis;",
+     "fonte_nome": "Código Civil, art. 1.647, caput e I",
+     "fonte": "https://normas.leg.br/?urn=urn:lex:br:federal:lei:2002-01-10;10406"
+    },
+    {
+     "texto": "Art. 1.649. A falta de autorização, não suprida pelo juiz, quando necessária (art. 1.647), tornará anulável o ato praticado, podendo o outro cônjuge pleitear-lhe a anulação, até dois anos depois de terminada a sociedade conjugal. Parágrafo único. A aprovação torna válido o ato, desde que feita por instrumento público, ou particular, autenticado.",
+     "fonte_nome": "Código Civil, art. 1.649",
+     "fonte": "https://normas.leg.br/?urn=urn:lex:br:federal:lei:2002-01-10;10406"
+    },
+    {
+     "texto": "Art. 220. A anuência ou a autorização de outrem, necessária à validade de um ato, provar-se-á do mesmo modo que este, e constará, sempre que se possa, do próprio instrumento.",
+     "fonte_nome": "Código Civil, art. 220",
+     "fonte": "https://normas.leg.br/?urn=urn:lex:br:federal:lei:2002-01-10;10406"
+    }
+   ],
+   "verificacao": {
+    "em": "2026-12-09",
+    "como": "Textos copiados da compilação do Código Civil no Normas.leg.br.",
+    "revisao_humana": null
+   }
+  },
+  {
+   "id": "aproveitamento-170-183-184",
+   "aba": "lei",
+   "tipo": "Remissão",
+   "titulo": "Negócio nulo com requisitos de outro, invalidade do instrumento e invalidade parcial (arts. 170, 183, 184 e 824)",
+   "resumo": "Se o negócio nulo contiver os requisitos de outro, subsistirá este quando o fim a que visavam as partes permitir supor que o teriam querido, se houvessem previsto a nulidade (art. 170). A invalidade do instrumento não induz a do negócio sempre que este puder provar-se por outro meio (art. 183). Respeitada a intenção das partes, a invalidade parcial não prejudica o negócio na parte válida, se esta for separável; a invalidade da obrigação principal implica a das obrigações acessórias, mas a destas não induz a da principal (art. 184). Na fiança, o Código traz regra ligada a isso: as obrigações nulas não são suscetíveis de fiança, exceto se a nulidade resultar apenas de incapacidade pessoal do devedor, exceção que não abrange o mútuo feito a menor (art. 824).",
+   "citacoes": [
+    {
+     "texto": "Art. 170. Se, porém, o negócio jurídico nulo contiver os requisitos de outro, subsistirá este quando o fim a que visavam as partes permitir supor que o teriam querido, se houvessem previsto a nulidade.",
+     "fonte_nome": "Código Civil, art. 170",
+     "fonte": "https://normas.leg.br/?urn=urn:lex:br:federal:lei:2002-01-10;10406"
+    },
+    {
+     "texto": "Art. 183. A invalidade do instrumento não induz a do negócio jurídico sempre que este puder provar-se por outro meio.",
+     "fonte_nome": "Código Civil, art. 183",
+     "fonte": "https://normas.leg.br/?urn=urn:lex:br:federal:lei:2002-01-10;10406"
+    },
+    {
+     "texto": "Art. 184. Respeitada a intenção das partes, a invalidade parcial de um negócio jurídico não o prejudicará na parte válida, se esta for separável; a invalidade da obrigação principal implica a das obrigações acessórias, mas a destas não induz a da obrigação principal.",
+     "fonte_nome": "Código Civil, art. 184",
+     "fonte": "https://normas.leg.br/?urn=urn:lex:br:federal:lei:2002-01-10;10406"
+    },
+    {
+     "texto": "Art. 824. As obrigações nulas não são suscetíveis de fiança, exceto se a nulidade resultar apenas de incapacidade pessoal do devedor. Parágrafo único. A exceção estabelecida neste artigo não abrange o caso de mútuo feito a menor.",
+     "fonte_nome": "Código Civil, art. 824",
+     "fonte": "https://normas.leg.br/?urn=urn:lex:br:federal:lei:2002-01-10;10406"
+    }
+   ],
+   "verificacao": {
+    "em": "2026-12-09",
+    "como": "Textos copiados da compilação do Código Civil no Normas.leg.br.",
+    "revisao_humana": null
+   }
+  },
+  {
+   "id": "restituicao-182",
+   "aba": "lei",
+   "tipo": "Remissão",
+   "titulo": "Depois da anulação: retorno ao estado anterior (art. 182) e o pagamento feito ao incapaz (art. 181)",
+   "resumo": "Anulado o negócio jurídico, as partes são restituídas ao estado em que antes dele se achavam, e, não sendo possível restituí-las, são indenizadas com o equivalente (art. 182). A regra tem exceção para o incapaz: quem, por uma obrigação anulada, pagou a um incapaz não pode reclamar o que pagou, se não provar que a importância reverteu em proveito dele (art. 181).",
+   "citacoes": [
+    {
+     "texto": "Art. 182. Anulado o negócio jurídico, restituir-se-ão as partes ao estado em que antes dele se achavam, e, não sendo possível restituí-las, serão indenizadas com o equivalente.",
+     "fonte_nome": "Código Civil, art. 182",
+     "fonte": "https://normas.leg.br/?urn=urn:lex:br:federal:lei:2002-01-10;10406"
+    },
+    {
+     "texto": "Art. 181. Ninguém pode reclamar o que, por uma obrigação anulada, pagou a um incapaz, se não provar que reverteu em proveito dele a importância paga.",
+     "fonte_nome": "Código Civil, art. 181",
+     "fonte": "https://normas.leg.br/?urn=urn:lex:br:federal:lei:2002-01-10;10406"
+    }
+   ],
+   "verificacao": {
+    "em": "2026-12-09",
+    "como": "Textos copiados da compilação do Código Civil no Normas.leg.br.",
+    "revisao_humana": null
+   }
+  },
+  {
+   "id": "transicao-2035",
+   "aba": "lei",
+   "tipo": "Vigência",
+   "titulo": "Negócios celebrados antes do Código de 2002: art. 2.035",
+   "resumo": "A validade dos negócios e demais atos jurídicos constituídos antes da entrada em vigor do Código obedece às leis anteriores, referidas no art. 2.045, mas os seus efeitos produzidos após a vigência do Código a ele se subordinam, salvo se as partes tiverem previsto determinada forma de execução (art. 2.035, caput). Nenhuma convenção prevalecerá se contrariar preceitos de ordem pública, tais como os estabelecidos pelo Código para assegurar a função social da propriedade e dos contratos (art. 2.035, parágrafo único). O art. 2.045 revogou o Código Civil de 1916 (Lei nº 3.071) e a Parte Primeira do Código Comercial.",
+   "citacoes": [
+    {
+     "texto": "Art. 2.035. A validade dos negócios e demais atos jurídicos, constituídos antes da entrada em vigor deste Código, obedece ao disposto nas leis anteriores, referidas no art. 2.045, mas os seus efeitos, produzidos após a vigência deste Código, aos preceitos dele se subordinam, salvo se houver sido prevista pelas partes determinada forma de execução. Parágrafo único. Nenhuma convenção prevalecerá se contrariar preceitos de ordem pública, tais como os estabelecidos por este Código para assegurar a função social da propriedade e dos contratos.",
+     "fonte_nome": "Código Civil, art. 2.035",
+     "fonte": "https://normas.leg.br/?urn=urn:lex:br:federal:lei:2002-01-10;10406"
+    },
+    {
+     "texto": "Art. 2.045. Revogam-se a Lei nº 3.071, de 1 o de janeiro de 1916 - Código Civil e a Parte Primeira do Código Comercial, Lei nº 556, de 25 de junho de 1850.",
+     "fonte_nome": "Código Civil, art. 2.045",
+     "fonte": "https://normas.leg.br/?urn=urn:lex:br:federal:lei:2002-01-10;10406"
+    }
+   ],
+   "verificacao": {
+    "em": "2026-12-09",
+    "como": "Textos copiados da compilação do Código Civil no Normas.leg.br.",
+    "revisao_humana": null
+   }
+  }
+ ],
+ "pendentes": [
+  {
+   "o_que": "Enunciados das Jornadas de Direito Civil do CJF (doutrina) sobre os arts. 166 a 184, inclusive o Enunciado 294, citado no Informativo 885",
+   "motivo": "O portal do CJF abre, mas o conteúdo dos enunciados não carrega em acesso automatizado (teste de 09/12/2026, inclusive com navegador headless); nenhum enunciado foi conferido literalmente. O Enunciado 294 aparece aqui só como referência dentro do trecho do informativo."
+  },
+  {
+   "o_que": "Doutrina com nome de autor, obra e página",
+   "motivo": "As fontes oficiais conferidas (informativos do STJ) não nomeiam autor ou obra nos trechos usados; só entra quando o trecho for conferido na obra ou em decisão oficial que o cite."
+  },
+  {
+   "o_que": "Teses dos Temas 1414 e 1418 do STJ",
+   "motivo": "Os dois temas estavam afetados e sem julgamento na consulta às páginas oficiais; a tese, quando firmada, precisa ser conferida e acrescentada."
+  },
+  {
+   "o_que": "Outros informativos do STJ já baixados sobre estes artigos (nºs 585, 600, 694, 754, 771, 807 e 889, entre outros)",
+   "motivo": "Ficaram de fora pelo limite desta etapa (no máximo três informativos por tema); não foram revisados para publicação."
+  },
+  {
+   "o_que": "Íntegra dos acórdãos citados (REsp 2.185.015-SC, AgInt no AREsp 3.067.152-MG, REsp 2.037.095/SP e REsp 1.679.501-GO)",
+   "motivo": "Os acórdãos e as buscas de jurisprudência do STJ ficam atrás do bloqueio automático do tribunal; foram usados só os Informativos de Jurisprudência oficiais."
+  },
+  {
+   "o_que": "Súmulas do STF",
+   "motivo": "O portal do STF recusa acessos automatizados vindos do servidor desta verificação."
+  },
+  {
+   "o_que": "Súmulas do STJ aprovadas depois de 05/12/2025",
+   "motivo": "O documento oficial \"Enunciados das Súmulas do STJ\" usado nesta verificação foi gerado em 05/12/2025; súmulas posteriores, se houver, não foram conferidas."
+  },
+  {
+   "o_que": "Alterações do Código Civil posteriores a dezembro de 2024",
+   "motivo": "A compilação da Câmara usada (metadados: modificada em 28/06/2024) traz notas de alteração até a Lei nº 15.068, de 23/12/2024. Se lei posterior tiver mudado algum dos arts. 166 a 184, a mudança não aparece aqui; o texto compilado do Planalto, que serviria de comparação, não pôde ser aberto."
+  }
+ ]
+}

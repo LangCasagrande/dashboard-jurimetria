@@ -147,7 +147,7 @@
     return `<div class="card">
         <p>Cada item foi lido na fonte indicada e copiado sem edição; os resumos das notas são do JusLab.IA e trazem o trecho original para conferência. O selo "Revisão do autor" mostra se o autor do projeto já revisou o item pessoalmente.</p>
         <ul class="fontes">${[...fontes].map(([u, n]) => `<li>${link(u, n || u)}</li>`).join('')}</ul>
-        ${(d.pendentes || []).length ? `<h4 style="margin:1rem 0 .3rem">Ainda não incluído</h4><ul class="pendentes">${d.pendentes.map(p => `<li><strong>${esc(p.o_que)}:</strong> ${esc(p.motivo)}</li>`).join('')}</ul>` : ''}
+        ${(d.pendentes || []).length ? `<h3 style="margin:1rem 0 .3rem;font-size:1rem">Ainda não incluído</h3><ul class="pendentes">${d.pendentes.map(p => `<li><strong>${esc(p.o_que)}:</strong> ${esc(p.motivo)}</li>`).join('')}</ul>` : ''}
       </div>`;
   }
 
