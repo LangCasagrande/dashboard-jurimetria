@@ -1,0 +1,453 @@
+{
+ "id": "cc-115",
+ "lei": "Código Civil (Lei nº 10.406, de 10 de janeiro de 2002)",
+ "local": "Parte Geral · Livro III — Dos Fatos Jurídicos · Título I — Do Negócio Jurídico · Capítulo II — Da Representação",
+ "artigo": "Arts. 115 a 120",
+ "rubrica": "Da Representação",
+ "tema_jurimetria": null,
+ "texto": {
+  "fonte": "Compilação do Código Civil feita pela Câmara dos Deputados, publicada no portal Normas.leg.br",
+  "url": "https://normas.leg.br/?urn=urn:lex:br:federal:lei:2002-01-10;10406",
+  "documento_atualizado_em": "2024-06-28",
+  "consultado_em": "2026-12-08",
+  "aviso": "Compilações não têm valor oficial: o texto que vale é o publicado no Diário Oficial da União. O texto compilado do Planalto não pôde ser aberto nesta verificação. A compilação consultada traz notas de alteração até a Lei nº 15.068, de 23/12/2024; mudanças posteriores no Código, se houver, não aparecem nela.",
+  "dispositivos": [
+   {
+    "rotulo": "caput",
+    "texto": "Art. 115. Os poderes de representação conferem-se por lei ou pelo interessado.",
+    "alteracao": "",
+    "referencia": "art. 115"
+   },
+   {
+    "rotulo": "caput",
+    "texto": "Art. 116. A manifestação de vontade pelo representante, nos limites de seus poderes, produz efeitos em relação ao representado.",
+    "alteracao": "",
+    "referencia": "art. 116"
+   },
+   {
+    "rotulo": "caput",
+    "texto": "Art. 117. Salvo se o permitir a lei ou o representado, é anulável o negócio jurídico que o representante, no seu interesse ou por conta de outrem, celebrar consigo mesmo.",
+    "alteracao": "",
+    "referencia": "art. 117, caput"
+   },
+   {
+    "rotulo": "parágrafo único",
+    "texto": "Parágrafo único. Para esse efeito, tem-se como celebrado pelo representante o negócio realizado por aquele em quem os poderes houverem sido subestabelecidos.",
+    "alteracao": "",
+    "referencia": "art. 117, parágrafo único"
+   },
+   {
+    "rotulo": "caput",
+    "texto": "Art. 118. O representante é obrigado a provar às pessoas, com quem tratar em nome do representado, a sua qualidade e a extensão de seus poderes, sob pena de, não o fazendo, responder pelos atos que a estes excederem.",
+    "alteracao": "",
+    "referencia": "art. 118"
+   },
+   {
+    "rotulo": "caput",
+    "texto": "Art. 119. É anulável o negócio concluído pelo representante em conflito de interesses com o representado, se tal fato era ou devia ser do conhecimento de quem com aquele tratou.",
+    "alteracao": "",
+    "referencia": "art. 119, caput"
+   },
+   {
+    "rotulo": "parágrafo único",
+    "texto": "Parágrafo único. É de cento e oitenta dias, a contar da conclusão do negócio ou da cessação da incapacidade, o prazo de decadência para pleitear-se a anulação prevista neste artigo.",
+    "alteracao": "",
+    "referencia": "art. 119, parágrafo único"
+   },
+   {
+    "rotulo": "caput",
+    "texto": "Art. 120. Os requisitos e os efeitos da representação legal são os estabelecidos nas normas respectivas; os da representação voluntária são os da Parte Especial deste Código.",
+    "alteracao": "",
+    "referencia": "art. 120"
+   }
+  ]
+ },
+ "alteracoes": [],
+ "sumulas": [
+  {
+   "tribunal": "STJ",
+   "numero": 60,
+   "texto": "É nula a obrigação cambial assumida por procurador do mutuário vinculado ao mutuante, no exclusivo interesse deste.",
+   "dados": "SEGUNDA SEÇÃO, julgado em 14/10/1992, DJ 20/10/1992, p. 18382",
+   "tema": "Procurador do devedor vinculado ao credor",
+   "observacao": "Súmula anterior ao Código Civil de 2002. O STJ a aplicou em 2015 (Informativo 570) para considerar abusiva a cláusula-mandato que permite à operadora de cartão emitir título de crédito contra o próprio usuário; veja as notas de jurisprudência.",
+   "fonte": "https://www.stj.jus.br/docs_internet/jurisprudencia/tematica/download/SU/Verbetes/VerbetesSTJ.pdf",
+   "verificacao": {
+    "em": "2026-12-08",
+    "como": "Texto copiado do documento oficial \"Enunciados das Súmulas do STJ\" (arquivo gerado em 05/12/2025). A relação com o mandato e o conflito de interesses foi conferida no Informativo oficial do STJ nº 570.",
+    "revisao_humana": null
+   }
+  }
+ ],
+ "temas": [],
+ "notas": [
+  {
+   "id": "interesse-do-representado",
+   "aba": "doutrina",
+   "tipo": "Fundamentação do STJ",
+   "titulo": "O representante age no interesse do representado: conflito de interesses e autocontrato",
+   "resumo": "Ao julgar a cláusula-mandato dos contratos de cartão de crédito (REsp 1.084.640-SP, julgado em 23/9/2015), o STJ afirmou que a regra no instituto do mandato é que o representante deve atuar em nome do representado, respeitando e agindo dentro dos interesses do mandante, para que não haja conflito de interesses, como o que se estabelece quando o mandatário atua em seu próprio interesse, celebrando contrato consigo mesmo ou autocontrato. O tribunal distinguiu três sentidos da cláusula-mandato, todos decorrentes da relação de representação: o compromisso da administradora de honrar, até o limite de crédito, o que o consumidor assumiu perante comerciantes e prestadores; a autorização para que ela obtenha recursos no mercado em nome do consumidor, considerada válida porque atende ao interesse do usuário; e a atribuição de poderes para emitir títulos de crédito em nome do consumidor, considerada abusiva por somente beneficiar o mandatário.",
+   "citacoes": [
+    {
+     "texto": "Ora, a regra no instituto do mandato é que o representante deve atuar em nome do representado, respeitando e agindo dentro dos interesses do mandante, a fim de que não haja um conflito de interesses, tal como o estabelecido quando o mandatário atua em seu próprio interesse, celebrando contrato consigo mesmo ou autocontrato. Assim, não pode o representante agir objetivando o seu próprio interesse concernente ao saneamento de eventual dívida, pois a cláusula-mandato para o saque de título cambial, por somente beneficiar ao mandatário, é considerada abusiva.",
+     "fonte_nome": "STJ, Informativo de Jurisprudência nº 570 (REsp 1.084.640-SP)",
+     "fonte": "https://processo.stj.jus.br/jurisprudencia/externo/informativo/?acao=pesquisarumaedicao&livre=0570.cod."
+    },
+    {
+     "texto": "Inicialmente, é imprescindível esclarecer que o instituto jurídico da cláusula-mandato em sentido amplo, inserida nos contratos de cartão de crédito, possui três sentidos distintos, que embora decorram da relação de representação existente entre os interessados, ensejam efeitos jurídicos e materiais totalmente diversos. O primeiro, inerente a todos os contratos de cartão de crédito (tenham eles sido estabelecidos com as instituições financeiras ou com as administradoras de cartão private label), é aquele por meio do qual a administradora/mandatária do cartão se compromete a honrar, mediante eventual anuidade e até o limite de crédito estipulado para aquele consumidor/mandante, o compromisso assumido por este perante comerciantes ou prestadores de serviços. O segundo, inerente aos contratos de cartão private label, refere-se à autorização dada pelo consumidor à administradora do cartão de crédito para que, em seu nome, obtenha recursos no mercado financeiro para saldar eventuais dívidas e financiamentos advindos do uso do cartão. O terceiro diz respeito à atribuição de poderes às administradoras/mandatárias do cartão de crédito para emissão de títulos de crédito em nome do consumidor/mandante.",
+     "fonte_nome": "STJ, Informativo de Jurisprudência nº 570 (REsp 1.084.640-SP)",
+     "fonte": "https://processo.stj.jus.br/jurisprudencia/externo/informativo/?acao=pesquisarumaedicao&livre=0570.cod."
+    },
+    {
+     "texto": "Assim, a tomada de empréstimo pela administradora em nome de seu cliente, para financiá-lo, é procedimento que atende ao interesse do usuário do cartão de crédito, haja vista que busca como intermediária, perante o mercado, os recursos necessários ao financiamento do consumidor/mandante.",
+     "fonte_nome": "STJ, Informativo de Jurisprudência nº 570 (REsp 1.084.640-SP)",
+     "fonte": "https://processo.stj.jus.br/jurisprudencia/externo/informativo/?acao=pesquisarumaedicao&livre=0570.cod."
+    },
+    {
+     "texto": "REsp 1.084.640-SP, Rel. Min. Marco Buzzi, julgado em 23/9/2015, DJe 29/9/2015.",
+     "fonte_nome": "STJ, Informativo de Jurisprudência nº 570 (REsp 1.084.640-SP)",
+     "fonte": "https://processo.stj.jus.br/jurisprudencia/externo/informativo/?acao=pesquisarumaedicao&livre=0570.cod."
+    },
+    {
+     "texto": "Art. 117. Salvo se o permitir a lei ou o representado, é anulável o negócio jurídico que o representante, no seu interesse ou por conta de outrem, celebrar consigo mesmo.",
+     "fonte_nome": "Código Civil, art. 117, caput",
+     "fonte": "https://normas.leg.br/?urn=urn:lex:br:federal:lei:2002-01-10;10406"
+    },
+    {
+     "texto": "Art. 119. É anulável o negócio concluído pelo representante em conflito de interesses com o representado, se tal fato era ou devia ser do conhecimento de quem com aquele tratou.",
+     "fonte_nome": "Código Civil, art. 119, caput",
+     "fonte": "https://normas.leg.br/?urn=urn:lex:br:federal:lei:2002-01-10;10406"
+    }
+   ],
+   "verificacao": {
+    "em": "2026-12-08",
+    "como": "Trechos copiados do Informativo oficial do STJ nº 570; arts. 117 e 119 copiados da compilação do Código Civil.",
+    "revisao_humana": null
+   }
+  },
+  {
+   "id": "sumula-60-clausula-mandato",
+   "aba": "jurisprudencia",
+   "tipo": "Entendimento do STJ (informativo)",
+   "titulo": "Súmula 60 e a cláusula-mandato para emitir título contra o próprio mandante",
+   "resumo": "No REsp 1.084.640-SP (julgado em 23/9/2015), o STJ considerou abusiva, nos contratos de cartão de crédito, a cláusula-mandato que permite à operadora emitir título cambial contra o usuário (art. 51, IV, do CDC), lembrando que há muito o tribunal sedimentou a ilegalidade da cláusula-mandato destinada ao saque de títulos, como se extrai da Súmula 60. Para o tribunal, essa cláusula expõe o outorgante a extrema vulnerabilidade, porque dela resulta um título apto a possibilitar a pronta invasão de seu patrimônio, com campo de defesa limitado no processo executivo, e evidencia abusividade nos poderes conferidos pelo mandato, pois a atuação do mandatário deve ser no estrito benefício do mandante, e não contra ele.",
+   "citacoes": [
+    {
+     "texto": "Nos contratos de cartão de crédito, é abusiva a previsão de cláusula-mandato que permita à operadora emitir título cambial contra o usuário do cartão.",
+     "fonte_nome": "STJ, Informativo de Jurisprudência nº 570 (REsp 1.084.640-SP)",
+     "fonte": "https://processo.stj.jus.br/jurisprudencia/externo/informativo/?acao=pesquisarumaedicao&livre=0570.cod."
+    },
+    {
+     "texto": "Por outro lado, compreende-se por abusiva a cláusula-mandato que prevê a emissão de título de crédito por parte do mandatário contra o mandante, haja vista que tal procedimento expõe o outorgante à posição de extrema vulnerabilidade, a ponto de converter-se em prática ilegítima, visto que dela resulta um instrumento cambial apto a possibilitar a pronta invasão de seu patrimônio por meio da compensação bancária direta ou pela via executiva, reduzindo, inegavelmente, a sua capacidade defensiva, porquanto a expropriação estará lastrada em cártula que, em regra, por mera autorização contratual firmada em contrato de adesão, será sacada independentemente da intervenção do devedor/mandante. Sob este aspecto, há muito foi sedimentado o entendimento no âmbito do STJ acerca da ilegalidade da cláusula-mandato destinada ao saque de títulos, consoante se extrai do enunciado da Súmula 60 do STJ, assim redigido: \"É nula a obrigação cambial assumida por procurador do mutuário vinculado ao mutuante, no exclusivo interesse deste\".",
+     "fonte_nome": "STJ, Informativo de Jurisprudência nº 570 (REsp 1.084.640-SP)",
+     "fonte": "https://processo.stj.jus.br/jurisprudencia/externo/informativo/?acao=pesquisarumaedicao&livre=0570.cod."
+    },
+    {
+     "texto": "Assim, em virtude de a cláusula-mandato permissiva de emissão de título de crédito possibilitar a criação de obrigação cambial contra o próprio mandante, em real e efetivo interesse do mandatário, evidencia-se a abusividade nos poderes conferidos pelo mandato, mormente porque a atuação do mandatário deve ser no estrito benefício do cliente/consumidor/mandante, e não contra ele.",
+     "fonte_nome": "STJ, Informativo de Jurisprudência nº 570 (REsp 1.084.640-SP)",
+     "fonte": "https://processo.stj.jus.br/jurisprudencia/externo/informativo/?acao=pesquisarumaedicao&livre=0570.cod."
+    },
+    {
+     "texto": "Desse modo, a cláusula-mandato que possibilita ao mandatário a emissão de cambial contra o mandante, mesmo quando inserida nos contratos de cartão de crédito, é inegavelmente abusiva (art. 51, IV, do CDC).",
+     "fonte_nome": "STJ, Informativo de Jurisprudência nº 570 (REsp 1.084.640-SP)",
+     "fonte": "https://processo.stj.jus.br/jurisprudencia/externo/informativo/?acao=pesquisarumaedicao&livre=0570.cod."
+    },
+    {
+     "texto": "É nula a obrigação cambial assumida por procurador do mutuário vinculado ao mutuante, no exclusivo interesse deste. (SÚMULA 60, SEGUNDA SEÇÃO, julgado em 14/10/1992, DJ 20/10/1992, p. 18382)",
+     "fonte_nome": "Súmula 60 do STJ",
+     "fonte": "https://www.stj.jus.br/docs_internet/jurisprudencia/tematica/download/SU/Verbetes/VerbetesSTJ.pdf"
+    },
+    {
+     "texto": "Art. 117. Salvo se o permitir a lei ou o representado, é anulável o negócio jurídico que o representante, no seu interesse ou por conta de outrem, celebrar consigo mesmo.",
+     "fonte_nome": "Código Civil, art. 117, caput",
+     "fonte": "https://normas.leg.br/?urn=urn:lex:br:federal:lei:2002-01-10;10406"
+    },
+    {
+     "texto": "Art. 119. É anulável o negócio concluído pelo representante em conflito de interesses com o representado, se tal fato era ou devia ser do conhecimento de quem com aquele tratou.",
+     "fonte_nome": "Código Civil, art. 119, caput",
+     "fonte": "https://normas.leg.br/?urn=urn:lex:br:federal:lei:2002-01-10;10406"
+    }
+   ],
+   "interpretacao": "A Súmula 60 é de 1992, anterior ao Código Civil de 2002, e fala em obrigação \"nula\"; os arts. 117 e 119 do Código tratam como \"anulável\" o negócio que o representante celebra consigo mesmo ou em conflito de interesses com o representado. O informativo não discute essa diferença.",
+   "verificacao": {
+    "em": "2026-12-08",
+    "como": "Trechos copiados do Informativo oficial do STJ nº 570 e do documento oficial \"Enunciados das Súmulas do STJ\"; arts. 117 e 119 copiados da compilação do Código Civil.",
+    "revisao_humana": null
+   }
+  },
+  {
+   "id": "procuracao-forma-publica",
+   "aba": "jurisprudencia",
+   "tipo": "Entendimento do STJ (informativo)",
+   "titulo": "Forma da procuração e procuração em causa própria (arts. 657 e 685)",
+   "resumo": "No REsp 1.894.758-DF (Quarta Turma, por maioria, julgado em 19/10/2021), o STJ decidiu que a procuração para transferir imóvel de valor superior ao teto legal do art. 108 deve ter necessariamente a mesma forma pública exigida para o ato, em atenção ao princípio da simetria da forma, sob pena de nulidade (art. 166, IV). O tribunal apoiou-se no art. 657, segundo o qual a outorga do mandato está sujeita à forma exigida por lei para o ato a ser praticado. Com maior razão a forma pública vale para a procuração em causa própria (art. 685), que é irrevogável, não se extingue pela morte de qualquer das partes, isenta o mandatário de prestar contas e lhe permite transferir para si os bens objeto do mandato, obedecidas as formalidades legais. O informativo registra que essa procuração, por si só, não formaliza a transferência da propriedade, que depende de escritura pública e registro imobiliário, mas opera a transmissão do direito formativo de dispor da propriedade.",
+   "citacoes": [
+    {
+     "texto": "REsp 1.894.758-DF, Rel. Min. Luis Felipe Salomão, Rel. Acd. Min. Maria Isabel Gallotti, Quarta Turma, por maioria, julgado em 19/10/2021.",
+     "fonte_nome": "STJ, Informativo de Jurisprudência nº 715 (REsp 1.894.758-DF, cabeçalho do julgado)",
+     "fonte": "https://processo.stj.jus.br/jurisprudencia/externo/informativo/?acao=pesquisarumaedicao&livre=0715.cod."
+    },
+    {
+     "texto": "A procuração para transferência do imóvel com valor superior ao teto legal, ato cuja exigência de instrumento público é essencial para a sua validade, deve necessariamente ter a mesma forma pública que é exigida para o ato.",
+     "fonte_nome": "STJ, Informativo de Jurisprudência nº 715 (REsp 1.894.758-DF, destaque)",
+     "fonte": "https://processo.stj.jus.br/jurisprudencia/externo/informativo/?acao=pesquisarumaedicao&livre=0715.cod."
+    },
+    {
+     "texto": "Em atenção ao princípio da simetria da forma, a procuração para a transferência do imóvel, ato cuja exigência de instrumento público é essencial para a sua validade, deve ter necessariamente a mesma forma pública para ele exigida, sob pena de não atingir os fins aos quais se presta, notadamente porque é nulo o negócio jurídico quando não revestir a forma prescrita em lei, nos termos do artigo 166, IV, do Código Civil.",
+     "fonte_nome": "STJ, Informativo de Jurisprudência nº 715 (REsp 1.894.758-DF)",
+     "fonte": "https://processo.stj.jus.br/jurisprudencia/externo/informativo/?acao=pesquisarumaedicao&livre=0715.cod."
+    },
+    {
+     "texto": "Assim, quando destinado à prática de negócio jurídico que vise à \"constituição, transferência, modificação ou renúncia de direitos reais sobre imóveis de valor superior a trinta vezes o maior salário mínimo vigente no País\" e, portanto, dependa da forma de escritura pública (Código Civil, art. 108), o mandato deverá ser outorgado pela forma de instrumento público.",
+     "fonte_nome": "STJ, Informativo de Jurisprudência nº 715 (REsp 1.894.758-DF)",
+     "fonte": "https://processo.stj.jus.br/jurisprudencia/externo/informativo/?acao=pesquisarumaedicao&livre=0715.cod."
+    },
+    {
+     "texto": "Se essa regra vale para os instrumentos de mandato em geral destinados à celebração de negócios jurídicos dependentes de escritura pública, os quais podem ser revogados ad nutum do outorgante, com maior razão ainda deverá ser seguida no caso de procuração em causa própria (Código Civil, art. 685). Isso porque tal tipo de mandato é irrevogável, não se extingue pela morte de qualquer das partes, sendo isento o mandatário de prestar contas, podendo transferir para si os bens móveis ou imóveis objeto do mandado, obedecidas as formalidades legais.",
+     "fonte_nome": "STJ, Informativo de Jurisprudência nº 715 (REsp 1.894.758-DF)",
+     "fonte": "https://processo.stj.jus.br/jurisprudencia/externo/informativo/?acao=pesquisarumaedicao&livre=0715.cod."
+    },
+    {
+     "texto": "É certo que a procuração (ou o mandato) em causa própria, por si só, não formaliza a transferência da propriedade, o que depende de contrato por meio de escritura pública e registro imobiliário. Mas também é certo que o mandato em causa própria opera a transmissão do direito formativo de dispor da propriedade.",
+     "fonte_nome": "STJ, Informativo de Jurisprudência nº 715 (REsp 1.894.758-DF)",
+     "fonte": "https://processo.stj.jus.br/jurisprudencia/externo/informativo/?acao=pesquisarumaedicao&livre=0715.cod."
+    },
+    {
+     "texto": "Art. 657. A outorga do mandato está sujeita à forma exigida por lei para o ato a ser praticado. Não se admite mandato verbal quando o ato deva ser celebrado por escrito.",
+     "fonte_nome": "Código Civil, art. 657",
+     "fonte": "https://normas.leg.br/?urn=urn:lex:br:federal:lei:2002-01-10;10406"
+    },
+    {
+     "texto": "Art. 685. Conferido o mandato com a cláusula \"em causa própria\", a sua revogação não terá eficácia, nem se extinguirá pela morte de qualquer das partes, ficando o mandatário dispensado de prestar contas, e podendo transferir para si os bens móveis ou imóveis objeto do mandato, obedecidas as formalidades legais.",
+     "fonte_nome": "Código Civil, art. 685",
+     "fonte": "https://normas.leg.br/?urn=urn:lex:br:federal:lei:2002-01-10;10406"
+    }
+   ],
+   "verificacao": {
+    "em": "2026-12-08",
+    "como": "Trechos copiados do Informativo oficial do STJ nº 715; arts. 657 e 685 copiados da compilação do Código Civil.",
+    "revisao_humana": null
+   }
+  },
+  {
+   "id": "sem-alteracoes",
+   "aba": "lei",
+   "tipo": "Vigência e alterações",
+   "titulo": "Arts. 115 a 120: redação original de 2002",
+   "resumo": "A compilação não traz nota de alteração em nenhum dos arts. 115 a 120, e o texto de cada dispositivo é igual ao da publicação original do Código, no DOU de 11/01/2002. O Código entrou em vigor um ano após a sua publicação (art. 2.044).",
+   "citacoes": [
+    {
+     "texto": "Art. 115. Os poderes de representação conferem-se por lei ou pelo interessado.",
+     "fonte_nome": "Código Civil, art. 115 — publicação original de 2002",
+     "fonte": "https://normas.leg.br/?urn=urn:lex:br:federal:lei:2002-01-10;10406"
+    },
+    {
+     "texto": "Art. 120. Os requisitos e os efeitos da representação legal são os estabelecidos nas normas respectivas; os da representação voluntária são os da Parte Especial deste Código.",
+     "fonte_nome": "Código Civil, art. 120 — publicação original de 2002",
+     "fonte": "https://normas.leg.br/?urn=urn:lex:br:federal:lei:2002-01-10;10406"
+    },
+    {
+     "texto": "Publicação Original [Lei nº 10.406 de 10/01/2002] [Diário Oficial da União de 11/01/2002] (p. 1, col. 1)",
+     "fonte_nome": "Normas.leg.br, metadados do Código Civil (publicação original)",
+     "fonte": "https://normas.leg.br/?urn=urn:lex:br:federal:lei:2002-01-10;10406"
+    },
+    {
+     "texto": "Art. 2.044. Este Código entrará em vigor 1 (um) ano após a sua publicação.",
+     "fonte_nome": "Código Civil, art. 2.044",
+     "fonte": "https://normas.leg.br/?urn=urn:lex:br:federal:lei:2002-01-10;10406"
+    }
+   ],
+   "verificacao": {
+    "em": "2026-12-08",
+    "como": "Cada dispositivo dos arts. 115 a 120 comparado, por script, com a publicação original de 2002 no Normas.leg.br; data de publicação conferida nos metadados oficiais.",
+    "revisao_humana": null
+   }
+  },
+  {
+   "id": "prazos-anulacao",
+   "aba": "lei",
+   "tipo": "Remissão",
+   "titulo": "Prazos para anular: art. 119, parágrafo único, e art. 179",
+   "resumo": "Os arts. 117 e 119 declaram anulável o negócio. Para o negócio concluído pelo representante em conflito de interesses com o representado, o parágrafo único do art. 119 fixa o prazo de decadência de cento e oitenta dias, a contar da conclusão do negócio ou da cessação da incapacidade. O art. 117 não fixa prazo; o art. 179 dispõe que, quando a lei declarar um ato anulável sem estabelecer prazo para pleitear a anulação, este será de dois anos, a contar da data da conclusão do ato. Para comparar: o prazo para anular o negócio por coação, erro, dolo, fraude contra credores, estado de perigo ou lesão, ou por atos de incapazes, é de quatro anos (art. 178). Em qualquer caso, a anulabilidade não se pronuncia de ofício, e só os interessados a podem alegar (art. 177).",
+   "citacoes": [
+    {
+     "texto": "Art. 117. Salvo se o permitir a lei ou o representado, é anulável o negócio jurídico que o representante, no seu interesse ou por conta de outrem, celebrar consigo mesmo. Parágrafo único. Para esse efeito, tem-se como celebrado pelo representante o negócio realizado por aquele em quem os poderes houverem sido subestabelecidos.",
+     "fonte_nome": "Código Civil, art. 117",
+     "fonte": "https://normas.leg.br/?urn=urn:lex:br:federal:lei:2002-01-10;10406"
+    },
+    {
+     "texto": "Art. 119. É anulável o negócio concluído pelo representante em conflito de interesses com o representado, se tal fato era ou devia ser do conhecimento de quem com aquele tratou. Parágrafo único. É de cento e oitenta dias, a contar da conclusão do negócio ou da cessação da incapacidade, o prazo de decadência para pleitear-se a anulação prevista neste artigo.",
+     "fonte_nome": "Código Civil, art. 119",
+     "fonte": "https://normas.leg.br/?urn=urn:lex:br:federal:lei:2002-01-10;10406"
+    },
+    {
+     "texto": "Art. 179. Quando a lei dispuser que determinado ato é anulável, sem estabelecer prazo para pleitear-se a anulação, será este de dois anos, a contar da data da conclusão do ato.",
+     "fonte_nome": "Código Civil, art. 179",
+     "fonte": "https://normas.leg.br/?urn=urn:lex:br:federal:lei:2002-01-10;10406"
+    },
+    {
+     "texto": "Art. 178. É de quatro anos o prazo de decadência para pleitear-se a anulação do negócio jurídico, contado: I - no caso de coação, do dia em que ela cessar; II - no de erro, dolo, fraude contra credores, estado de perigo ou lesão, do dia em que se realizou o negócio jurídico; III - no de atos de incapazes, do dia em que cessar a incapacidade.",
+     "fonte_nome": "Código Civil, art. 178",
+     "fonte": "https://normas.leg.br/?urn=urn:lex:br:federal:lei:2002-01-10;10406"
+    },
+    {
+     "texto": "Art. 177. A anulabilidade não tem efeito antes de julgada por sentença, nem se pronuncia de ofício; só os interessados a podem alegar, e aproveita exclusivamente aos que a alegarem, salvo o caso de solidariedade ou indivisibilidade.",
+     "fonte_nome": "Código Civil, art. 177",
+     "fonte": "https://normas.leg.br/?urn=urn:lex:br:federal:lei:2002-01-10;10406"
+    }
+   ],
+   "interpretacao": "Pela leitura conjunta dos textos, o prazo para anular o negócio do art. 117 seria o de dois anos do art. 179. Nenhuma decisão do STJ sobre esse ponto foi conferida nesta verificação.",
+   "verificacao": {
+    "em": "2026-12-08",
+    "como": "Textos copiados da compilação do Código Civil no Normas.leg.br.",
+    "revisao_humana": null
+   }
+  },
+  {
+   "id": "representacao-legal",
+   "aba": "lei",
+   "tipo": "Remissão",
+   "titulo": "Representação legal: quem representa os incapazes (arts. 115 e 120)",
+   "resumo": "Os poderes de representação conferem-se por lei ou pelo interessado (art. 115), e os requisitos e efeitos da representação legal são os estabelecidos nas normas respectivas (art. 120). No Código, compete aos pais representar os filhos até os 16 anos, nos atos da vida civil, e assisti-los após essa idade (arts. 1.634, VII, e 1.690); ao tutor, representar o menor até os dezesseis anos e assisti-lo depois (art. 1.747, I); e as regras da tutela aplicam-se à curatela, com as restrições que o Código indica (art. 1.781). Sempre que, no exercício do poder familiar, o interesse dos pais colidir com o do filho, o juiz dará ao filho curador especial, a requerimento deste ou do Ministério Público (art. 1.692). São absolutamente incapazes os menores de 16 anos (art. 3º).",
+   "citacoes": [
+    {
+     "texto": "Art. 1.634. Compete a ambos os pais, qualquer que seja a sua situação conjugal, o pleno exercício do poder familiar, que consiste em, quanto aos filhos:",
+     "fonte_nome": "Código Civil, art. 1.634, caput",
+     "fonte": "https://normas.leg.br/?urn=urn:lex:br:federal:lei:2002-01-10;10406"
+    },
+    {
+     "texto": "VII - representá-los judicial e extrajudicialmente até os 16 (dezesseis) anos, nos atos da vida civil, e assisti-los, após essa idade, nos atos em que forem partes, suprindo-lhes o consentimento;",
+     "fonte_nome": "Código Civil, art. 1.634, VII",
+     "fonte": "https://normas.leg.br/?urn=urn:lex:br:federal:lei:2002-01-10;10406"
+    },
+    {
+     "texto": "Art. 1.690. Compete aos pais, e na falta de um deles ao outro, com exclusividade, representar os filhos menores de dezesseis anos, bem como assisti-los até completarem a maioridade ou serem emancipados.",
+     "fonte_nome": "Código Civil, art. 1.690, caput",
+     "fonte": "https://normas.leg.br/?urn=urn:lex:br:federal:lei:2002-01-10;10406"
+    },
+    {
+     "texto": "Art. 1.747. Compete mais ao tutor: I - representar o menor, até os dezesseis anos, nos atos da vida civil, e assisti-lo, após essa idade, nos atos em que for parte;",
+     "fonte_nome": "Código Civil, art. 1.747, caput e I",
+     "fonte": "https://normas.leg.br/?urn=urn:lex:br:federal:lei:2002-01-10;10406"
+    },
+    {
+     "texto": "Art. 1.781. As regras a respeito do exercício da tutela aplicam-se ao da curatela, com a restrição do art. 1.772 e as desta Seção.",
+     "fonte_nome": "Código Civil, art. 1.781",
+     "fonte": "https://normas.leg.br/?urn=urn:lex:br:federal:lei:2002-01-10;10406"
+    },
+    {
+     "texto": "Art. 1.692. Sempre que no exercício do poder familiar colidir o interesse dos pais com o do filho, a requerimento deste ou do Ministério Público o juiz lhe dará curador especial.",
+     "fonte_nome": "Código Civil, art. 1.692",
+     "fonte": "https://normas.leg.br/?urn=urn:lex:br:federal:lei:2002-01-10;10406"
+    },
+    {
+     "texto": "Art. 3º São absolutamente incapazes de exercer pessoalmente os atos da vida civil os menores de 16 (dezesseis) anos.",
+     "fonte_nome": "Código Civil, art. 3º",
+     "fonte": "https://normas.leg.br/?urn=urn:lex:br:federal:lei:2002-01-10;10406"
+    }
+   ],
+   "verificacao": {
+    "em": "2026-12-08",
+    "como": "Textos copiados da compilação do Código Civil no Normas.leg.br.",
+    "revisao_humana": null
+   }
+  },
+  {
+   "id": "representacao-voluntaria-mandato",
+   "aba": "lei",
+   "tipo": "Remissão",
+   "titulo": "Representação voluntária: o mandato na Parte Especial (art. 120)",
+   "resumo": "O art. 120 remete a representação voluntária à Parte Especial do Código, onde está regulado o mandato: opera-se o mandato quando alguém recebe de outrem poderes para, em seu nome, praticar atos ou administrar interesses, e a procuração é o instrumento do mandato (art. 653). A outorga do mandato está sujeita à forma exigida por lei para o ato a ser praticado (art. 657). Os atos praticados por quem não tenha mandato, ou o tenha sem poderes suficientes, são ineficazes em relação àquele em cujo nome foram praticados, salvo se este os ratificar (art. 662); e o mandatário que exceder os poderes do mandato, ou proceder contra eles, é considerado mero gestor de negócios enquanto o mandante não lhe ratificar os atos (art. 665). Com a cláusula \"em causa própria\", a revogação do mandato não tem eficácia, ele não se extingue pela morte de qualquer das partes, o mandatário fica dispensado de prestar contas e pode transferir para si os bens objeto do mandato, obedecidas as formalidades legais (art. 685).",
+   "citacoes": [
+    {
+     "texto": "Art. 653. Opera-se o mandato quando alguém recebe de outrem poderes para, em seu nome, praticar atos ou administrar interesses. A procuração é o instrumento do mandato.",
+     "fonte_nome": "Código Civil, art. 653",
+     "fonte": "https://normas.leg.br/?urn=urn:lex:br:federal:lei:2002-01-10;10406"
+    },
+    {
+     "texto": "Art. 657. A outorga do mandato está sujeita à forma exigida por lei para o ato a ser praticado. Não se admite mandato verbal quando o ato deva ser celebrado por escrito.",
+     "fonte_nome": "Código Civil, art. 657",
+     "fonte": "https://normas.leg.br/?urn=urn:lex:br:federal:lei:2002-01-10;10406"
+    },
+    {
+     "texto": "Art. 662. Os atos praticados por quem não tenha mandato, ou o tenha sem poderes suficientes, são ineficazes em relação àquele em cujo nome foram praticados, salvo se este os ratificar. Parágrafo único. A ratificação há de ser expressa, ou resultar de ato inequívoco, e retroagirá à data do ato.",
+     "fonte_nome": "Código Civil, art. 662",
+     "fonte": "https://normas.leg.br/?urn=urn:lex:br:federal:lei:2002-01-10;10406"
+    },
+    {
+     "texto": "Art. 665. O mandatário que exceder os poderes do mandato, ou proceder contra eles, será considerado mero gestor de negócios, enquanto o mandante lhe não ratificar os atos.",
+     "fonte_nome": "Código Civil, art. 665",
+     "fonte": "https://normas.leg.br/?urn=urn:lex:br:federal:lei:2002-01-10;10406"
+    },
+    {
+     "texto": "Art. 685. Conferido o mandato com a cláusula \"em causa própria\", a sua revogação não terá eficácia, nem se extinguirá pela morte de qualquer das partes, ficando o mandatário dispensado de prestar contas, e podendo transferir para si os bens móveis ou imóveis objeto do mandato, obedecidas as formalidades legais.",
+     "fonte_nome": "Código Civil, art. 685",
+     "fonte": "https://normas.leg.br/?urn=urn:lex:br:federal:lei:2002-01-10;10406"
+    }
+   ],
+   "interpretacao": "A permissão do art. 685 para o mandatário em causa própria transferir para si os bens do mandato parece ser um caso da ressalva \"salvo se o permitir a lei\" do art. 117. Nenhuma decisão ou enunciado oficial que faça essa ligação foi conferido nesta verificação.",
+   "verificacao": {
+    "em": "2026-12-08",
+    "como": "Textos copiados da compilação do Código Civil no Normas.leg.br; o mandato está depois do título \"PARTE ESPECIAL\" na compilação.",
+    "revisao_humana": null
+   }
+  },
+  {
+   "id": "dolo-representante-149",
+   "aba": "lei",
+   "tipo": "Remissão",
+   "titulo": "Dolo do representante (art. 149)",
+   "resumo": "No capítulo dos defeitos do negócio jurídico, o art. 149 distingue: o dolo do representante legal de uma das partes só obriga o representado a responder civilmente até a importância do proveito que teve; se o dolo for do representante convencional, o representado responde solidariamente com ele por perdas e danos.",
+   "citacoes": [
+    {
+     "texto": "Art. 149. O dolo do representante legal de uma das partes só obriga o representado a responder civilmente até a importância do proveito que teve; se, porém, o dolo for do representante convencional, o representado responderá solidariamente com ele por perdas e danos.",
+     "fonte_nome": "Código Civil, art. 149",
+     "fonte": "https://normas.leg.br/?urn=urn:lex:br:federal:lei:2002-01-10;10406"
+    }
+   ],
+   "verificacao": {
+    "em": "2026-12-08",
+    "como": "Texto copiado da compilação do Código Civil no Normas.leg.br.",
+    "revisao_humana": null
+   }
+  }
+ ],
+ "pendentes": [
+  {
+   "o_que": "Enunciados das Jornadas de Direito Civil do CJF (doutrina) sobre os arts. 115 a 120",
+   "motivo": "O portal do CJF (www.cjf.jus.br/enunciados) não pôde ser aberto a partir do servidor desta verificação (acesso recusado pela rede), e a página de enunciados do site de jurisprudência do STJ devolveu \"Request Rejected\"; nenhum enunciado foi conferido literalmente."
+  },
+  {
+   "o_que": "Doutrina com nome de autor, obra e página",
+   "motivo": "As fontes oficiais conferidas (informativos do STJ) não nomeiam autor ou obra nos trechos usados; só entra quando o trecho for conferido na obra ou em decisão oficial que o cite."
+  },
+  {
+   "o_que": "Temas repetitivos do STJ sobre os arts. 115 a 120",
+   "motivo": "Nenhum tema repetitivo cuja tese trate destes artigos foi encontrado nas buscas nem no documento oficial \"Repetitivos e IACs organizados por ramos do direito\" (novembro de 2024)."
+  },
+  {
+   "o_que": "Prazo para anular ato doloso do procurador (notícia do STJ de 03/12/2025)",
+   "motivo": "Uma busca indicou notícia do STJ segundo a qual o prazo seria de quatro anos, contado da realização do negócio; a página da notícia é bloqueada pelo site do STJ e o caso não foi achado nos Informativos 867 a 883, então nada foi conferido."
+  },
+  {
+   "o_que": "Decisões do STJ que apliquem diretamente os arts. 116, 117, 118 ou 119",
+   "motivo": "Não foram encontradas em Informativos de Jurisprudência; as buscas de acórdãos do STJ são bloqueadas para acesso automatizado."
+  },
+  {
+   "o_que": "Íntegra dos acórdãos citados (REsp 1.084.640-SP e REsp 1.894.758-DF)",
+   "motivo": "Os acórdãos ficam atrás do bloqueio automático do STJ; foram usados só os Informativos de Jurisprudência oficiais."
+  },
+  {
+   "o_que": "Súmulas do STF",
+   "motivo": "O portal do STF recusa acessos automatizados vindos do servidor desta verificação."
+  },
+  {
+   "o_que": "Súmulas do STJ aprovadas depois de 05/12/2025",
+   "motivo": "O documento oficial \"Enunciados das Súmulas do STJ\" usado nesta verificação foi gerado em 05/12/2025; súmulas posteriores, se houver, não foram conferidas."
+  },
+  {
+   "o_que": "Alterações do Código Civil posteriores a dezembro de 2024",
+   "motivo": "A compilação da Câmara usada (metadados: modificada em 28/06/2024) traz notas de alteração até a Lei nº 15.068, de 23/12/2024. Se lei posterior tiver mudado algum dos arts. 115 a 120, a mudança não aparece aqui; o texto compilado do Planalto, que serviria de comparação, não pôde ser aberto."
+  }
+ ]
+}

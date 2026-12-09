@@ -1,0 +1,727 @@
+{
+ "id": "cc-121",
+ "lei": "Código Civil (Lei nº 10.406, de 10 de janeiro de 2002)",
+ "local": "Parte Geral · Livro III — Dos Fatos Jurídicos · Título I — Do Negócio Jurídico · Capítulo III — Da Condição, do Termo e do Encargo",
+ "artigo": "Arts. 121 a 137",
+ "rubrica": "Da Condição, do Termo e do Encargo",
+ "tema_jurimetria": null,
+ "texto": {
+  "fonte": "Compilação do Código Civil feita pela Câmara dos Deputados (Centro de Documentação e Informação), publicada no portal Normas.leg.br",
+  "url": "https://normas.leg.br/?urn=urn:lex:br:federal:lei:2002-01-10;10406",
+  "documento_atualizado_em": "2024-06-28",
+  "consultado_em": "2026-12-08",
+  "aviso": "Compilações não têm valor oficial: o texto que vale é o publicado no Diário Oficial da União. O texto compilado do Planalto não pôde ser aberto nesta verificação. A compilação consultada traz notas de alteração até a Lei nº 15.068, de 23/12/2024; mudanças posteriores no Código, se houver, não aparecem nela. Os arts. 121 a 137 foram comparados com a publicação original de 2002 e têm a mesma redação. O nome do tema é o título do Capítulo III do próprio Código.",
+  "dispositivos": [
+   {
+    "rotulo": "caput",
+    "referencia": "art. 121",
+    "texto": "Art. 121. Considera-se condição a cláusula que, derivando exclusivamente da vontade das partes, subordina o efeito do negócio jurídico a evento futuro e incerto.",
+    "alteracao": ""
+   },
+   {
+    "rotulo": "caput",
+    "referencia": "art. 122",
+    "texto": "Art. 122. São lícitas, em geral, todas as condições não contrárias à lei, à ordem pública ou aos bons costumes; entre as condições defesas se incluem as que privarem de todo efeito o negócio jurídico, ou o sujeitarem ao puro arbítrio de uma das partes.",
+    "alteracao": ""
+   },
+   {
+    "rotulo": "caput",
+    "referencia": "art. 123, caput",
+    "texto": "Art. 123. Invalidam os negócios jurídicos que lhes são subordinados:",
+    "alteracao": ""
+   },
+   {
+    "rotulo": "I",
+    "referencia": "art. 123, I",
+    "texto": "I - as condições física ou juridicamente impossíveis, quando suspensivas;",
+    "alteracao": ""
+   },
+   {
+    "rotulo": "II",
+    "referencia": "art. 123, II",
+    "texto": "II - as condições ilícitas, ou de fazer coisa ilícita;",
+    "alteracao": ""
+   },
+   {
+    "rotulo": "III",
+    "referencia": "art. 123, III",
+    "texto": "III - as condições incompreensíveis ou contraditórias.",
+    "alteracao": ""
+   },
+   {
+    "rotulo": "caput",
+    "referencia": "art. 124",
+    "texto": "Art. 124. Têm-se por inexistentes as condições impossíveis, quando resolutivas, e as de não fazer coisa impossível.",
+    "alteracao": ""
+   },
+   {
+    "rotulo": "caput",
+    "referencia": "art. 125",
+    "texto": "Art. 125. Subordinando-se a eficácia do negócio jurídico à condição suspensiva, enquanto esta se não verificar, não se terá adquirido o direito, a que ele visa.",
+    "alteracao": ""
+   },
+   {
+    "rotulo": "caput",
+    "referencia": "art. 126",
+    "texto": "Art. 126. Se alguém dispuser de uma coisa sob condição suspensiva, e, pendente esta, fizer quanto àquela novas disposições, estas não terão valor, realizada a condição, se com ela forem incompatíveis.",
+    "alteracao": ""
+   },
+   {
+    "rotulo": "caput",
+    "referencia": "art. 127",
+    "texto": "Art. 127. Se for resolutiva a condição, enquanto esta se não realizar, vigorará o negócio jurídico, podendo exercer-se desde a conclusão deste o direito por ele estabelecido.",
+    "alteracao": ""
+   },
+   {
+    "rotulo": "caput",
+    "referencia": "art. 128",
+    "texto": "Art. 128. Sobrevindo a condição resolutiva, extingue-se, para todos os efeitos, o direito a que ela se opõe; mas, se aposta a um negócio de execução continuada ou periódica, a sua realização, salvo disposição em contrário, não tem eficácia quanto aos atos já praticados, desde que compatíveis com a natureza da condição pendente e conforme aos ditames de boa-fé.",
+    "alteracao": ""
+   },
+   {
+    "rotulo": "caput",
+    "referencia": "art. 129",
+    "texto": "Art. 129. Reputa-se verificada, quanto aos efeitos jurídicos, a condição cujo implemento for maliciosamente obstado pela parte a quem desfavorecer, considerando-se, ao contrário, não verificada a condição maliciosamente levada a efeito por aquele a quem aproveita o seu implemento.",
+    "alteracao": ""
+   },
+   {
+    "rotulo": "caput",
+    "referencia": "art. 130",
+    "texto": "Art. 130. Ao titular do direito eventual, nos casos de condição suspensiva ou resolutiva, é permitido praticar os atos destinados a conservá-lo.",
+    "alteracao": ""
+   },
+   {
+    "rotulo": "caput",
+    "referencia": "art. 131",
+    "texto": "Art. 131. O termo inicial suspende o exercício, mas não a aquisição do direito.",
+    "alteracao": ""
+   },
+   {
+    "rotulo": "caput",
+    "referencia": "art. 132, caput",
+    "texto": "Art. 132. Salvo disposição legal ou convencional em contrário, computam-se os prazos, excluído o dia do começo, e incluído o do vencimento.",
+    "alteracao": ""
+   },
+   {
+    "rotulo": "§ 1º",
+    "referencia": "art. 132, § 1º",
+    "texto": "§ 1º Se o dia do vencimento cair em feriado, considerar-se-á prorrogado o prazo até o seguinte dia útil.",
+    "alteracao": ""
+   },
+   {
+    "rotulo": "§ 2º",
+    "referencia": "art. 132, § 2º",
+    "texto": "§ 2º Meado considera-se, em qualquer mês, o seu décimo quinto dia.",
+    "alteracao": ""
+   },
+   {
+    "rotulo": "§ 3º",
+    "referencia": "art. 132, § 3º",
+    "texto": "§ 3º Os prazos de meses e anos expiram no dia de igual número do de início, ou no imediato, se faltar exata correspondência.",
+    "alteracao": ""
+   },
+   {
+    "rotulo": "§ 4º",
+    "referencia": "art. 132, § 4º",
+    "texto": "§ 4º Os prazos fixados por hora contar-se-ão de minuto a minuto.",
+    "alteracao": ""
+   },
+   {
+    "rotulo": "caput",
+    "referencia": "art. 133",
+    "texto": "Art. 133. Nos testamentos, presume-se o prazo em favor do herdeiro, e, nos contratos, em proveito do devedor, salvo, quanto a esses, se do teor do instrumento, ou das circunstâncias, resultar que se estabeleceu a benefício do credor, ou de ambos os contratantes.",
+    "alteracao": ""
+   },
+   {
+    "rotulo": "caput",
+    "referencia": "art. 134",
+    "texto": "Art. 134. Os negócios jurídicos entre vivos, sem prazo, são exeqüíveis desde logo, salvo se a execução tiver de ser feita em lugar diverso ou depender de tempo.",
+    "alteracao": ""
+   },
+   {
+    "rotulo": "caput",
+    "referencia": "art. 135",
+    "texto": "Art. 135. Ao termo inicial e final aplicam-se, no que couber, as disposições relativas à condição suspensiva e resolutiva.",
+    "alteracao": ""
+   },
+   {
+    "rotulo": "caput",
+    "referencia": "art. 136",
+    "texto": "Art. 136. O encargo não suspende a aquisição nem o exercício do direito, salvo quando expressamente imposto no negócio jurídico, pelo disponente, como condição suspensiva.",
+    "alteracao": ""
+   },
+   {
+    "rotulo": "caput",
+    "referencia": "art. 137",
+    "texto": "Art. 137. Considera-se não escrito o encargo ilícito ou impossível, salvo se constituir o motivo determinante da liberalidade, caso em que se invalida o negócio jurídico.",
+    "alteracao": ""
+   }
+  ]
+ },
+ "alteracoes": [],
+ "sumulas": [
+  {
+   "tribunal": "STJ",
+   "numero": 294,
+   "texto": "Não é potestativa a cláusula contratual que prevê a comissão de permanência, calculada pela taxa média de mercado apurada pelo Banco Central do Brasil, limitada à taxa do contrato.",
+   "dados": "SEGUNDA SEÇÃO, julgado em 12/05/2004, DJ 08/09/2004, p. 129",
+   "tema": "Cláusula potestativa (art. 122)",
+   "fonte": "https://www.stj.jus.br/docs_internet/jurisprudencia/tematica/download/SU/Verbetes/VerbetesSTJ.pdf",
+   "verificacao": {
+    "em": "2026-12-08",
+    "como": "Texto copiado do documento oficial \"Enunciados das Súmulas do STJ\" (arquivo gerado em 05/12/2025). A referência legislativa da súmula não pôde ser conferida (a página de súmulas anotadas do STJ recusou o acesso automatizado).",
+    "revisao_humana": null
+   },
+   "observacao": "Súmula sobre contratos bancários (comissão de permanência). A ligação com o art. 122 é do JusLab.IA, pelo termo \"potestativa\", explicado no Informativo 745; o documento oficial das súmulas não indica o artigo de lei."
+  },
+  {
+   "tribunal": "STJ",
+   "numero": 503,
+   "texto": "O prazo para ajuizamento de ação monitória em face do emitente de cheque sem força executiva é quinquenal, a contar do dia seguinte à data de emissão estampada na cártula.",
+   "dados": "SEGUNDA SEÇÃO, julgado em 11/12/2013, DJe 10/02/2014",
+   "tema": "Início do prazo no dia seguinte (art. 132)",
+   "fonte": "https://www.stj.jus.br/docs_internet/jurisprudencia/tematica/download/SU/Verbetes/VerbetesSTJ.pdf",
+   "verificacao": {
+    "em": "2026-12-08",
+    "como": "Texto copiado do documento oficial \"Enunciados das Súmulas do STJ\" (arquivo gerado em 05/12/2025). A página oficial do Tema 628 indica esta súmula como originada do tema; o Informativo 533 fundamenta no art. 132 a contagem a partir do dia seguinte.",
+    "revisao_humana": null
+   }
+  },
+  {
+   "tribunal": "STJ",
+   "numero": 504,
+   "texto": "O prazo para ajuizamento de ação monitória em face do emitente de nota promissória sem força executiva é quinquenal, a contar do dia seguinte ao vencimento do título.",
+   "dados": "SEGUNDA SEÇÃO, julgado em 11/12/2013, DJe 10/02/2014",
+   "tema": "Início do prazo no dia seguinte (art. 132)",
+   "fonte": "https://www.stj.jus.br/docs_internet/jurisprudencia/tematica/download/SU/Verbetes/VerbetesSTJ.pdf",
+   "verificacao": {
+    "em": "2026-12-08",
+    "como": "Texto copiado do documento oficial \"Enunciados das Súmulas do STJ\" (arquivo gerado em 05/12/2025). A página oficial do Tema 641 indica esta súmula como originada do tema; o Informativo 533 fundamenta no art. 132 a contagem a partir do dia seguinte.",
+    "revisao_humana": null
+   }
+  }
+ ],
+ "temas": [
+  {
+   "tribunal": "STJ",
+   "tipo": "Recurso repetitivo",
+   "numero": 628,
+   "questao": "Questiona se o transcurso do prazo prescricional previsto no artigo 61 da Lei do Cheque não impõe a perda da pretensão, pois, embora a ação monitória não ostente natureza cambial, o cheque prescrito serve como prova escrita do crédito oriundo relação causal, que, para admissibilidade da ação, não se submete ao mesmo prazo prescricional da obrigação cambiária.",
+   "tese": [
+    "O prazo para ajuizamento de ação monitória em face do emitente de cheque sem força executiva é quinquenal, a contar do dia seguinte à data de emissão estampada na cártula."
+   ],
+   "processo": "REsp 1.101.412/SP",
+   "relator": "Min. Luis Felipe Salomão",
+   "orgao": "Segunda Seção",
+   "julgado_em": "2013-12-11",
+   "publicado_em": "2014-02-03",
+   "transito_em": "2014-03-11",
+   "sumula_originada": "Súmula 503/STJ",
+   "situacao": "Trânsito em Julgado",
+   "fonte": "https://processo.stj.jus.br/repetitivos/temas_repetitivos/pesquisa.jsp?novaConsulta=true&tipo_pesquisa=T&cod_tema_inicial=628&cod_tema_final=628",
+   "verificacao": {
+    "em": "2026-12-08",
+    "como": "Questão, tese, processo, relator e datas copiados da página oficial do tema no STJ. O Informativo 533 (REsp 1.101.412-SP) explica que o termo inicial no dia seguinte decorre do art. 132 do CC.",
+    "revisao_humana": null
+   }
+  },
+  {
+   "tribunal": "STJ",
+   "tipo": "Recurso repetitivo",
+   "numero": 641,
+   "questao": "Discussão: se o prazo para ajuizamento ação monitória fundada em nota promissória prescrita é o previsto no artigo 206, § 5º, I, do Código Civil, pois, em que pese a prescrição, constitui instrumento representante de dívida líquida, certa e exigível.",
+   "tese": [
+    "O prazo para ajuizamento de ação monitória em face do emitente de nota promissória sem força executiva é quinquenal, a contar do dia seguinte ao vencimento do título."
+   ],
+   "processo": "REsp 1.262.056/SP",
+   "relator": "Min. Luis Felipe Salomão",
+   "orgao": "Segunda Seção",
+   "julgado_em": "2013-12-11",
+   "publicado_em": "2014-02-03",
+   "transito_em": "2014-03-11",
+   "sumula_originada": "Súmula 504/STJ",
+   "situacao": "Trânsito em Julgado",
+   "fonte": "https://processo.stj.jus.br/repetitivos/temas_repetitivos/pesquisa.jsp?novaConsulta=true&tipo_pesquisa=T&cod_tema_inicial=641&cod_tema_final=641",
+   "verificacao": {
+    "em": "2026-12-08",
+    "como": "Questão, tese, processo, relator e datas copiados da página oficial do tema no STJ. O Informativo 533 (REsp 1.262.056-SP) explica que o termo inicial no dia seguinte decorre do art. 132 do CC.",
+    "revisao_humana": null
+   }
+  }
+ ],
+ "notas": [
+  {
+   "id": "potestativa",
+   "aba": "doutrina",
+   "tipo": "Fundamentação do STJ",
+   "titulo": "Condição puramente potestativa e condição meramente potestativa (art. 122)",
+   "resumo": "No REsp 1.990.221-SC (Terceira Turma, julgado em 03/05/2022; Informativo 745), o STJ lembra que a eficácia dos negócios jurídicos pode ser subordinada a acontecimentos tradicionalmente classificados como condições, termos e modo/encargos, e que as condições são disposições acessórias estabelecidas voluntariamente pelas partes para subordinar a eficácia do negócio a um acontecimento futuro e incerto. A condição é potestativa quando depende da vontade de uma das partes, mas não exclusivamente do seu arbítrio. O art. 122 proíbe as condições puramente potestativas, e, para o tribunal, o adjetivo \"puro\", inserido de forma expressa pelo legislador de 2002, ressalta que nem todas as condições potestativas são defesas. As proibidas fazem referência ao arbítrio do devedor, como \"se eu quiser\" ou \"se me aprouver\" (a cláusula si voluero), e põem em evidência falta de seriedade da obrigação. Já \"eu faço quando você pedir\" estabelece apenas um termo incerto ou indeterminado; e quando a cláusula aproveita ao credor, é descabido falar em nulidade. Também não é puramente potestativa a condição que sujeita a eficácia do negócio à vontade da parte em função de um interesse juridicamente relevante. Por isso, o STJ considerou válida a condição suspensiva que subordinava a eficácia do ato à vontade do credor, em função de um interesse juridicamente relevante no resultado de uma determinada ação judicial.",
+   "citacoes": [
+    {
+     "texto": "Art. 122. São lícitas, em geral, todas as condições não contrárias à lei, à ordem pública ou aos bons costumes; entre as condições defesas se incluem as que privarem de todo efeito o negócio jurídico, ou o sujeitarem ao puro arbítrio de uma das partes.",
+     "fonte_nome": "Código Civil, art. 122",
+     "fonte": "https://normas.leg.br/?urn=urn:lex:br:federal:lei:2002-01-10;10406"
+    },
+    {
+     "texto": "REsp 1.990.221-SC, Rel. Min. Moura Ribeiro, Terceira Turma, por unanimidade, julgado em 03/05/2022, DJe 13/05/2022.",
+     "fonte_nome": "STJ, Informativo de Jurisprudência nº 745 (REsp 1.990.221-SC, cabeçalho do julgado)",
+     "fonte": "https://processo.stj.jus.br/jurisprudencia/externo/informativo/?acao=pesquisarumaedicao&livre=0745.cod."
+    },
+    {
+     "texto": "É válida a condição suspensiva que subordina a eficácia do ato jurídico à vontade do credor, em função de um interesse juridicamente relevante no resultado de uma determinada ação judicial.",
+     "fonte_nome": "STJ, Informativo de Jurisprudência nº 745 (REsp 1.990.221-SC, destaque)",
+     "fonte": "https://processo.stj.jus.br/jurisprudencia/externo/informativo/?acao=pesquisarumaedicao&livre=0745.cod."
+    },
+    {
+     "texto": "Os negócios jurídicos em geral podem ter sua eficácia subordinada a certos acontecimentos, por determinação da vontade do agente ou das partes, acontecimentos esses tradicionalmente classificados como \"condições\", \"termos\" e \"modo/encargos\". Condições, de forma sintética, são as disposições acessórias estabelecidas voluntariamente pelas partes para subordinar total ou parcialmente a eficácia do ato/negócio jurídico a um acontecimento futuro e incerto. A condição é considerada potestativa quando depende da vontade de uma das partes, mas não exclusivamente do seu arbítrio.",
+     "fonte_nome": "STJ, Informativo de Jurisprudência nº 745 (REsp 1.990.221-SC)",
+     "fonte": "https://processo.stj.jus.br/jurisprudencia/externo/informativo/?acao=pesquisarumaedicao&livre=0745.cod."
+    },
+    {
+     "texto": "O art. 115 do CC/1916, assim como o art. 122 do CC/2002 afirmam ser ilícita a condição que sujeita a eficácia do negócio jurídico ao puro arbítrio de uma das partes, interditando como defesas, em suma, as condições puramente potestativas. Na leitura desses dispositivos legais, deve-se entender que o adjetivo \"puro\", inserido de forma expressa pelo legislador de 2002 ressalta que nem todas as condições potestativas são defesas, somente aquelas que sujeitarem o negócio jurídico ao \"puro arbítrio de uma das partes\".",
+     "fonte_nome": "STJ, Informativo de Jurisprudência nº 745 (REsp 1.990.221-SC)",
+     "fonte": "https://processo.stj.jus.br/jurisprudencia/externo/informativo/?acao=pesquisarumaedicao&livre=0745.cod."
+    },
+    {
+     "texto": "As condições puramente potestativas destacam-se pelo uso da cláusula si voluero que significa \"se me aprouver\", \"se eu quiser\". Todas essas expressões, conforme se pode observar, fazem referência, de alguma forma, ao arbítrio do devedor, e não do credor. Todas elas, pelo seu próprio conteúdo semântico, põem em evidência uma falta de seriedade da obrigação assumida pelo devedor.",
+     "fonte_nome": "STJ, Informativo de Jurisprudência nº 745 (REsp 1.990.221-SC)",
+     "fonte": "https://processo.stj.jus.br/jurisprudencia/externo/informativo/?acao=pesquisarumaedicao&livre=0745.cod."
+    },
+    {
+     "texto": "Isso só ocorre, porém, quando referida cláusula aproveitar ao devedor, pois quando aproveitar ao credor, todos os elementos necessários à configuração do negócio jurídico estarão presentes, sendo descabido falar em nulidade, inclusive em respeito ao princípio da boa-fé objetiva.",
+     "fonte_nome": "STJ, Informativo de Jurisprudência nº 745 (REsp 1.990.221-SC)",
+     "fonte": "https://processo.stj.jus.br/jurisprudencia/externo/informativo/?acao=pesquisarumaedicao&livre=0745.cod."
+    },
+    {
+     "texto": "Existe uma diferença substancial quando alguém fala: - \"eu faço quando eu quiser\" e - \"eu faço quando você pedir\". Na segunda situação, verifica-se apenas o estabelecimento de um termo incerto ou indeterminado, para referido cumprimento.",
+     "fonte_nome": "STJ, Informativo de Jurisprudência nº 745 (REsp 1.990.221-SC)",
+     "fonte": "https://processo.stj.jus.br/jurisprudencia/externo/informativo/?acao=pesquisarumaedicao&livre=0745.cod."
+    },
+    {
+     "texto": "Ademais, não se pode considerar como puramente potestativa a condição que sujeita a eficácia do negócio à simples vontade da parte, mas em função de um interesse juridicamente relevante.",
+     "fonte_nome": "STJ, Informativo de Jurisprudência nº 745 (REsp 1.990.221-SC)",
+     "fonte": "https://processo.stj.jus.br/jurisprudencia/externo/informativo/?acao=pesquisarumaedicao&livre=0745.cod."
+    },
+    {
+     "texto": "Assim, seja porque a condição suspensiva subordina a eficácia do negócio a uma manifestação de vontade do credor, seja, ainda, porque possivelmente faz-se isso em função de um interesse juridicamente relevante, não há motivo para considerá-la inválida.",
+     "fonte_nome": "STJ, Informativo de Jurisprudência nº 745 (REsp 1.990.221-SC)",
+     "fonte": "https://processo.stj.jus.br/jurisprudencia/externo/informativo/?acao=pesquisarumaedicao&livre=0745.cod."
+    }
+   ],
+   "interpretacao": "Para a prova: o art. 122 não proíbe toda condição que dependa da vontade de uma parte, mas a que sujeita o negócio ao \"puro\" arbítrio dela. O STJ usa dois critérios para separar uma da outra: quem é beneficiado pela cláusula (devedor ou credor) e a existência de interesse juridicamente relevante.",
+   "verificacao": {
+    "em": "2026-12-09",
+    "como": "Trechos copiados do Informativo oficial do STJ nº 745; art. 122 copiado da compilação do Código Civil.",
+    "revisao_humana": null
+   }
+  },
+  {
+   "id": "direito-expectativo",
+   "aba": "doutrina",
+   "tipo": "Fundamentação do STJ",
+   "titulo": "Pendência da condição: direito adquirido, direito expectativo e mera expectativa (arts. 125 e 126)",
+   "resumo": "No REsp 1.922.153/RS (Informativo 693), o STJ examinou uma doação celebrada em 1987, sob o Código Civil de 1916, com cláusula de reversão em favor de herdeiros do donatário, cuja condição (a morte do donatário) só se verificou na vigência do Código de 2002. O informativo registra que parte da doutrina, a partir do art. 126 do CC/2002 e do § 2º do art. 6º da LINDB, sustenta a existência de efeito retroativo nas condições e, por isso, de direito adquirido nos atos sujeitos a condição suspensiva, enquanto outra parcela rechaça essa ideia; a propósito, cita o art. 125. Para o STJ, no período de pendência, ainda que não exista direito adquirido, há a atribuição ao beneficiado de um direito expectativo, que representa a eficácia mínima dos atos jurídicos condicionados: o direito à aquisição de um outro direito (o direito expectado), que não se confunde com a mera expectativa de direito, conceito pré-jurídico. Com base nos arts. 125, 126 e 2.035 do CC/2002 e no art. 6º da LINDB, concluiu que as normas do Código de 2002 não incidiam e que a cláusula de reversão era válida e eficaz. O informativo acrescenta que, se a cláusula fosse nula, toda a doação seria nula, por se tratar de condição juridicamente impossível, nos termos do inciso I do art. 123.",
+   "citacoes": [
+    {
+     "texto": "É válida e eficaz a cláusula de reversão em favor de terceiro, aposta em contrato de doação celebrado à luz do CC/1916, ainda que a condição resolutiva se verifique apenas sob a vigência do CC/2002.",
+     "fonte_nome": "STJ, Informativo de Jurisprudência nº 693 (REsp 1.922.153/RS, destaque)",
+     "fonte": "https://processo.stj.jus.br/jurisprudencia/externo/informativo/?acao=pesquisarumaedicao&livre=0693.cod."
+    },
+    {
+     "texto": "A partir da interpretação do art. 126 do CC/2002 (correspondente ao art. 122 do CC/1916) e do § 2º do art. 6º da LINDB, parte da doutrina, influenciada pelo direito francês, sustenta a existência de efeito retroativo nas condições, motivo pelo qual poderia se falar em verdadeiros direitos adquiridos nas hipóteses de atos jurídicos sujeitos à condição suspensiva.",
+     "fonte_nome": "STJ, Informativo de Jurisprudência nº 693 (REsp 1.922.153/RS)",
+     "fonte": "https://processo.stj.jus.br/jurisprudencia/externo/informativo/?acao=pesquisarumaedicao&livre=0693.cod."
+    },
+    {
+     "texto": "Não se olvida, é verdade, que parcela da doutrina rechaça a existência de direito adquirido na hipótese de atos jurídicos sujeitos à condição suspensiva: \"a condição suspensiva, até que se cumpra, impede o direito adquirível, só dá ao credor a esperança\".",
+     "fonte_nome": "STJ, Informativo de Jurisprudência nº 693 (REsp 1.922.153/RS)",
+     "fonte": "https://processo.stj.jus.br/jurisprudencia/externo/informativo/?acao=pesquisarumaedicao&livre=0693.cod."
+    },
+    {
+     "texto": "Diante dessas considerações, importa consignar que, no período de pendência, isto é, no lapso temporal entre a celebração do negócio e a realização da condição, muita embora não exista já direito adquirido, há a atribuição ao sujeito beneficiado, de um direito expectativo, que representa a eficácia mínima dos atos jurídicos condicionados. Trata-se, a rigor, de posição jurídica que se traduz no direito à aquisição de um outro direito - o chamado direito expectado - e que não se confunde com a mera expectativa de direito, que é minus e conceito pré-jurídico.",
+     "fonte_nome": "STJ, Informativo de Jurisprudência nº 693 (REsp 1.922.153/RS)",
+     "fonte": "https://processo.stj.jus.br/jurisprudencia/externo/informativo/?acao=pesquisarumaedicao&livre=0693.cod."
+    },
+    {
+     "texto": "Por fim, importa destacar que, fosse a referida cláusula nula toda a doação seria maculada de nulidade, porquanto tratar-se-ia de condição juridicamente impossível, nos termos do inciso I do art. 123 do CC/2002 (correspondente ao art. 166 do CC/1916).",
+     "fonte_nome": "STJ, Informativo de Jurisprudência nº 693 (REsp 1.922.153/RS)",
+     "fonte": "https://processo.stj.jus.br/jurisprudencia/externo/informativo/?acao=pesquisarumaedicao&livre=0693.cod."
+    },
+    {
+     "texto": "Assim, seja por se tratar de verdadeiro direito adquirido, seja por estar cristalizado direito expectativo em favor dos herdeiros beneficiados, é imperioso concluir, a partir de uma interpretação sistemática dos arts. 125, 126 e 2.035 do CC/2002 e art. 6º, caput e § 2º da LINDB, que não incide, na espécie, as normas previstas no CC/2002, o que, como corolário lógico, conduz ao reconhecimento da validade e da eficácia da cláusula de reversão em apreço.",
+     "fonte_nome": "STJ, Informativo de Jurisprudência nº 693 (REsp 1.922.153/RS)",
+     "fonte": "https://processo.stj.jus.br/jurisprudencia/externo/informativo/?acao=pesquisarumaedicao&livre=0693.cod."
+    },
+    {
+     "texto": "Na hipótese, levando-se em consideração que o contrato de doação foi celebrado em 1987, a validade da cláusula de reversão em apreço deve ser aferida à luz das disposições do CC/1916, não havendo que se cogitar da aplicação do novo Código Civil para esse mister.",
+     "fonte_nome": "STJ, Informativo de Jurisprudência nº 693 (REsp 1.922.153/RS)",
+     "fonte": "https://processo.stj.jus.br/jurisprudencia/externo/informativo/?acao=pesquisarumaedicao&livre=0693.cod."
+    },
+    {
+     "texto": "- fato que representa o implemento da condição - se verificar apenas sob a vigência do CC/2002.",
+     "fonte_nome": "STJ, Informativo de Jurisprudência nº 693 (REsp 1.922.153/RS (a morte do donatário como implemento da condição))",
+     "fonte": "https://processo.stj.jus.br/jurisprudencia/externo/informativo/?acao=pesquisarumaedicao&livre=0693.cod."
+    },
+    {
+     "texto": "Com efeito, com o implemento da condição, ao mesmo tempo em que se resolve a propriedade, ocorre a atribuição desse direito subjetivo patrimonial aos terceiros em prol dos quais a cláusula foi pactuada. Não se trata, pois, de sucessividade, mas sim de simultaneidade.",
+     "fonte_nome": "STJ, Informativo de Jurisprudência nº 693 (REsp 1.922.153/RS)",
+     "fonte": "https://processo.stj.jus.br/jurisprudencia/externo/informativo/?acao=pesquisarumaedicao&livre=0693.cod."
+    },
+    {
+     "texto": "Art. 125. Subordinando-se a eficácia do negócio jurídico à condição suspensiva, enquanto esta se não verificar, não se terá adquirido o direito, a que ele visa.",
+     "fonte_nome": "Código Civil, art. 125",
+     "fonte": "https://normas.leg.br/?urn=urn:lex:br:federal:lei:2002-01-10;10406"
+    },
+    {
+     "texto": "Art. 126. Se alguém dispuser de uma coisa sob condição suspensiva, e, pendente esta, fizer quanto àquela novas disposições, estas não terão valor, realizada a condição, se com ela forem incompatíveis.",
+     "fonte_nome": "Código Civil, art. 126",
+     "fonte": "https://normas.leg.br/?urn=urn:lex:br:federal:lei:2002-01-10;10406"
+    },
+    {
+     "texto": "Art. 2.035. A validade dos negócios e demais atos jurídicos, constituídos antes da entrada em vigor deste Código, obedece ao disposto nas leis anteriores, referidas no art. 2.045, mas os seus efeitos, produzidos após a vigência deste Código, aos preceitos dele se subordinam, salvo se houver sido prevista pelas partes determinada forma de execução.",
+     "fonte_nome": "Código Civil, art. 2.035",
+     "fonte": "https://normas.leg.br/?urn=urn:lex:br:federal:lei:2002-01-10;10406"
+    }
+   ],
+   "interpretacao": "O próprio informativo trata a cláusula ora como condição resolutiva (no destaque), ora como suspensiva (na fundamentação), porque a morte do donatário resolve a propriedade dele e, ao mesmo tempo, atribui o direito aos terceiros beneficiados (\"não se trata, pois, de sucessividade, mas sim de simultaneidade\", diz o texto). A ideia de direito expectativo vale para a fase de pendência de qualquer condição suspensiva.",
+   "verificacao": {
+    "em": "2026-12-08",
+    "como": "Trechos copiados do Informativo oficial do STJ nº 693 e da compilação do Código Civil no Normas.leg.br.",
+    "revisao_humana": null
+   }
+  },
+  {
+   "id": "condicao-suspensiva-prescricao",
+   "aba": "jurisprudencia",
+   "tipo": "Entendimento do STJ (informativos)",
+   "titulo": "Condição suspensiva e início da prescrição: cláusula quota litis",
+   "resumo": "No REsp 1.605.604/MG (Informativo 693), o STJ entendeu que a existência de cláusula quota litis em contrato de prestação de serviços advocatícios faz postergar o início da prescrição até o momento da implementação da condição suspensiva: o recebimento dos honorários estava submetido ao êxito da reclamação trabalhista, e incide o art. 199, I (não corre a prescrição pendendo condição suspensiva).",
+   "citacoes": [
+    {
+     "texto": "Art. 199. Não corre igualmente a prescrição: I - pendendo condição suspensiva; II - não estando vencido o prazo; III - pendendo ação de evicção.",
+     "fonte_nome": "Código Civil, art. 199",
+     "fonte": "https://normas.leg.br/?urn=urn:lex:br:federal:lei:2002-01-10;10406"
+    },
+    {
+     "texto": "A existência de cláusula quota litis em contrato de prestação de serviços advocatícios faz postergar o início da prescrição até o momento da implementação da condição suspensiva.",
+     "fonte_nome": "STJ, Informativo de Jurisprudência nº 693 (REsp 1.605.604/MG, destaque)",
+     "fonte": "https://processo.stj.jus.br/jurisprudencia/externo/informativo/?acao=pesquisarumaedicao&livre=0693.cod."
+    },
+    {
+     "texto": "No caso, por mais que a morte do mandante possa deflagrar o início do prazo prescricional, o instrumento contratual estipulou que o recebimento da referida verba honorária está submetido ao êxito da reclamação trabalhista e a sua exigibilidade condicionada à liberação dos valores. Incide, portanto, o art. 199, I, CC/2002: \"Não corre igualmente a prescrição (...) pendendo condição suspensiva\".",
+     "fonte_nome": "STJ, Informativo de Jurisprudência nº 693 (REsp 1.605.604/MG)",
+     "fonte": "https://processo.stj.jus.br/jurisprudencia/externo/informativo/?acao=pesquisarumaedicao&livre=0693.cod."
+    }
+   ],
+   "verificacao": {
+    "em": "2026-12-09",
+    "como": "Trechos copiados do Informativo oficial do STJ nº 693; art. 199 copiado da compilação do Código Civil.",
+    "revisao_humana": null
+   }
+  },
+  {
+   "id": "art-132-dia-seguinte",
+   "aba": "jurisprudencia",
+   "tipo": "Entendimento do STJ (recursos repetitivos)",
+   "titulo": "Art. 132 nos repetitivos sobre ação monitória de cheque e nota promissória (Temas 628 e 641)",
+   "resumo": "Nos Temas 628 e 641, que originaram as Súmulas 503 e 504, o STJ fixou que o prazo da ação monitória contra o emitente de cheque ou de nota promissória sem força executiva é quinquenal, a contar do dia seguinte à data de emissão estampada no cheque e do dia seguinte ao vencimento da nota promissória. Segundo o Informativo 533, o dia seguinte decorre do art. 132, pelo qual, salvo disposição legal ou convencional em contrário, computam-se os prazos excluído o dia do começo e incluído o do vencimento; é a partir de então que se pode cogitar inércia por parte do credor.",
+   "citacoes": [
+    {
+     "texto": "Art. 132. Salvo disposição legal ou convencional em contrário, computam-se os prazos, excluído o dia do começo, e incluído o do vencimento.",
+     "fonte_nome": "Código Civil, art. 132, caput",
+     "fonte": "https://normas.leg.br/?urn=urn:lex:br:federal:lei:2002-01-10;10406"
+    },
+    {
+     "texto": "O art. 132 do CC ainda esclarece que, salvo disposição legal ou convencional em contrário, computam-se os prazos, excluído o dia do começo e incluído o do vencimento. Assim, o termo inicial para a fluência do prazo prescricional para a perda da pretensão relativa ao crédito concernente à obrigação originária corresponde ao dia seguinte àquele constante no cheque (ordem de pagamento à vista) como data de emissão - quando, então, se pode cogitar inércia por parte do credor. REsp 1.101.412-SP, Rel. Min. Luis Felipe Salomão, julgado em 11/12/2013.",
+     "fonte_nome": "STJ, Informativo de Jurisprudência nº 533 (REsp 1.101.412-SP, Tema 628)",
+     "fonte": "https://processo.stj.jus.br/jurisprudencia/externo/informativo/?acao=pesquisarumaedicao&livre=0533.cod."
+    },
+    {
+     "texto": "O art. 132 do CC ainda esclarece que, salvo disposição legal ou convencional em contrário, computam-se os prazos, excluído o dia do começo e incluído o do vencimento. Assim, o termo inicial para a fluência do prazo prescricional para a perda da pretensão relativa ao crédito concernente à obrigação originária corresponde ao dia seguinte àquele previsto na cártula para o pagamento do título de crédito - quando, então, se pode cogitar inércia por parte do credor. REsp 1.262.056-SP, Rel. Min. Luis Felipe Salomão, julgado em 11/12/2013.",
+     "fonte_nome": "STJ, Informativo de Jurisprudência nº 533 (REsp 1.262.056-SP, Tema 641)",
+     "fonte": "https://processo.stj.jus.br/jurisprudencia/externo/informativo/?acao=pesquisarumaedicao&livre=0533.cod."
+    },
+    {
+     "texto": "O prazo para ajuizamento de ação monitória em face do emitente de cheque sem força executiva é quinquenal, a contar do dia seguinte à data de emissão estampada na cártula.",
+     "fonte_nome": "STJ, Tema 628 (tese firmada)",
+     "fonte": "https://processo.stj.jus.br/repetitivos/temas_repetitivos/pesquisa.jsp?novaConsulta=true&tipo_pesquisa=T&cod_tema_inicial=628&cod_tema_final=628"
+    },
+    {
+     "texto": "O prazo para ajuizamento de ação monitória em face do emitente de nota promissória sem força executiva é quinquenal, a contar do dia seguinte ao vencimento do título.",
+     "fonte_nome": "STJ, Tema 641 (tese firmada)",
+     "fonte": "https://processo.stj.jus.br/repetitivos/temas_repetitivos/pesquisa.jsp?novaConsulta=true&tipo_pesquisa=T&cod_tema_inicial=641&cod_tema_final=641"
+    },
+    {
+     "texto": "Súmula Originada do Tema Súmula 503/STJ",
+     "fonte_nome": "STJ, página oficial do Tema 628",
+     "fonte": "https://processo.stj.jus.br/repetitivos/temas_repetitivos/pesquisa.jsp?novaConsulta=true&tipo_pesquisa=T&cod_tema_inicial=628&cod_tema_final=628"
+    },
+    {
+     "texto": "Súmula Originada do Tema Súmula 504/STJ",
+     "fonte_nome": "STJ, página oficial do Tema 641",
+     "fonte": "https://processo.stj.jus.br/repetitivos/temas_repetitivos/pesquisa.jsp?novaConsulta=true&tipo_pesquisa=T&cod_tema_inicial=641&cod_tema_final=641"
+    }
+   ],
+   "verificacao": {
+    "em": "2026-12-08",
+    "como": "Teses e súmulas originadas copiadas das páginas oficiais dos Temas 628 e 641; fundamento no art. 132 copiado do Informativo oficial do STJ nº 533; texto do artigo da compilação no Normas.leg.br.",
+    "revisao_humana": null
+   }
+  },
+  {
+   "id": "sem-alteracoes",
+   "aba": "lei",
+   "tipo": "Vigência e alterações",
+   "titulo": "Arts. 121 a 137: redação original de 2002, sem alterações",
+   "resumo": "A compilação da Câmara dos Deputados não traz nota de alteração em nenhum dos arts. 121 a 137, e o texto deles é igual ao da publicação original da Lei nº 10.406, de 10/01/2002, no Diário Oficial da União de 11/01/2002. Por isso a lista de alterações deste tema está vazia. O próprio Código fixou sua entrada em vigor 1 (um) ano após a publicação (art. 2.044).",
+   "citacoes": [
+    {
+     "texto": "Publicação Original [Lei nº 10.406 de 10/01/2002] [Diário Oficial da União de 11/01/2002] (p. 1, col. 1)",
+     "fonte_nome": "Normas.leg.br, metadados oficiais da Lei nº 10.406/2002",
+     "fonte": "https://normas.leg.br/?urn=urn:lex:br:federal:lei:2002-01-10;10406"
+    },
+    {
+     "texto": "Art. 121. Considera-se condição a cláusula que, derivando exclusivamente da vontade das partes, subordina o efeito do negócio jurídico a evento futuro e incerto.",
+     "fonte_nome": "Código Civil, art. 121 — publicação original de 2002 (igual à compilação atual)",
+     "fonte": "https://normas.leg.br/?urn=urn:lex:br:federal:lei:2002-01-10;10406"
+    },
+    {
+     "texto": "Art. 2.044. Este Código entrará em vigor 1 (um) ano após a sua publicação.",
+     "fonte_nome": "Código Civil, art. 2.044",
+     "fonte": "https://normas.leg.br/?urn=urn:lex:br:federal:lei:2002-01-10;10406"
+    }
+   ],
+   "verificacao": {
+    "em": "2026-12-08",
+    "como": "O script de verificação comparou, linha a linha, os arts. 121 a 137 da compilação atual com a publicação original de 2002 baixada do Normas.leg.br (todas iguais) e conferiu que a compilação não traz nota de alteração nesses artigos; data de publicação conferida nos metadados oficiais.",
+    "revisao_humana": null
+   }
+  },
+  {
+   "id": "condicoes-defesas",
+   "aba": "lei",
+   "tipo": "Remissão",
+   "titulo": "Condições defesas, condições que invalidam o negócio e condições que se têm por inexistentes (arts. 122 a 124)",
+   "resumo": "O Código dá efeitos diferentes às condições ilícitas ou impossíveis. São lícitas, em geral, as condições não contrárias à lei, à ordem pública ou aos bons costumes; entre as defesas estão as que privarem de todo efeito o negócio jurídico ou o sujeitarem ao puro arbítrio de uma das partes (art. 122). Invalidam os negócios a elas subordinados as condições física ou juridicamente impossíveis, quando suspensivas; as condições ilícitas, ou de fazer coisa ilícita; e as incompreensíveis ou contraditórias (art. 123). Têm-se por inexistentes as condições impossíveis, quando resolutivas, e as de não fazer coisa impossível (art. 124). A impossibilidade inicial do objeto não invalida o negócio se for relativa, ou se cessar antes de realizada a condição a que ele estiver subordinado (art. 106).",
+   "citacoes": [
+    {
+     "texto": "Art. 122. São lícitas, em geral, todas as condições não contrárias à lei, à ordem pública ou aos bons costumes; entre as condições defesas se incluem as que privarem de todo efeito o negócio jurídico, ou o sujeitarem ao puro arbítrio de uma das partes.",
+     "fonte_nome": "Código Civil, art. 122",
+     "fonte": "https://normas.leg.br/?urn=urn:lex:br:federal:lei:2002-01-10;10406"
+    },
+    {
+     "texto": "Art. 123. Invalidam os negócios jurídicos que lhes são subordinados: I - as condições física ou juridicamente impossíveis, quando suspensivas; II - as condições ilícitas, ou de fazer coisa ilícita; III - as condições incompreensíveis ou contraditórias.",
+     "fonte_nome": "Código Civil, art. 123",
+     "fonte": "https://normas.leg.br/?urn=urn:lex:br:federal:lei:2002-01-10;10406"
+    },
+    {
+     "texto": "Art. 124. Têm-se por inexistentes as condições impossíveis, quando resolutivas, e as de não fazer coisa impossível.",
+     "fonte_nome": "Código Civil, art. 124",
+     "fonte": "https://normas.leg.br/?urn=urn:lex:br:federal:lei:2002-01-10;10406"
+    },
+    {
+     "texto": "Art. 106. A impossibilidade inicial do objeto não invalida o negócio jurídico se for relativa, ou se cessar antes de realizada a condição a que ele estiver subordinado.",
+     "fonte_nome": "Código Civil, art. 106",
+     "fonte": "https://normas.leg.br/?urn=urn:lex:br:federal:lei:2002-01-10;10406"
+    }
+   ],
+   "interpretacao": "Para a prova: a mesma impossibilidade tem efeito oposto conforme a espécie de condição. Se a condição impossível é suspensiva, o negócio é invalidado (art. 123, I); se é resolutiva, ela é tida por inexistente (art. 124), e o negócio fica como se não tivesse condição.",
+   "verificacao": {
+    "em": "2026-12-08",
+    "como": "Textos copiados da compilação do Código Civil no Normas.leg.br.",
+    "revisao_humana": null
+   }
+  },
+  {
+   "id": "condicao-suspensiva-efeitos",
+   "aba": "lei",
+   "tipo": "Remissão",
+   "titulo": "Condição suspensiva: aquisição do direito, atos de conservação, prescrição e cumprimento",
+   "resumo": "Enquanto a condição suspensiva não se verificar, não se terá adquirido o direito a que o negócio visa (art. 125); ainda assim, o titular do direito eventual pode praticar os atos destinados a conservá-lo (art. 130). Se alguém dispuser de uma coisa sob condição suspensiva e, pendente esta, fizer novas disposições incompatíveis com ela, estas não terão valor, realizada a condição (art. 126). Fora deste capítulo, o Código determina que não corre a prescrição pendendo condição suspensiva (art. 199, I) e que as obrigações condicionais se cumprem na data do implemento da condição, cabendo ao credor a prova de que o devedor teve ciência dele (art. 332).",
+   "citacoes": [
+    {
+     "texto": "Art. 125. Subordinando-se a eficácia do negócio jurídico à condição suspensiva, enquanto esta se não verificar, não se terá adquirido o direito, a que ele visa.",
+     "fonte_nome": "Código Civil, art. 125",
+     "fonte": "https://normas.leg.br/?urn=urn:lex:br:federal:lei:2002-01-10;10406"
+    },
+    {
+     "texto": "Art. 130. Ao titular do direito eventual, nos casos de condição suspensiva ou resolutiva, é permitido praticar os atos destinados a conservá-lo.",
+     "fonte_nome": "Código Civil, art. 130",
+     "fonte": "https://normas.leg.br/?urn=urn:lex:br:federal:lei:2002-01-10;10406"
+    },
+    {
+     "texto": "Art. 126. Se alguém dispuser de uma coisa sob condição suspensiva, e, pendente esta, fizer quanto àquela novas disposições, estas não terão valor, realizada a condição, se com ela forem incompatíveis.",
+     "fonte_nome": "Código Civil, art. 126",
+     "fonte": "https://normas.leg.br/?urn=urn:lex:br:federal:lei:2002-01-10;10406"
+    },
+    {
+     "texto": "Art. 199. Não corre igualmente a prescrição: I - pendendo condição suspensiva; II - não estando vencido o prazo; III - pendendo ação de evicção.",
+     "fonte_nome": "Código Civil, art. 199",
+     "fonte": "https://normas.leg.br/?urn=urn:lex:br:federal:lei:2002-01-10;10406"
+    },
+    {
+     "texto": "Art. 332. As obrigações condicionais cumprem-se na data do implemento da condição, cabendo ao credor a prova de que deste teve ciência o devedor.",
+     "fonte_nome": "Código Civil, art. 332",
+     "fonte": "https://normas.leg.br/?urn=urn:lex:br:federal:lei:2002-01-10;10406"
+    }
+   ],
+   "verificacao": {
+    "em": "2026-12-08",
+    "como": "Textos copiados da compilação do Código Civil no Normas.leg.br.",
+    "revisao_humana": null
+   }
+  },
+  {
+   "id": "condicao-resolutiva",
+   "aba": "lei",
+   "tipo": "Remissão",
+   "titulo": "Condição resolutiva e propriedade resolúvel (arts. 127, 128 e 1.359)",
+   "resumo": "Se for resolutiva a condição, enquanto ela não se realizar vigorará o negócio jurídico, e o direito por ele estabelecido pode ser exercido desde a conclusão (art. 127). Sobrevindo a condição resolutiva, extingue-se, para todos os efeitos, o direito a que ela se opõe; mas, se aposta a negócio de execução continuada ou periódica, sua realização, salvo disposição em contrário, não tem eficácia quanto aos atos já praticados, desde que compatíveis com a natureza da condição pendente e conforme aos ditames de boa-fé (art. 128). No direito das coisas, resolvida a propriedade pelo implemento da condição ou pelo advento do termo, entendem-se também resolvidos os direitos reais concedidos na sua pendência, e o proprietário em cujo favor se opera a resolução pode reivindicar a coisa do poder de quem a possua ou detenha (art. 1.359).",
+   "citacoes": [
+    {
+     "texto": "Art. 127. Se for resolutiva a condição, enquanto esta se não realizar, vigorará o negócio jurídico, podendo exercer-se desde a conclusão deste o direito por ele estabelecido.",
+     "fonte_nome": "Código Civil, art. 127",
+     "fonte": "https://normas.leg.br/?urn=urn:lex:br:federal:lei:2002-01-10;10406"
+    },
+    {
+     "texto": "Art. 128. Sobrevindo a condição resolutiva, extingue-se, para todos os efeitos, o direito a que ela se opõe; mas, se aposta a um negócio de execução continuada ou periódica, a sua realização, salvo disposição em contrário, não tem eficácia quanto aos atos já praticados, desde que compatíveis com a natureza da condição pendente e conforme aos ditames de boa-fé.",
+     "fonte_nome": "Código Civil, art. 128",
+     "fonte": "https://normas.leg.br/?urn=urn:lex:br:federal:lei:2002-01-10;10406"
+    },
+    {
+     "texto": "Art. 1.359. Resolvida a propriedade pelo implemento da condição ou pelo advento do termo, entendem-se também resolvidos os direitos reais concedidos na sua pendência, e o proprietário, em cujo favor se opera a resolução, pode reivindicar a coisa do poder de quem a possua ou detenha.",
+     "fonte_nome": "Código Civil, art. 1.359",
+     "fonte": "https://normas.leg.br/?urn=urn:lex:br:federal:lei:2002-01-10;10406"
+    }
+   ],
+   "verificacao": {
+    "em": "2026-12-08",
+    "como": "Textos copiados da compilação do Código Civil no Normas.leg.br.",
+    "revisao_humana": null
+   }
+  },
+  {
+   "id": "termo-prazos",
+   "aba": "lei",
+   "tipo": "Remissão",
+   "titulo": "Termo e contagem de prazos (arts. 131 a 135)",
+   "resumo": "O termo inicial suspende o exercício, mas não a aquisição do direito (art. 131); já a condição suspensiva, enquanto não se verificar, impede que o direito seja adquirido (art. 125). Salvo disposição legal ou convencional em contrário, os prazos se contam excluído o dia do começo e incluído o do vencimento; se o vencimento cair em feriado, o prazo se prorroga até o dia útil seguinte; meado é o décimo quinto dia de qualquer mês; os prazos de meses e anos expiram no dia de igual número do de início, ou no imediato, se faltar exata correspondência; e os prazos fixados por hora contam-se de minuto a minuto (art. 132). Nos testamentos, presume-se o prazo em favor do herdeiro e, nos contratos, em proveito do devedor, salvo se do teor do instrumento ou das circunstâncias resultar que foi estabelecido a benefício do credor ou de ambos os contratantes (art. 133). Os negócios entre vivos sem prazo são exequíveis desde logo, salvo se a execução tiver de ser feita em lugar diverso ou depender de tempo (art. 134). Ao termo inicial e final aplicam-se, no que couber, as disposições relativas à condição suspensiva e resolutiva (art. 135).",
+   "citacoes": [
+    {
+     "texto": "Art. 131. O termo inicial suspende o exercício, mas não a aquisição do direito.",
+     "fonte_nome": "Código Civil, art. 131",
+     "fonte": "https://normas.leg.br/?urn=urn:lex:br:federal:lei:2002-01-10;10406"
+    },
+    {
+     "texto": "Art. 125. Subordinando-se a eficácia do negócio jurídico à condição suspensiva, enquanto esta se não verificar, não se terá adquirido o direito, a que ele visa.",
+     "fonte_nome": "Código Civil, art. 125",
+     "fonte": "https://normas.leg.br/?urn=urn:lex:br:federal:lei:2002-01-10;10406"
+    },
+    {
+     "texto": "Art. 132. Salvo disposição legal ou convencional em contrário, computam-se os prazos, excluído o dia do começo, e incluído o do vencimento. § 1º Se o dia do vencimento cair em feriado, considerar-se-á prorrogado o prazo até o seguinte dia útil. § 2º Meado considera-se, em qualquer mês, o seu décimo quinto dia. § 3º Os prazos de meses e anos expiram no dia de igual número do de início, ou no imediato, se faltar exata correspondência. § 4º Os prazos fixados por hora contar-se-ão de minuto a minuto.",
+     "fonte_nome": "Código Civil, art. 132",
+     "fonte": "https://normas.leg.br/?urn=urn:lex:br:federal:lei:2002-01-10;10406"
+    },
+    {
+     "texto": "Art. 133. Nos testamentos, presume-se o prazo em favor do herdeiro, e, nos contratos, em proveito do devedor, salvo, quanto a esses, se do teor do instrumento, ou das circunstâncias, resultar que se estabeleceu a benefício do credor, ou de ambos os contratantes.",
+     "fonte_nome": "Código Civil, art. 133",
+     "fonte": "https://normas.leg.br/?urn=urn:lex:br:federal:lei:2002-01-10;10406"
+    },
+    {
+     "texto": "Art. 134. Os negócios jurídicos entre vivos, sem prazo, são exeqüíveis desde logo, salvo se a execução tiver de ser feita em lugar diverso ou depender de tempo.",
+     "fonte_nome": "Código Civil, art. 134",
+     "fonte": "https://normas.leg.br/?urn=urn:lex:br:federal:lei:2002-01-10;10406"
+    },
+    {
+     "texto": "Art. 135. Ao termo inicial e final aplicam-se, no que couber, as disposições relativas à condição suspensiva e resolutiva.",
+     "fonte_nome": "Código Civil, art. 135",
+     "fonte": "https://normas.leg.br/?urn=urn:lex:br:federal:lei:2002-01-10;10406"
+    }
+   ],
+   "verificacao": {
+    "em": "2026-12-08",
+    "como": "Textos copiados da compilação do Código Civil no Normas.leg.br.",
+    "revisao_humana": null
+   }
+  },
+  {
+   "id": "encargo-doacao",
+   "aba": "lei",
+   "tipo": "Remissão",
+   "titulo": "Encargo (arts. 136 e 137) e doação com encargo (arts. 553, 555 e 562)",
+   "resumo": "O encargo não suspende a aquisição nem o exercício do direito, salvo quando expressamente imposto no negócio, pelo disponente, como condição suspensiva (art. 136). Considera-se não escrito o encargo ilícito ou impossível, salvo se constituir o motivo determinante da liberalidade, caso em que se invalida o negócio jurídico (art. 137). Na doação, o donatário é obrigado a cumprir os encargos que forem a benefício do doador, de terceiro ou do interesse geral; se o encargo for de interesse geral, o Ministério Público pode exigir sua execução depois da morte do doador, se este não o tiver feito (art. 553). A doação pode ser revogada por inexecução do encargo (art. 555), se o donatário incorrer em mora; não havendo prazo para o cumprimento, o doador pode notificar judicialmente o donatário, assinando-lhe prazo razoável para que cumpra a obrigação (art. 562). Nos legados com encargo, aplica-se ao legatário o disposto quanto às doações de igual natureza (art. 1.938).",
+   "citacoes": [
+    {
+     "texto": "Art. 136. O encargo não suspende a aquisição nem o exercício do direito, salvo quando expressamente imposto no negócio jurídico, pelo disponente, como condição suspensiva.",
+     "fonte_nome": "Código Civil, art. 136",
+     "fonte": "https://normas.leg.br/?urn=urn:lex:br:federal:lei:2002-01-10;10406"
+    },
+    {
+     "texto": "Art. 137. Considera-se não escrito o encargo ilícito ou impossível, salvo se constituir o motivo determinante da liberalidade, caso em que se invalida o negócio jurídico.",
+     "fonte_nome": "Código Civil, art. 137",
+     "fonte": "https://normas.leg.br/?urn=urn:lex:br:federal:lei:2002-01-10;10406"
+    },
+    {
+     "texto": "Art. 553. O donatário é obrigado a cumprir os encargos da doação, caso forem a benefício do doador, de terceiro, ou do interesse geral. Parágrafo único. Se desta última espécie for o encargo, o Ministério Público poderá exigir sua execução, depois da morte do doador, se este não tiver feito.",
+     "fonte_nome": "Código Civil, art. 553",
+     "fonte": "https://normas.leg.br/?urn=urn:lex:br:federal:lei:2002-01-10;10406"
+    },
+    {
+     "texto": "Art. 555. A doação pode ser revogada por ingratidão do donatário, ou por inexecução do encargo.",
+     "fonte_nome": "Código Civil, art. 555",
+     "fonte": "https://normas.leg.br/?urn=urn:lex:br:federal:lei:2002-01-10;10406"
+    },
+    {
+     "texto": "Art. 562. A doação onerosa pode ser revogada por inexecução do encargo, se o donatário incorrer em mora. Não havendo prazo para o cumprimento, o doador poderá notificar judicialmente o donatário, assinando-lhe prazo razoável para que cumpra a obrigação assumida.",
+     "fonte_nome": "Código Civil, art. 562",
+     "fonte": "https://normas.leg.br/?urn=urn:lex:br:federal:lei:2002-01-10;10406"
+    },
+    {
+     "texto": "Art. 1.938. Nos legados com encargo, aplica-se ao legatário o disposto neste Código quanto às doações de igual natureza.",
+     "fonte_nome": "Código Civil, art. 1.938",
+     "fonte": "https://normas.leg.br/?urn=urn:lex:br:federal:lei:2002-01-10;10406"
+    }
+   ],
+   "interpretacao": "Para a prova: o encargo ilícito ou impossível, em regra, cai sozinho e o negócio subsiste (art. 137); só quando ele foi o motivo determinante da liberalidade é que o negócio inteiro se invalida. Compare com a condição impossível suspensiva, que invalida o negócio (art. 123, I).",
+   "verificacao": {
+    "em": "2026-12-08",
+    "como": "Textos copiados da compilação do Código Civil no Normas.leg.br.",
+    "revisao_humana": null
+   }
+  }
+ ],
+ "pendentes": [
+  {
+   "o_que": "Enunciados das Jornadas de Direito Civil do CJF sobre os arts. 121 a 137",
+   "motivo": "O portal do CJF abre, mas o conteúdo dos enunciados não carrega em acesso automatizado (teste de 09/12/2026, inclusive com navegador headless); nenhum enunciado foi conferido literalmente."
+  },
+  {
+   "o_que": "Referência legislativa da Súmula 294 do STJ",
+   "motivo": "A página de súmulas anotadas do STJ recusou o acesso automatizado (\"Request Rejected\"); a súmula entrou só com o texto oficial, e a ligação ao art. 122 é feita pelo conceito de condição potestativa, explicado no Informativo 745."
+  },
+  {
+   "o_que": "Íntegra dos acórdãos (REsps 1.990.221-SC, 1.922.153/RS, 1.605.604/MG, 1.101.412/SP e 1.262.056/SP)",
+   "motivo": "As buscas de jurisprudência e os PDFs de acórdãos do STJ ficam atrás do bloqueio automático do tribunal; foram usados só as páginas oficiais dos temas e os Informativos de Jurisprudência."
+  },
+  {
+   "o_que": "Súmulas do STF e andamentos no STF",
+   "motivo": "O portal do STF não responde a acessos deste servidor; nenhum texto do STF foi conferido."
+  },
+  {
+   "o_que": "Súmulas do STJ aprovadas depois de 05/12/2025",
+   "motivo": "O documento oficial \"Enunciados das Súmulas do STJ\" usado nesta verificação foi gerado em 05/12/2025."
+  },
+  {
+   "o_que": "Alterações do Código Civil posteriores à versão da compilação",
+   "motivo": "Nos metadados do Normas.leg.br, a versão atual da compilação é datada de 28/06/2024. Os arts. 121 a 137 são iguais à publicação de 2002; uma lei posterior a essa data que os alterasse não apareceria nesta compilação, e o texto compilado do Planalto não pôde ser aberto para comparação."
+  },
+  {
+   "o_que": "Doutrina com nome de autor, obra e página",
+   "motivo": "Os informativos do STJ usados aqui citam a doutrina sem nomear autor ou obra; só entra quando o trecho for conferido na obra ou em decisão oficial que a identifique."
+  },
+  {
+   "o_que": "Outros informativos do STJ já baixados sobre estes artigos (nºs 601, 643 e 803, sobre o art. 129 e honorários por êxito; 735 e 759, entre outros)",
+   "motivo": "Ficaram de fora pelo limite desta etapa (no máximo três informativos por tema: entraram os nºs 533, 693 e 745)."
+  }
+ ]
+}

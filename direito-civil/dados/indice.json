@@ -1,0 +1,61 @@
+{
+ "area": "Direito Civil",
+ "artigos": [
+  {
+   "id": "cc-104",
+   "artigo": "Arts. 104 a 114",
+   "rubrica": "Negócio jurídico",
+   "lei": "Código Civil",
+   "arquivo": "dados/cc-104.json"
+  },
+  {
+   "id": "cc-115",
+   "artigo": "Arts. 115 a 120",
+   "rubrica": "Representação",
+   "lei": "Código Civil",
+   "arquivo": "dados/cc-115.json"
+  },
+  {
+   "id": "cc-121",
+   "artigo": "Arts. 121 a 137",
+   "rubrica": "Condição, termo e encargo",
+   "lei": "Código Civil",
+   "arquivo": "dados/cc-121.json"
+  },
+  {
+   "id": "cc-138",
+   "artigo": "Arts. 138 a 150",
+   "rubrica": "Erro e dolo",
+   "lei": "Código Civil",
+   "arquivo": "dados/cc-138.json"
+  },
+  {
+   "id": "cc-151",
+   "artigo": "Arts. 151 a 157",
+   "rubrica": "Coação, estado de perigo e lesão",
+   "lei": "Código Civil",
+   "arquivo": "dados/cc-151.json"
+  },
+  {
+   "id": "cc-158",
+   "artigo": "Arts. 158 a 165",
+   "rubrica": "Fraude contra credores",
+   "lei": "Código Civil",
+   "arquivo": "dados/cc-158.json"
+  },
+  {
+   "id": "cc-166",
+   "artigo": "Arts. 166 a 184",
+   "rubrica": "Invalidade do negócio jurídico",
+   "lei": "Código Civil",
+   "arquivo": "dados/cc-166.json"
+  },
+  {
+   "id": "cc-185",
+   "artigo": "Arts. 185 a 188",
+   "rubrica": "Atos lícitos e ilícitos",
+   "lei": "Código Civil",
+   "arquivo": "dados/cc-185.json"
+  }
+ ]
+}

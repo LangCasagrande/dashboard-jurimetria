@@ -1,0 +1,609 @@
+{
+ "id": "cc-185",
+ "lei": "Código Civil (Lei nº 10.406, de 10 de janeiro de 2002)",
+ "local": "Parte Geral · Livro III — Dos Fatos Jurídicos · Título II — Dos Atos Jurídicos Lícitos · Título III — Dos Atos Ilícitos",
+ "artigo": "Arts. 185 a 188",
+ "rubrica": "Dos Atos Jurídicos Lícitos — Dos Atos Ilícitos",
+ "tema_jurimetria": null,
+ "texto": {
+  "fonte": "Compilação do Código Civil feita pela Câmara dos Deputados, publicada no portal Normas.leg.br",
+  "url": "https://normas.leg.br/?urn=urn:lex:br:federal:lei:2002-01-10;10406",
+  "documento_atualizado_em": "2024-06-28",
+  "consultado_em": "2026-12-08",
+  "aviso": "Compilações não têm valor oficial: o texto que vale é o publicado no Diário Oficial da União. O texto compilado do Planalto não pôde ser aberto nesta verificação. A compilação consultada traz notas de alteração até a Lei nº 15.068, de 23/12/2024; mudanças posteriores no Código, se houver, não aparecem nela. O nome do tema junta os títulos dos Títulos II e III do Livro III do próprio Código. A nota \"Vide ADIs nºs 6.792 e 7.055\" no art. 186 é da compilação (não é alteração de redação).",
+  "dispositivos": [
+   {
+    "rotulo": "caput",
+    "texto": "Art. 185. Aos atos jurídicos lícitos, que não sejam negócios jurídicos, aplicam-se, no que couber, as disposições do Título anterior.",
+    "alteracao": "",
+    "referencia": "art. 185"
+   },
+   {
+    "rotulo": "caput",
+    "texto": "Art. 186. Aquele que, por ação ou omissão voluntária, negligência ou imprudência, violar direito e causar dano a outrem, ainda que exclusivamente moral, comete ato ilícito.",
+    "alteracao": "Vide ADIs nºs 6.792 e 7.055",
+    "referencia": "art. 186"
+   },
+   {
+    "rotulo": "caput",
+    "texto": "Art. 187. Também comete ato ilícito o titular de um direito que, ao exercê-lo, excede manifestamente os limites impostos pelo seu fim econômico ou social, pela boa-fé ou pelos bons costumes.",
+    "alteracao": "",
+    "referencia": "art. 187"
+   },
+   {
+    "rotulo": "caput",
+    "texto": "Art. 188. Não constituem atos ilícitos:",
+    "alteracao": "",
+    "referencia": "art. 188, caput"
+   },
+   {
+    "rotulo": "I",
+    "texto": "I - os praticados em legítima defesa ou no exercício regular de um direito reconhecido;",
+    "alteracao": "",
+    "referencia": "art. 188, I"
+   },
+   {
+    "rotulo": "II",
+    "texto": "II - a deterioração ou destruição da coisa alheia, ou a lesão a pessoa, a fim de remover perigo iminente.",
+    "alteracao": "",
+    "referencia": "art. 188, II"
+   },
+   {
+    "rotulo": "parágrafo único",
+    "texto": "Parágrafo único. No caso do inciso II, o ato será legítimo somente quando as circunstâncias o tornarem absolutamente necessário, não excedendo os limites do indispensável para a remoção do perigo.",
+    "alteracao": "",
+    "referencia": "art. 188, parágrafo único"
+   }
+  ]
+ },
+ "alteracoes": [],
+ "sumulas": [
+  {
+   "tribunal": "STJ",
+   "numero": 37,
+   "texto": "São cumuláveis as indenizações por dano material e dano moral oriundos do mesmo fato.",
+   "dados": "CORTE ESPECIAL, julgado em 12/03/1992, REPDJ 19/03/1992, p. 3201, DJ 17/03/1992, p. 3172",
+   "tema": "Dano material e dano moral do mesmo fato",
+   "fonte": "https://www.stj.jus.br/docs_internet/jurisprudencia/tematica/download/SU/Verbetes/VerbetesSTJ.pdf",
+   "verificacao": {
+    "em": "2026-12-09",
+    "como": "Texto copiado do documento oficial \"Enunciados das Súmulas do STJ\" (arquivo gerado em 05/12/2025).",
+    "revisao_humana": null
+   }
+  },
+  {
+   "tribunal": "STJ",
+   "numero": 227,
+   "texto": "A pessoa jurídica pode sofrer dano moral.",
+   "dados": "SEGUNDA SEÇÃO, julgado em 08/09/1999, DJ 08/10/1999, p. 126",
+   "tema": "Dano moral da pessoa jurídica",
+   "observacao": "Veja também o art. 52 do Código (proteção dos direitos da personalidade às pessoas jurídicas, no que couber), na nota de remissão sobre dano moral.",
+   "fonte": "https://www.stj.jus.br/docs_internet/jurisprudencia/tematica/download/SU/Verbetes/VerbetesSTJ.pdf",
+   "verificacao": {
+    "em": "2026-12-09",
+    "como": "Texto copiado do documento oficial \"Enunciados das Súmulas do STJ\" (arquivo gerado em 05/12/2025).",
+    "revisao_humana": null
+   }
+  },
+  {
+   "tribunal": "STJ",
+   "numero": 387,
+   "texto": "É lícita a cumulação das indenizações de dano estético e dano moral.",
+   "dados": "SEGUNDA SEÇÃO, julgado em 26/08/2009, DJe 01/09/2009",
+   "tema": "Dano estético e dano moral",
+   "fonte": "https://www.stj.jus.br/docs_internet/jurisprudencia/tematica/download/SU/Verbetes/VerbetesSTJ.pdf",
+   "verificacao": {
+    "em": "2026-12-09",
+    "como": "Texto copiado do documento oficial \"Enunciados das Súmulas do STJ\" (arquivo gerado em 05/12/2025).",
+    "revisao_humana": null
+   }
+  },
+  {
+   "tribunal": "STJ",
+   "numero": 43,
+   "texto": "Incide correção monetária sobre dívida por ato ilícito a partir da data do efetivo prejuízo.",
+   "dados": "CORTE ESPECIAL, julgado em 14/05/1992, DJ 20/05/1992, p. 7074",
+   "tema": "Correção monetária na dívida por ato ilícito",
+   "fonte": "https://www.stj.jus.br/docs_internet/jurisprudencia/tematica/download/SU/Verbetes/VerbetesSTJ.pdf",
+   "verificacao": {
+    "em": "2026-12-09",
+    "como": "Texto copiado do documento oficial \"Enunciados das Súmulas do STJ\" (arquivo gerado em 05/12/2025).",
+    "revisao_humana": null
+   }
+  },
+  {
+   "tribunal": "STJ",
+   "numero": 54,
+   "texto": "Os juros moratórios fluem a partir do evento danoso, em caso de responsabilidade extracontratual.",
+   "dados": "CORTE ESPECIAL, julgado em 24/09/1992, DJ 01/10/1992, p. 16801",
+   "tema": "Juros de mora na responsabilidade extracontratual",
+   "observacao": "Compare com o art. 398 do Código (nas obrigações provenientes de ato ilícito, considera-se o devedor em mora desde que o praticou), citado na nota sobre a obrigação de reparar.",
+   "fonte": "https://www.stj.jus.br/docs_internet/jurisprudencia/tematica/download/SU/Verbetes/VerbetesSTJ.pdf",
+   "verificacao": {
+    "em": "2026-12-09",
+    "como": "Texto copiado do documento oficial \"Enunciados das Súmulas do STJ\" (arquivo gerado em 05/12/2025).",
+    "revisao_humana": null
+   }
+  },
+  {
+   "tribunal": "STJ",
+   "numero": 532,
+   "texto": "Constitui prática comercial abusiva o envio de cartão de crédito sem prévia e expressa solicitação do consumidor, configurando-se ato ilícito indenizável e sujeito à aplicação de multa administrativa.",
+   "dados": "CORTE ESPECIAL, julgado em 03/06/2015, DJe 08/06/2015",
+   "tema": "Cartão de crédito não solicitado como ato ilícito indenizável",
+   "fonte": "https://www.stj.jus.br/docs_internet/jurisprudencia/tematica/download/SU/Verbetes/VerbetesSTJ.pdf",
+   "verificacao": {
+    "em": "2026-12-09",
+    "como": "Texto copiado do documento oficial \"Enunciados das Súmulas do STJ\" (arquivo gerado em 05/12/2025).",
+    "revisao_humana": null
+   }
+  },
+  {
+   "tribunal": "STJ",
+   "numero": 550,
+   "texto": "A utilização de escore de crédito, método estatístico de avaliação de risco que não constitui banco de dados, dispensa o consentimento do consumidor, que terá o direito de solicitar esclarecimentos sobre as informações pessoais valoradas e as fontes dos dados considerados no respectivo cálculo.",
+   "dados": "SEGUNDA SEÇÃO, julgado em 14/10/2015, DJe 19/10/2015",
+   "tema": "Escore de crédito (originada do Tema 710)",
+   "observacao": "A página oficial do Tema 710 indica esta súmula como originada do tema; o item V da tese do tema liga ao art. 187 o abuso no uso do escore de crédito.",
+   "fonte": "https://www.stj.jus.br/docs_internet/jurisprudencia/tematica/download/SU/Verbetes/VerbetesSTJ.pdf",
+   "verificacao": {
+    "em": "2026-12-09",
+    "como": "Texto copiado do documento oficial \"Enunciados das Súmulas do STJ\" (arquivo gerado em 05/12/2025).",
+    "revisao_humana": null
+   }
+  }
+ ],
+ "temas": [
+  {
+   "tribunal": "STJ",
+   "tipo": "Recurso repetitivo",
+   "numero": 710,
+   "questao": "Discussão acerca da natureza dos sistemas de scoring e a possibilidade de violação a princípios e regras do Código de Defesa do Consumidor capaz de gerar indenização por dano moral.",
+   "tese": [
+    "I - O sistema \"credit scoring\" é um método desenvolvido para avaliação do risco de concessão de crédito, a partir de modelos estatísticos, considerando diversas variáveis, com atribuição de uma pontuação ao consumidor avaliado (nota do risco de crédito).",
+    "II - Essa prática comercial é lícita, estando autorizada pelo art. 5º, IV, e pelo art. 7º, I, da Lei n. 12.414/2011 (lei do cadastro positivo).",
+    "III - Na avaliação do risco de crédito, devem ser respeitados os limites estabelecidos pelo sistema de proteção do consumidor no sentido da tutela da privacidade e da máxima transparência nas relações negociais, conforme previsão do CDC e da Lei n. 12.414/2011.",
+    "IV - Apesar de desnecessário o consentimento do consumidor consultado, devem ser a ele fornecidos esclarecimentos, caso solicitados, acerca das fontes dos dados considerados (histórico de crédito), bem como as informações pessoais valoradas.",
+    "V - O desrespeito aos limites legais na utilização do sistema \"credit scoring\", configurando abuso no exercício desse direito (art. 187 do CC), pode ensejar a responsabilidade objetiva e solidária do fornecedor do serviço, do responsável pelo banco de dados, da fonte e do consulente (art. 16 da Lei n. 12.414/2011) pela ocorrência de danos morais nas hipóteses de utilização de informações excessivas ou sensíveis (art. 3º, § 3º, I e II, da Lei n. 12.414/2011), bem como nos casos de comprovada recusa indevida de crédito pelo uso de dados incorretos ou desatualizados."
+   ],
+   "processo": "REsp 1.419.697/RS",
+   "outros_processos": [
+    "REsp 1.457.199/RS"
+   ],
+   "relator": "Min. Paulo de Tarso Sanseverino",
+   "orgao": "Segunda Seção",
+   "julgado_em": "2014-11-12",
+   "publicado_em": "2014-11-17",
+   "transito_em": "2015-02-09",
+   "sumula_originada": "Súmula 550/STJ",
+   "situacao": "Trânsito em Julgado",
+   "fonte": "https://processo.stj.jus.br/repetitivos/temas_repetitivos/pesquisa.jsp?novaConsulta=true&tipo_pesquisa=T&cod_tema_inicial=710&cod_tema_final=710",
+   "verificacao": {
+    "em": "2026-12-09",
+    "como": "Questão, tese, processos, relator e datas (do REsp 1.419.697/RS) copiados da página oficial do tema no STJ (baixada em 08/12/2026).",
+    "revisao_humana": null
+   }
+  },
+  {
+   "tribunal": "STJ",
+   "tipo": "Recurso repetitivo",
+   "numero": 806,
+   "questao": "Discussão: se o órgão de proteção ao crédito tem obrigação de indenizar por incluir em seus registros elementos constantes em banco de dados público de cartório de protesto.",
+   "tese": [
+    "Diante da presunção legal de veracidade e publicidade inerente aos registros do cartório de protesto, a reprodução objetiva, fiel, atualizada e clara desses dados na base de órgão de proteção ao crédito - ainda que sem a ciência do consumidor - não tem o condão de ensejar obrigação de reparação de danos."
+   ],
+   "processo": "REsp 1.444.469/DF",
+   "relator": "Min. Luis Felipe Salomão",
+   "orgao": "Segunda Seção",
+   "julgado_em": "2014-11-12",
+   "publicado_em": "2014-12-16",
+   "transito_em": "2015-04-09",
+   "situacao": "Trânsito em Julgado",
+   "observacao": "A tese não cita o Código Civil; o Informativo 554, que divulgou o julgamento, fundamenta-a também no art. 188, I (exercício regular de um direito reconhecido). Veja a nota de jurisprudência.",
+   "fonte": "https://processo.stj.jus.br/repetitivos/temas_repetitivos/pesquisa.jsp?novaConsulta=true&tipo_pesquisa=T&cod_tema_inicial=806&cod_tema_final=806",
+   "verificacao": {
+    "em": "2026-12-09",
+    "como": "Questão, tese, processo, relator e datas copiados da página oficial do tema no STJ (baixada em 08/12/2026); a ligação com o art. 188, I, está no Informativo 554.",
+    "revisao_humana": null
+   }
+  }
+ ],
+ "notas": [
+  {
+   "id": "abuso-supressio-680",
+   "aba": "doutrina",
+   "tipo": "Fundamentação do STJ",
+   "titulo": "Abuso do direito (art. 187), boa-fé objetiva e supressio",
+   "resumo": "No REsp 1.879.503-RJ (Terceira Turma, julgado em 15/09/2020), o STJ explica que a responsabilidade pela confiança é uma das vertentes da boa-fé objetiva, enquanto princípio limitador do exercício dos direitos subjetivos, e coíbe o exercício abusivo do direito, que pode se revelar como um não-exercício abusivo, de que é exemplo a supressio: a possibilidade de considerar suprimida uma obrigação contratual quando o não exercício do direito pelo credor gera no devedor a legítima expectativa de que esse não exercício se prorrogará no tempo. Para o tribunal, o abuso do direito é qualificado pelo legislador como espécie de ato ilícito (art. 187), no qual não há desrespeito à regra de comportamento extraída da lei, mas à sua valoração: o agente atua conforme a legalidade estrita, mas ofende o elemento teleológico que a sustenta. No caso, o ex-empregado e sua esposa, mantidos no plano de saúde coletivo empresarial por mais de dez anos após a demissão, por liberalidade do ex-empregador e com custeio integral, não puderam ser excluídos da cobertura.",
+   "citacoes": [
+    {
+     "texto": "REsp 1.879.503-RJ, Rel. Min. Nancy Andrighi, Terceira Turma, por unanimidade, julgado em 15/09/2020, DJe 18/09/2020",
+     "fonte_nome": "STJ, Informativo de Jurisprudência nº 680 (REsp 1.879.503-RJ, cabeçalho do julgado)",
+     "fonte": "https://processo.stj.jus.br/jurisprudencia/externo/informativo/?acao=pesquisarumaedicao&livre=0680.cod."
+    },
+    {
+     "texto": "Ex-empregado mantido no plano de saúde por mais de dez anos após a demissão, por liberalidade do ex-empregador e com assunção de custeio integral do serviço, não poderá ser excluído da cobertura do seguro.",
+     "fonte_nome": "STJ, Informativo de Jurisprudência nº 680 (REsp 1.879.503-RJ, destaque)",
+     "fonte": "https://processo.stj.jus.br/jurisprudencia/externo/informativo/?acao=pesquisarumaedicao&livre=0680.cod."
+    },
+    {
+     "texto": "A responsabilidade pela confiança constitui, portanto, uma das vertentes da boa-fé objetiva, enquanto princípio limitador do exercício dos direitos subjetivos, e coíbe o exercício abusivo do direito, o qual, no particular, se revela como uma espécie de não-exercício abusivo do direito, de que é exemplo a supressio.",
+     "fonte_nome": "STJ, Informativo de Jurisprudência nº 680 (REsp 1.879.503-RJ)",
+     "fonte": "https://processo.stj.jus.br/jurisprudencia/externo/informativo/?acao=pesquisarumaedicao&livre=0680.cod."
+    },
+    {
+     "texto": "Implica, assim, a redução do conteúdo obrigacional pela inércia qualificada de uma das partes, ao longo da execução do contrato, em exercer determinado direito ou faculdade, criando para a outra a percepção válida e plausível - a ser apurada casuisticamente - de ter havido a renúncia àquela prerrogativa.",
+     "fonte_nome": "STJ, Informativo de Jurisprudência nº 680 (REsp 1.879.503-RJ)",
+     "fonte": "https://processo.stj.jus.br/jurisprudencia/externo/informativo/?acao=pesquisarumaedicao&livre=0680.cod."
+    },
+    {
+     "texto": "A supressio, por usa vez, indica a possibilidade de se considerar suprimida determinada obrigação contratual na hipótese em que o não exercício do direito correspondente, pelo credor, gerar no devedor a legítima expectativa de que esse não exercício se prorrogará no tempo.",
+     "fonte_nome": "STJ, Informativo de Jurisprudência nº 680 (REsp 1.879.503-RJ)",
+     "fonte": "https://processo.stj.jus.br/jurisprudencia/externo/informativo/?acao=pesquisarumaedicao&livre=0680.cod."
+    },
+    {
+     "texto": "Convém ressaltar, nessa toada, que o abuso do direito - aqui caracterizado pela supressio - é qualificado pelo legislador como espécie de ato ilícito (art. 187 do CC/2002), no qual, em verdade, não há desrespeito à regra de comportamento extraída da lei, mas à sua valoração; o agente atua conforme a legalidade estrita, mas ofende o elemento teleológico que a sustenta, descurando do dever ético que confere a adequação de sua conduta ao ordenamento jurídico.",
+     "fonte_nome": "STJ, Informativo de Jurisprudência nº 680 (REsp 1.879.503-RJ)",
+     "fonte": "https://processo.stj.jus.br/jurisprudencia/externo/informativo/?acao=pesquisarumaedicao&livre=0680.cod."
+    },
+    {
+     "texto": "Art. 187. Também comete ato ilícito o titular de um direito que, ao exercê-lo, excede manifestamente os limites impostos pelo seu fim econômico ou social, pela boa-fé ou pelos bons costumes.",
+     "fonte_nome": "Código Civil, art. 187",
+     "fonte": "https://normas.leg.br/?urn=urn:lex:br:federal:lei:2002-01-10;10406"
+    }
+   ],
+   "verificacao": {
+    "em": "2026-12-09",
+    "como": "Trechos copiados do Informativo oficial do STJ nº 680 (inclusive a grafia \"por usa vez\" do original); art. 187 copiado da compilação do Código Civil.",
+    "revisao_humana": null
+   }
+  },
+  {
+   "id": "exercicio-regular-188-554",
+   "aba": "jurisprudencia",
+   "tipo": "Entendimento do STJ (informativo)",
+   "titulo": "Exercício regular de direito (art. 188, I): dados de cartório de protesto em cadastro de crédito (Tema 806)",
+   "resumo": "No REsp 1.444.469-DF (Segunda Seção, julgado em 12/11/2014, recurso repetitivo), o STJ decidiu que a reprodução objetiva, fiel, atualizada e clara dos registros do cartório de protesto na base de órgão de proteção ao crédito, ainda que sem a ciência do consumidor, não gera obrigação de reparar danos. Entre os fundamentos, o informativo registra que não constitui ato ilícito o praticado no exercício regular de um direito reconhecido (art. 188, I); como os órgãos de proteção ao crédito exercem atividade lícita e relevante ao divulgar informação que goza de fé pública e domínio público, não há dever de reparar danos nem obrigatoriedade de prévia notificação ao consumidor (art. 43, § 2º, do CDC).",
+   "citacoes": [
+    {
+     "texto": "Diante da presunção legal de veracidade e publicidade inerente aos registros de cartório de protesto, a reprodução objetiva, fiel, atualizada e clara desses dados na base de órgão de proteção ao crédito - ainda que sem a ciência do consumidor - não tem o condão de ensejar obrigação de reparação de danos.",
+     "fonte_nome": "STJ, Informativo de Jurisprudência nº 554 (REsp 1.444.469-DF, destaque)",
+     "fonte": "https://processo.stj.jus.br/jurisprudencia/externo/informativo/?acao=pesquisarumaedicao&livre=0554.cod."
+    },
+    {
+     "texto": "A par disso, registre-se que não constitui ato ilícito o praticado no exercício regular de um direito reconhecido, nos termos do art. 188, I, do CC. Dessa forma, como os órgãos de sistema de proteção ao crédito exercem atividade lícita e relevante ao divulgar informação que goza de fé pública e domínio público, não há falar em dever de reparar danos, tampouco em obrigatoriedade de prévia notificação ao consumidor (art. 43, § 2º, do CDC)",
+     "fonte_nome": "STJ, Informativo de Jurisprudência nº 554 (REsp 1.444.469-DF)",
+     "fonte": "https://processo.stj.jus.br/jurisprudencia/externo/informativo/?acao=pesquisarumaedicao&livre=0554.cod."
+    },
+    {
+     "texto": "REsp 1.444.469-DF, Rel. Min. Luis Felipe Salomão, Segunda Seção, julgado em 12/11/2014, DJe 16/12/2014.",
+     "fonte_nome": "STJ, Informativo de Jurisprudência nº 554 (REsp 1.444.469-DF, dados do julgado)",
+     "fonte": "https://processo.stj.jus.br/jurisprudencia/externo/informativo/?acao=pesquisarumaedicao&livre=0554.cod."
+    },
+    {
+     "texto": "Art. 188. Não constituem atos ilícitos: I - os praticados em legítima defesa ou no exercício regular de um direito reconhecido;",
+     "fonte_nome": "Código Civil, art. 188, caput e I",
+     "fonte": "https://normas.leg.br/?urn=urn:lex:br:federal:lei:2002-01-10;10406"
+    }
+   ],
+   "verificacao": {
+    "em": "2026-12-09",
+    "como": "Trechos copiados do Informativo oficial do STJ nº 554; art. 188 copiado da compilação do Código Civil.",
+    "revisao_humana": null
+   }
+  },
+  {
+   "id": "dano-moral-in-re-ipsa-694",
+   "aba": "jurisprudencia",
+   "tipo": "Entendimento do STJ (informativo)",
+   "titulo": "Art. 186 e dano moral: a omissão de socorro, por si, não gera dano moral presumido",
+   "resumo": "No REsp 1.512.001-SP (Quarta Turma, julgado em 27/04/2021), o STJ decidiu que a omissão de socorro à vítima de acidente de trânsito, por si, não configura dano moral in re ipsa. O tribunal ponderou que a presunção judicial do dano dificulta a defesa do réu e deve ficar restrita a casos muito específicos de ofensa a direitos da personalidade; que, segundo o art. 944, a indenização deve reparar o dano na correta medida do prejuízo; e que o contexto do ato ilícito, suas consequências danosas e o nexo causal devem ser examinados pelo julgador a partir das alegações e provas das partes. Entendimento contrário, para o STJ, negaria vigência aos arts. 186 e 927.",
+   "citacoes": [
+    {
+     "texto": "REsp 1.512.001-SP, Rel. Min. Antonio Carlos Ferreira, Quarta Turma, por unanimidade, julgado em 27/04/2021.",
+     "fonte_nome": "STJ, Informativo de Jurisprudência nº 694 (REsp 1.512.001-SP, cabeçalho do julgado)",
+     "fonte": "https://processo.stj.jus.br/jurisprudencia/externo/informativo/?acao=pesquisarumaedicao&livre=0694.cod."
+    },
+    {
+     "texto": "A omissão de socorro à vítima de acidente de trânsito, por si, não configura hipótese de dano moral in re ipsa.",
+     "fonte_nome": "STJ, Informativo de Jurisprudência nº 694 (REsp 1.512.001-SP, destaque)",
+     "fonte": "https://processo.stj.jus.br/jurisprudencia/externo/informativo/?acao=pesquisarumaedicao&livre=0694.cod."
+    },
+    {
+     "texto": "No entanto, relevante ressaltar que, por afastar a necessidade da demonstração do dano moral, a presunção judicial dificulta a defesa do réu. Diante disso, a dedução lógica da ocorrência do dano deve ser restrita a casos muito específicos de ofensa a direitos da personalidade. Segundo dispõe o art. 944 do CC/2002, a indenização deve somente reparar o dano daquele que foi atingido, na correta medida do prejuízo suportado.",
+     "fonte_nome": "STJ, Informativo de Jurisprudência nº 694 (REsp 1.512.001-SP)",
+     "fonte": "https://processo.stj.jus.br/jurisprudencia/externo/informativo/?acao=pesquisarumaedicao&livre=0694.cod."
+    },
+    {
+     "texto": "Sob esse prisma, o contexto do ato ilícito e suas consequências danosas, assim como o nexo causal, devem ser devidamente examinados pelo julgador por intermédio das alegações das partes e das provas produzidas, atendendo aos princípios do contraditório e da ampla defesa. Feitas essas considerações, a omissão de socorro, por si, não configura hipótese de dano moral in re ipsa, sob pena de negar vigência ao disposto nos arts. 186 e 927 do CC/2002.",
+     "fonte_nome": "STJ, Informativo de Jurisprudência nº 694 (REsp 1.512.001-SP)",
+     "fonte": "https://processo.stj.jus.br/jurisprudencia/externo/informativo/?acao=pesquisarumaedicao&livre=0694.cod."
+    },
+    {
+     "texto": "Art. 186. Aquele que, por ação ou omissão voluntária, negligência ou imprudência, violar direito e causar dano a outrem, ainda que exclusivamente moral, comete ato ilícito.",
+     "fonte_nome": "Código Civil, art. 186",
+     "fonte": "https://normas.leg.br/?urn=urn:lex:br:federal:lei:2002-01-10;10406"
+    },
+    {
+     "texto": "Art. 927. Aquele que, por ato ilícito (arts. 186 e 187), causar dano a outrem, fica obrigado a repará-lo.",
+     "fonte_nome": "Código Civil, art. 927, caput",
+     "fonte": "https://normas.leg.br/?urn=urn:lex:br:federal:lei:2002-01-10;10406"
+    },
+    {
+     "texto": "Art. 944. A indenização mede-se pela extensão do dano.",
+     "fonte_nome": "Código Civil, art. 944, caput",
+     "fonte": "https://normas.leg.br/?urn=urn:lex:br:federal:lei:2002-01-10;10406"
+    }
+   ],
+   "verificacao": {
+    "em": "2026-12-09",
+    "como": "Trechos copiados do Informativo oficial do STJ nº 694; arts. 186, 927 e 944 copiados da compilação do Código Civil.",
+    "revisao_humana": null
+   }
+  },
+  {
+   "id": "sem-alteracoes",
+   "aba": "lei",
+   "tipo": "Evolução legislativa",
+   "titulo": "Arts. 185 a 188: nenhuma alteração desde 2002",
+   "resumo": "A compilação da Câmara não traz nota de alteração em nenhum dispositivo dos arts. 185 a 188; cada um deles foi conferido, por script, com a mesma redação na publicação original do Código (DOU de 11/01/2002). A única nota da compilação nesses artigos é a remissão \"Vide ADIs nºs 6.792 e 7.055\" no art. 186, que também aparece no art. 927; são ações do Supremo Tribunal Federal, cujo conteúdo não pôde ser conferido (veja os pendentes). O Código entrou em vigor um ano após a sua publicação (art. 2.044).",
+   "citacoes": [
+    {
+     "texto": "Art. 186. Aquele que, por ação ou omissão voluntária, negligência ou imprudência, violar direito e causar dano a outrem, ainda que exclusivamente moral, comete ato ilícito. (Vide ADIs nºs 6.792 e 7.055 )",
+     "fonte_nome": "Código Civil, art. 186 (com a nota da compilação)",
+     "fonte": "https://normas.leg.br/?urn=urn:lex:br:federal:lei:2002-01-10;10406"
+    },
+    {
+     "texto": "Art. 927. Aquele que, por ato ilícito (arts. 186 e 187), causar dano a outrem, fica obrigado a repará-lo. (Vide ADIs nºs 6.792 e 7.055 )",
+     "fonte_nome": "Código Civil, art. 927, caput (com a nota da compilação)",
+     "fonte": "https://normas.leg.br/?urn=urn:lex:br:federal:lei:2002-01-10;10406"
+    },
+    {
+     "texto": "Art. 2.044. Este Código entrará em vigor 1 (um) ano após a sua publicação.",
+     "fonte_nome": "Código Civil, art. 2.044",
+     "fonte": "https://normas.leg.br/?urn=urn:lex:br:federal:lei:2002-01-10;10406"
+    },
+    {
+     "texto": "Publicação Original [Lei nº 10.406 de 10/01/2002] [Diário Oficial da União de 11/01/2002] (p. 1, col. 1)",
+     "fonte_nome": "Normas.leg.br, metadados do Código Civil (publicação original)",
+     "fonte": "https://normas.leg.br/?urn=urn:lex:br:federal:lei:2002-01-10;10406"
+    }
+   ],
+   "verificacao": {
+    "em": "2026-12-09",
+    "como": "Compilação e publicação original de 2002 do Código Civil no Normas.leg.br, comparadas por script; arts. 186, 927 e 2.044 copiados da compilação.",
+    "revisao_humana": null
+   }
+  },
+  {
+   "id": "atos-licitos-185",
+   "aba": "lei",
+   "tipo": "Remissão",
+   "titulo": "Art. 185: qual é o \"Título anterior\"",
+   "resumo": "O art. 185 manda aplicar aos atos jurídicos lícitos que não sejam negócios jurídicos, no que couber, as disposições do Título anterior. Na estrutura do Código, o título anterior ao art. 185 é o Título I do Livro III, Do Negócio Jurídico, que vai do art. 104 ao art. 184 (disposições gerais, representação, condição, termo e encargo, defeitos e invalidade do negócio jurídico).",
+   "citacoes": [
+    {
+     "texto": "Art. 185. Aos atos jurídicos lícitos, que não sejam negócios jurídicos, aplicam-se, no que couber, as disposições do Título anterior.",
+     "fonte_nome": "Código Civil, art. 185",
+     "fonte": "https://normas.leg.br/?urn=urn:lex:br:federal:lei:2002-01-10;10406"
+    },
+    {
+     "texto": "TÍTULO I DO NEGÓCIO JURÍDICO CAPÍTULO I DISPOSIÇÕES GERAIS Art. 104.",
+     "fonte_nome": "Código Civil, abertura do Título I do Livro III",
+     "fonte": "https://normas.leg.br/?urn=urn:lex:br:federal:lei:2002-01-10;10406"
+    },
+    {
+     "texto": "Art. 184. Respeitada a intenção das partes, a invalidade parcial de um negócio jurídico não o prejudicará na parte válida, se esta for separável; a invalidade da obrigação principal implica a das obrigações acessórias, mas a destas não induz a da obrigação principal.",
+     "fonte_nome": "Código Civil, art. 184 (último artigo do Título I)",
+     "fonte": "https://normas.leg.br/?urn=urn:lex:br:federal:lei:2002-01-10;10406"
+    },
+    {
+     "texto": "TÍTULO II DOS ATOS JURÍDICOS LÍCITOS Art. 185.",
+     "fonte_nome": "Código Civil, Título II do Livro III",
+     "fonte": "https://normas.leg.br/?urn=urn:lex:br:federal:lei:2002-01-10;10406"
+    },
+    {
+     "texto": "CAPÍTULO II DA REPRESENTAÇÃO",
+     "fonte_nome": "Código Civil, Título I, Capítulo II",
+     "fonte": "https://normas.leg.br/?urn=urn:lex:br:federal:lei:2002-01-10;10406"
+    },
+    {
+     "texto": "CAPÍTULO III DA CONDIÇÃO, DO TERMO E DO ENCARGO",
+     "fonte_nome": "Código Civil, Título I, Capítulo III",
+     "fonte": "https://normas.leg.br/?urn=urn:lex:br:federal:lei:2002-01-10;10406"
+    },
+    {
+     "texto": "CAPÍTULO IV DOS DEFEITOS DO NEGÓCIO JURÍDICO",
+     "fonte_nome": "Código Civil, Título I, Capítulo IV",
+     "fonte": "https://normas.leg.br/?urn=urn:lex:br:federal:lei:2002-01-10;10406"
+    },
+    {
+     "texto": "CAPÍTULO V DA INVALIDADE DO NEGÓCIO JURÍDICO",
+     "fonte_nome": "Código Civil, Título I, Capítulo V",
+     "fonte": "https://normas.leg.br/?urn=urn:lex:br:federal:lei:2002-01-10;10406"
+    }
+   ],
+   "verificacao": {
+    "em": "2026-12-09",
+    "como": "Texto e títulos copiados da compilação do Código Civil no Normas.leg.br; o script de verificação confere que o Título I vai do art. 104 ao 184.",
+    "revisao_humana": null
+   }
+  },
+  {
+   "id": "obrigacao-de-reparar",
+   "aba": "lei",
+   "tipo": "Remissão",
+   "titulo": "Do ato ilícito à indenização: arts. 186, 187, 927, 944, 945 e 398",
+   "resumo": "Os arts. 186 e 187 dizem o que é ato ilícito; a consequência está na Parte Especial: aquele que, por ato ilícito (arts. 186 e 187), causar dano a outrem fica obrigado a repará-lo (art. 927). Haverá obrigação de reparar o dano, independentemente de culpa, nos casos especificados em lei ou quando a atividade normalmente desenvolvida pelo autor do dano implicar, por sua natureza, risco para os direitos de outrem (art. 927, parágrafo único). A indenização mede-se pela extensão do dano, e o juiz pode reduzi-la equitativamente se houver excessiva desproporção entre a gravidade da culpa e o dano (art. 944); se a vítima tiver concorrido culposamente para o evento danoso, sua indenização será fixada levando em conta a gravidade de sua culpa em confronto com a do autor do dano (art. 945). Nas obrigações provenientes de ato ilícito, considera-se o devedor em mora desde que o praticou (art. 398).",
+   "citacoes": [
+    {
+     "texto": "Art. 186. Aquele que, por ação ou omissão voluntária, negligência ou imprudência, violar direito e causar dano a outrem, ainda que exclusivamente moral, comete ato ilícito.",
+     "fonte_nome": "Código Civil, art. 186",
+     "fonte": "https://normas.leg.br/?urn=urn:lex:br:federal:lei:2002-01-10;10406"
+    },
+    {
+     "texto": "Art. 187. Também comete ato ilícito o titular de um direito que, ao exercê-lo, excede manifestamente os limites impostos pelo seu fim econômico ou social, pela boa-fé ou pelos bons costumes.",
+     "fonte_nome": "Código Civil, art. 187",
+     "fonte": "https://normas.leg.br/?urn=urn:lex:br:federal:lei:2002-01-10;10406"
+    },
+    {
+     "texto": "Art. 927. Aquele que, por ato ilícito (arts. 186 e 187), causar dano a outrem, fica obrigado a repará-lo. (Vide ADIs nºs 6.792 e 7.055 ) Parágrafo único. Haverá obrigação de reparar o dano, independentemente de culpa, nos casos especificados em lei, ou quando a atividade normalmente desenvolvida pelo autor do dano implicar, por sua natureza, risco para os direitos de outrem.",
+     "fonte_nome": "Código Civil, art. 927",
+     "fonte": "https://normas.leg.br/?urn=urn:lex:br:federal:lei:2002-01-10;10406"
+    },
+    {
+     "texto": "Art. 944. A indenização mede-se pela extensão do dano. Parágrafo único. Se houver excessiva desproporção entre a gravidade da culpa e o dano, poderá o juiz reduzir, eqüitativamente, a indenização.",
+     "fonte_nome": "Código Civil, art. 944",
+     "fonte": "https://normas.leg.br/?urn=urn:lex:br:federal:lei:2002-01-10;10406"
+    },
+    {
+     "texto": "Art. 945. Se a vítima tiver concorrido culposamente para o evento danoso, a sua indenização será fixada tendo-se em conta a gravidade de sua culpa em confronto com a do autor do dano.",
+     "fonte_nome": "Código Civil, art. 945",
+     "fonte": "https://normas.leg.br/?urn=urn:lex:br:federal:lei:2002-01-10;10406"
+    },
+    {
+     "texto": "Art. 398. Nas obrigações provenientes de ato ilícito, considera-se o devedor em mora, desde que o praticou.",
+     "fonte_nome": "Código Civil, art. 398",
+     "fonte": "https://normas.leg.br/?urn=urn:lex:br:federal:lei:2002-01-10;10406"
+    }
+   ],
+   "verificacao": {
+    "em": "2026-12-09",
+    "como": "Textos copiados da compilação do Código Civil no Normas.leg.br.",
+    "revisao_humana": null
+   }
+  },
+  {
+   "id": "excludentes-188",
+   "aba": "lei",
+   "tipo": "Remissão",
+   "titulo": "Art. 188 e o dever de indenizar mesmo sem ilicitude (arts. 929 e 930) e a defesa da posse (art. 1.210, § 1º)",
+   "resumo": "O art. 188 diz que não constituem atos ilícitos os praticados em legítima defesa ou no exercício regular de um direito reconhecido (I) e a deterioração ou destruição da coisa alheia, ou a lesão a pessoa, a fim de remover perigo iminente (II); neste último caso, o ato só é legítimo quando as circunstâncias o tornarem absolutamente necessário, sem exceder os limites do indispensável para a remoção do perigo (parágrafo único). Na responsabilidade civil, o Código dá efeitos a essas hipóteses: se a pessoa lesada, ou o dono da coisa, no caso do inciso II do art. 188, não forem culpados do perigo, terão direito à indenização do prejuízo que sofreram (art. 929); se o perigo ocorrer por culpa de terceiro, o autor do dano terá ação regressiva contra ele para haver o que tiver ressarcido ao lesado (art. 930), e a mesma ação competirá contra aquele em defesa de quem se causou o dano (art. 930, parágrafo único, que remete ao art. 188, I). Na posse, o possuidor turbado ou esbulhado pode manter-se ou restituir-se por sua própria força, contanto que o faça logo, e os atos de defesa ou de desforço não podem ir além do indispensável à manutenção ou restituição da posse (art. 1.210, § 1º).",
+   "citacoes": [
+    {
+     "texto": "Art. 188. Não constituem atos ilícitos: I - os praticados em legítima defesa ou no exercício regular de um direito reconhecido; II - a deterioração ou destruição da coisa alheia, ou a lesão a pessoa, a fim de remover perigo iminente. Parágrafo único. No caso do inciso II, o ato será legítimo somente quando as circunstâncias o tornarem absolutamente necessário, não excedendo os limites do indispensável para a remoção do perigo.",
+     "fonte_nome": "Código Civil, art. 188",
+     "fonte": "https://normas.leg.br/?urn=urn:lex:br:federal:lei:2002-01-10;10406"
+    },
+    {
+     "texto": "Art. 929. Se a pessoa lesada, ou o dono da coisa, no caso do inciso II do art. 188, não forem culpados do perigo, assistir-lhes-á direito à indenização do prejuízo que sofreram.",
+     "fonte_nome": "Código Civil, art. 929",
+     "fonte": "https://normas.leg.br/?urn=urn:lex:br:federal:lei:2002-01-10;10406"
+    },
+    {
+     "texto": "Art. 930. No caso do inciso II do art. 188, se o perigo ocorrer por culpa de terceiro, contra este terá o autor do dano ação regressiva para haver a importância que tiver ressarcido ao lesado. Parágrafo único. A mesma ação competirá contra aquele em defesa de quem se causou o dano (art. 188, inciso I).",
+     "fonte_nome": "Código Civil, art. 930",
+     "fonte": "https://normas.leg.br/?urn=urn:lex:br:federal:lei:2002-01-10;10406"
+    },
+    {
+     "texto": "§ 1º O possuidor turbado, ou esbulhado, poderá manter-se ou restituir-se por sua própria força, contanto que o faça logo; os atos de defesa, ou de desforço, não podem ir além do indispensável à manutenção, ou restituição da posse.",
+     "fonte_nome": "Código Civil, art. 1.210, § 1º",
+     "fonte": "https://normas.leg.br/?urn=urn:lex:br:federal:lei:2002-01-10;10406"
+    }
+   ],
+   "interpretacao": "A ordem dos artigos ajuda na prova: o art. 188, II, afasta a ilicitude do ato praticado em estado de necessidade, mas os arts. 929 e 930 mostram que isso não elimina, por si, o dever de indenizar o lesado que não causou o perigo.",
+   "verificacao": {
+    "em": "2026-12-09",
+    "como": "Textos copiados da compilação do Código Civil no Normas.leg.br.",
+    "revisao_humana": null
+   }
+  },
+  {
+   "id": "limites-exercicio-187",
+   "aba": "lei",
+   "tipo": "Remissão",
+   "titulo": "Os critérios do art. 187 em outros artigos do Código (arts. 113, 422 e 1.228, §§ 1º e 2º)",
+   "resumo": "O art. 187 considera ato ilícito o exercício de um direito que exceda manifestamente os limites impostos pelo seu fim econômico ou social, pela boa-fé ou pelos bons costumes. Os mesmos critérios aparecem em outros pontos do Código: os negócios jurídicos devem ser interpretados conforme a boa-fé e os usos do lugar de sua celebração (art. 113); os contratantes devem guardar, na conclusão e na execução do contrato, os princípios de probidade e boa-fé (art. 422); o direito de propriedade deve ser exercido em consonância com as suas finalidades econômicas e sociais (art. 1.228, § 1º), e são defesos os atos que não trazem ao proprietário qualquer comodidade ou utilidade e sejam animados pela intenção de prejudicar outrem (art. 1.228, § 2º).",
+   "citacoes": [
+    {
+     "texto": "Art. 187. Também comete ato ilícito o titular de um direito que, ao exercê-lo, excede manifestamente os limites impostos pelo seu fim econômico ou social, pela boa-fé ou pelos bons costumes.",
+     "fonte_nome": "Código Civil, art. 187",
+     "fonte": "https://normas.leg.br/?urn=urn:lex:br:federal:lei:2002-01-10;10406"
+    },
+    {
+     "texto": "Art. 113. Os negócios jurídicos devem ser interpretados conforme a boa-fé e os usos do lugar de sua celebração.",
+     "fonte_nome": "Código Civil, art. 113, caput",
+     "fonte": "https://normas.leg.br/?urn=urn:lex:br:federal:lei:2002-01-10;10406"
+    },
+    {
+     "texto": "Art. 422. Os contratantes são obrigados a guardar, assim na conclusão do contrato, como em sua execução, os princípios de probidade e boa-fé.",
+     "fonte_nome": "Código Civil, art. 422",
+     "fonte": "https://normas.leg.br/?urn=urn:lex:br:federal:lei:2002-01-10;10406"
+    },
+    {
+     "texto": "§ 1º O direito de propriedade deve ser exercido em consonância com as suas finalidades econômicas e sociais e de modo que sejam preservados, de conformidade com o estabelecido em lei especial, a flora, a fauna, as belezas naturais, o equilíbrio ecológico e o patrimônio histórico e artístico, bem como evitada a poluição do ar e das águas. § 2º São defesos os atos que não trazem ao proprietário qualquer comodidade, ou utilidade, e sejam animados pela intenção de prejudicar outrem.",
+     "fonte_nome": "Código Civil, art. 1.228, §§ 1º e 2º",
+     "fonte": "https://normas.leg.br/?urn=urn:lex:br:federal:lei:2002-01-10;10406"
+    }
+   ],
+   "verificacao": {
+    "em": "2026-12-09",
+    "como": "Textos copiados da compilação do Código Civil no Normas.leg.br.",
+    "revisao_humana": null
+   }
+  },
+  {
+   "id": "dano-moral-personalidade",
+   "aba": "lei",
+   "tipo": "Remissão",
+   "titulo": "Dano \"exclusivamente moral\" (art. 186) e direitos da personalidade (arts. 12 e 52)",
+   "resumo": "O art. 186 considera ato ilícito violar direito e causar dano a outrem, ainda que exclusivamente moral. No capítulo dos direitos da personalidade, o Código permite exigir que cesse a ameaça ou a lesão a direito da personalidade e reclamar perdas e danos, sem prejuízo de outras sanções previstas em lei; em se tratando de morto, têm legitimação o cônjuge sobrevivente ou qualquer parente em linha reta, ou colateral até o quarto grau (art. 12). Essa proteção aplica-se às pessoas jurídicas, no que couber (art. 52).",
+   "citacoes": [
+    {
+     "texto": "Art. 186. Aquele que, por ação ou omissão voluntária, negligência ou imprudência, violar direito e causar dano a outrem, ainda que exclusivamente moral, comete ato ilícito.",
+     "fonte_nome": "Código Civil, art. 186",
+     "fonte": "https://normas.leg.br/?urn=urn:lex:br:federal:lei:2002-01-10;10406"
+    },
+    {
+     "texto": "Art. 12. Pode-se exigir que cesse a ameaça, ou a lesão, a direito da personalidade, e reclamar perdas e danos, sem prejuízo de outras sanções previstas em lei. Parágrafo único. Em se tratando de morto, terá legitimação para requerer a medida prevista neste artigo o cônjuge sobrevivente, ou qualquer parente em linha reta, ou colateral até o quarto grau.",
+     "fonte_nome": "Código Civil, art. 12",
+     "fonte": "https://normas.leg.br/?urn=urn:lex:br:federal:lei:2002-01-10;10406"
+    },
+    {
+     "texto": "Art. 52. Aplica-se às pessoas jurídicas, no que couber, a proteção dos direitos da personalidade.",
+     "fonte_nome": "Código Civil, art. 52",
+     "fonte": "https://normas.leg.br/?urn=urn:lex:br:federal:lei:2002-01-10;10406"
+    }
+   ],
+   "verificacao": {
+    "em": "2026-12-09",
+    "como": "Textos copiados da compilação do Código Civil no Normas.leg.br.",
+    "revisao_humana": null
+   }
+  }
+ ],
+ "pendentes": [
+  {
+   "o_que": "ADIs nºs 6.792 e 7.055 (STF), indicadas pela compilação no art. 186 (e no art. 927)",
+   "motivo": "O portal do STF recusa acessos automatizados vindos do servidor desta verificação; o objeto e o resultado dessas ações não foram conferidos, por isso nada se afirma sobre elas além da remissão da compilação."
+  },
+  {
+   "o_que": "Enunciados das Jornadas de Direito Civil do CJF (doutrina) sobre os arts. 185 a 188",
+   "motivo": "O portal do CJF abre, mas o conteúdo dos enunciados não carrega em acesso automatizado (teste de 09/12/2026, inclusive com navegador headless); nenhum enunciado foi conferido literalmente."
+  },
+  {
+   "o_que": "Doutrina com nome de autor, obra e página",
+   "motivo": "O Informativo 680 cita doutrina entre aspas sem nomear autor ou obra; só entra quando o trecho for conferido na obra ou em decisão oficial que a identifique."
+  },
+  {
+   "o_que": "Outros informativos e temas do STJ já baixados sobre estes artigos (Informativos nºs 539, 551, 586, 598, 643, 734, 796 e 844, entre outros; Temas 793 e 1156)",
+   "motivo": "Ficaram de fora pelo limite desta etapa (no máximo três informativos e dois temas por arquivo); não foram revisados para publicação."
+  },
+  {
+   "o_que": "Íntegra dos acórdãos citados (REsp 1.879.503-RJ, REsp 1.444.469-DF, REsp 1.512.001-SP e REsp 1.419.697/RS)",
+   "motivo": "Os acórdãos e as buscas de jurisprudência do STJ ficam atrás do bloqueio automático do tribunal; foram usados só as páginas oficiais dos temas e os Informativos de Jurisprudência."
+  },
+  {
+   "o_que": "Súmulas do STF",
+   "motivo": "O portal do STF recusa acessos automatizados vindos do servidor desta verificação."
+  },
+  {
+   "o_que": "Súmulas do STJ aprovadas depois de 05/12/2025",
+   "motivo": "O documento oficial \"Enunciados das Súmulas do STJ\" usado nesta verificação foi gerado em 05/12/2025; súmulas posteriores, se houver, não foram conferidas."
+  },
+  {
+   "o_que": "Alterações do Código Civil posteriores a dezembro de 2024",
+   "motivo": "A compilação da Câmara usada (metadados: modificada em 28/06/2024) traz notas de alteração até a Lei nº 15.068, de 23/12/2024. Se lei posterior tiver mudado algum dos arts. 185 a 188, a mudança não aparece aqui; o texto compilado do Planalto, que serviria de comparação, não pôde ser aberto."
+  }
+ ]
+}

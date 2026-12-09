@@ -1,0 +1,919 @@
+{
+ "id": "cc-104",
+ "lei": "Código Civil (Lei nº 10.406, de 10 de janeiro de 2002)",
+ "local": "Parte Geral · Livro III — Dos Fatos Jurídicos · Título I — Do Negócio Jurídico · Capítulo I — Disposições Gerais",
+ "artigo": "Arts. 104 a 114",
+ "rubrica": "Do Negócio Jurídico — Disposições Gerais",
+ "tema_jurimetria": null,
+ "texto": {
+  "fonte": "Compilação do Código Civil feita pela Câmara dos Deputados, publicada no portal Normas.leg.br",
+  "url": "https://normas.leg.br/?urn=urn:lex:br:federal:lei:2002-01-10;10406",
+  "documento_atualizado_em": "2024-06-28",
+  "consultado_em": "2026-12-08",
+  "aviso": "Compilações não têm valor oficial: o texto que vale é o publicado no Diário Oficial da União. O texto compilado do Planalto não pôde ser aberto nesta verificação. A compilação consultada traz notas de alteração até a Lei nº 15.068, de 23/12/2024; mudanças posteriores no Código, se houver, não aparecem nela. O nome do tema junta o título e o capítulo do próprio Código (Título I, Do Negócio Jurídico; Capítulo I, Disposições Gerais).",
+  "dispositivos": [
+   {
+    "rotulo": "caput",
+    "texto": "Art. 104. A validade do negócio jurídico requer:",
+    "alteracao": "",
+    "referencia": "art. 104, caput"
+   },
+   {
+    "rotulo": "I",
+    "texto": "I - agente capaz;",
+    "alteracao": "",
+    "referencia": "art. 104, I"
+   },
+   {
+    "rotulo": "II",
+    "texto": "II - objeto lícito, possível, determinado ou determinável;",
+    "alteracao": "",
+    "referencia": "art. 104, II"
+   },
+   {
+    "rotulo": "III",
+    "texto": "III - forma prescrita ou não defesa em lei.",
+    "alteracao": "",
+    "referencia": "art. 104, III"
+   },
+   {
+    "rotulo": "caput",
+    "texto": "Art. 105. A incapacidade relativa de uma das partes não pode ser invocada pela outra em benefício próprio, nem aproveita aos co-interessados capazes, salvo se, neste caso, for indivisível o objeto do direito ou da obrigação comum.",
+    "alteracao": "",
+    "referencia": "art. 105"
+   },
+   {
+    "rotulo": "caput",
+    "texto": "Art. 106. A impossibilidade inicial do objeto não invalida o negócio jurídico se for relativa, ou se cessar antes de realizada a condição a que ele estiver subordinado.",
+    "alteracao": "",
+    "referencia": "art. 106"
+   },
+   {
+    "rotulo": "caput",
+    "texto": "Art. 107. A validade da declaração de vontade não dependerá de forma especial, senão quando a lei expressamente a exigir.",
+    "alteracao": "",
+    "referencia": "art. 107"
+   },
+   {
+    "rotulo": "caput",
+    "texto": "Art. 108. Não dispondo a lei em contrário, a escritura pública é essencial à validade dos negócios jurídicos que visem à constituição, transferência, modificação ou renúncia de direitos reais sobre imóveis de valor superior a trinta vezes o maior salário mínimo vigente no País.",
+    "alteracao": "",
+    "referencia": "art. 108"
+   },
+   {
+    "rotulo": "caput",
+    "texto": "Art. 109. No negócio jurídico celebrado com a cláusula de não valer sem instrumento público, este é da substância do ato.",
+    "alteracao": "",
+    "referencia": "art. 109"
+   },
+   {
+    "rotulo": "caput",
+    "texto": "Art. 110. A manifestação de vontade subsiste ainda que o seu autor haja feito a reserva mental de não querer o que manifestou, salvo se dela o destinatário tinha conhecimento.",
+    "alteracao": "",
+    "referencia": "art. 110"
+   },
+   {
+    "rotulo": "caput",
+    "texto": "Art. 111. O silêncio importa anuência, quando as circunstâncias ou os usos o autorizarem, e não for necessária a declaração de vontade expressa.",
+    "alteracao": "",
+    "referencia": "art. 111"
+   },
+   {
+    "rotulo": "caput",
+    "texto": "Art. 112. Nas declarações de vontade se atenderá mais à intenção nelas consubstanciada do que ao sentido literal da linguagem.",
+    "alteracao": "",
+    "referencia": "art. 112"
+   },
+   {
+    "rotulo": "caput",
+    "texto": "Art. 113. Os negócios jurídicos devem ser interpretados conforme a boa-fé e os usos do lugar de sua celebração.",
+    "alteracao": "",
+    "referencia": "art. 113, caput"
+   },
+   {
+    "rotulo": "§ 1º",
+    "texto": "§ 1º A interpretação do negócio jurídico deve lhe atribuir o sentido que:",
+    "alteracao": "",
+    "referencia": "art. 113, § 1º",
+    "alteracao_paragrafo": "Parágrafo acrescido pela Lei nº 13.874, de 20/9/2019 (a compilação traz esta nota no fim do parágrafo)"
+   },
+   {
+    "rotulo": "I",
+    "texto": "I - for confirmado pelo comportamento das partes posterior à celebração do negócio;",
+    "alteracao": "",
+    "referencia": "art. 113, § 1º, I"
+   },
+   {
+    "rotulo": "II",
+    "texto": "II - corresponder aos usos, costumes e práticas do mercado relativas ao tipo de negócio;",
+    "alteracao": "",
+    "referencia": "art. 113, § 1º, II"
+   },
+   {
+    "rotulo": "III",
+    "texto": "III - corresponder à boa-fé;",
+    "alteracao": "",
+    "referencia": "art. 113, § 1º, III"
+   },
+   {
+    "rotulo": "IV",
+    "texto": "IV - for mais benéfico à parte que não redigiu o dispositivo, se identificável; e",
+    "alteracao": "",
+    "referencia": "art. 113, § 1º, IV"
+   },
+   {
+    "rotulo": "V",
+    "texto": "V - corresponder a qual seria a razoável negociação das partes sobre a questão discutida, inferida das demais disposições do negócio e da racionalidade econômica das partes, consideradas as informações disponíveis no momento de sua celebração.",
+    "alteracao": "Parágrafo acrescido pela Lei nº 13.874, de 20/9/2019",
+    "referencia": "art. 113, § 1º, V"
+   },
+   {
+    "rotulo": "§ 2º",
+    "texto": "§ 2º As partes poderão livremente pactuar regras de interpretação, de preenchimento de lacunas e de integração dos negócios jurídicos diversas daquelas previstas em lei.",
+    "alteracao": "Parágrafo acrescido pela Lei nº 13.874, de 20/9/2019",
+    "referencia": "art. 113, § 2º"
+   },
+   {
+    "rotulo": "caput",
+    "texto": "Art. 114. Os negócios jurídicos benéficos e a renúncia interpretam-se estritamente.",
+    "alteracao": "",
+    "referencia": "art. 114"
+   }
+  ]
+ },
+ "alteracoes": [
+  {
+   "lei": "Lei nº 13.874/2019",
+   "data": "2019-09-20",
+   "o_que": "Acrescentou os §§ 1º (cinco critérios para a interpretação do negócio jurídico) e 2º (liberdade das partes para pactuar regras de interpretação, de preenchimento de lacunas e de integração) ao art. 113. Foi a única alteração nos arts. 104 a 114 desde 2002.",
+   "publicacao_dou": "2019-09-20",
+   "vigencia": "na data da publicação"
+  }
+ ],
+ "sumulas": [
+  {
+   "tribunal": "STJ",
+   "numero": 181,
+   "texto": "É admissível ação declaratória, visando a obter certeza quanto a exata interpretação de cláusula contratual.",
+   "dados": "CORTE ESPECIAL, julgado em 05/02/1997, DJ 17/02/1997, p. 2231",
+   "tema": "Ação declaratória sobre a interpretação de cláusula contratual",
+   "fonte": "https://www.stj.jus.br/docs_internet/jurisprudencia/tematica/download/SU/Verbetes/VerbetesSTJ.pdf",
+   "verificacao": {
+    "em": "2026-12-08",
+    "como": "Texto copiado do documento oficial \"Enunciados das Súmulas do STJ\" (arquivo gerado em 05/12/2025).",
+    "revisao_humana": null
+   }
+  },
+  {
+   "tribunal": "STJ",
+   "numero": 5,
+   "texto": "A simples interpretação de clausula contratual não enseja recurso especial.",
+   "dados": "CORTE ESPECIAL, julgado em 10/05/1990, DJ 21/05/1990, p. 4407",
+   "tema": "Interpretação de cláusula contratual e recurso especial",
+   "observacao": "Súmula de processo: trata do cabimento do recurso especial, não de como interpretar o negócio. A grafia \"clausula\", sem acento, é a do documento oficial.",
+   "fonte": "https://www.stj.jus.br/docs_internet/jurisprudencia/tematica/download/SU/Verbetes/VerbetesSTJ.pdf",
+   "verificacao": {
+    "em": "2026-12-08",
+    "como": "Texto copiado do documento oficial \"Enunciados das Súmulas do STJ\" (arquivo gerado em 05/12/2025).",
+    "revisao_humana": null
+   }
+  }
+ ],
+ "temas": [],
+ "notas": [
+  {
+   "id": "forma-tacita-concludente",
+   "aba": "doutrina",
+   "tipo": "Fundamentação do STJ",
+   "titulo": "Liberdade de forma, manifestação tácita e comportamento concludente (arts. 107 e 111)",
+   "resumo": "No REsp 1.881.149-DF (Terceira Turma, julgado em 01/06/2021), o STJ explica que a forma do negócio jurídico é o modo pelo qual a vontade é exteriorizada e que vigora o princípio da liberdade de forma (art. 107): salvo quando a lei requerer expressamente forma especial, a declaração de vontade pode operar de forma expressa, tácita ou mesmo pelo silêncio (art. 111). A manifestação tácita configura-se pelo chamado comportamento concludente, quando as circunstâncias evidenciam a intenção da parte de anuir com o negócio, e sua existência se analisa pela boa-fé objetiva na vertente hermenêutica. A exigência legal de forma especial é questão do plano da validade (art. 166, IV), mas, para o tribunal, a alegação de nulidade pode se revelar abusiva por contrariar a boa-fé objetiva, como nas figuras da vedação ao comportamento contraditório (nemo potest venire contra factum proprium) e de que a ninguém é dado beneficiar-se da própria torpeza. No caso, a franqueada que não assinou o contrato, mas recebeu treinamento, utilizou a marca, instalou as franquias e pagou as contraprestações, não pôde invocar a nulidade por falta da forma prevista no art. 6º da revogada Lei nº 8.955/1994.",
+   "citacoes": [
+    {
+     "texto": "REsp 1.881.149-DF, Rel. Min. Nancy Andrighi, Terceira Turma, por unanimidade, julgado em 01/06/2021.",
+     "fonte_nome": "STJ, Informativo de Jurisprudência nº 699 (REsp 1.881.149-DF, cabeçalho do julgado)",
+     "fonte": "https://processo.stj.jus.br/jurisprudencia/externo/informativo/?acao=pesquisarumaedicao&livre=0699.cod."
+    },
+    {
+     "texto": "É válido o contrato de franquia, ainda que não assinado pela franqueada, quando o comportamento das partes demonstra a aceitação tácita.",
+     "fonte_nome": "STJ, Informativo de Jurisprudência nº 699 (REsp 1.881.149-DF, destaque)",
+     "fonte": "https://processo.stj.jus.br/jurisprudencia/externo/informativo/?acao=pesquisarumaedicao&livre=0699.cod."
+    },
+    {
+     "texto": "A forma do negócio jurídico é o modo pelo qual a vontade é exteriorizada. No ordenamento jurídico pátrio, vigora o princípio da liberdade de forma (art. 107 do CC/2002). Isto é, salvo quando a lei requerer expressamente forma especial, a declaração de vontade pode operar de forma expressa, tácita ou mesmo pelo silêncio (art. 111 do CC/2002).",
+     "fonte_nome": "STJ, Informativo de Jurisprudência nº 699 (REsp 1.881.149-DF)",
+     "fonte": "https://processo.stj.jus.br/jurisprudencia/externo/informativo/?acao=pesquisarumaedicao&livre=0699.cod."
+    },
+    {
+     "texto": "A manifestação de vontade tácita configura-se pela presença do denominado comportamento concludente. Ou seja, quando as circunstâncias evidenciam a intenção da parte de anuir com o negócio. A análise da sua existência dá-se por meio da aplicação da boa-fé objetiva na vertente hermenêutica.",
+     "fonte_nome": "STJ, Informativo de Jurisprudência nº 699 (REsp 1.881.149-DF)",
+     "fonte": "https://processo.stj.jus.br/jurisprudencia/externo/informativo/?acao=pesquisarumaedicao&livre=0699.cod."
+    },
+    {
+     "texto": "A exigência legal de forma especial é questão atinente ao plano da validade do negócio (art. 166, IV, do CC/2002). Todavia, a alegação de nulidade pode se revelar abusiva por contrariar a boa-fé objetiva na sua função limitadora do exercício de direito subjetivo ou mesmo mitigadora do rigor legis. A proibição à contraditoriedade desleal no exercício de direitos manifesta-se nas figuras da vedação ao comportamento contraditório (nemo potest venire contra factum proprium) e de que a ninguém é dado beneficiar-se da própria torpeza (nemo auditur propriam turpitudinem allegans).",
+     "fonte_nome": "STJ, Informativo de Jurisprudência nº 699 (REsp 1.881.149-DF)",
+     "fonte": "https://processo.stj.jus.br/jurisprudencia/externo/informativo/?acao=pesquisarumaedicao&livre=0699.cod."
+    },
+    {
+     "texto": "No particular, a franqueadora enviou à franqueada o instrumento contratual de franquia. Esta, embora não tenha assinado e restituído o documento àquela, colocou em prática os termos contratados, tendo recebido treinamento, utilizado a sua marca e instalado as franquias. Inclusive, pagou à franqueadora as contraprestações estabelecidas no contrato. Assim, a alegação de nulidade por vício formal configura-se comportamento contraditório com a conduta praticada anteriormente. Por essa razão, a boa-fé tem força para impedir a invocação de nulidade do contrato de franquia por inobservância da forma que era prevista no art. 6º da revogada Lei n. 8.955/1994.",
+     "fonte_nome": "STJ, Informativo de Jurisprudência nº 699 (REsp 1.881.149-DF)",
+     "fonte": "https://processo.stj.jus.br/jurisprudencia/externo/informativo/?acao=pesquisarumaedicao&livre=0699.cod."
+    },
+    {
+     "texto": "Art. 107. A validade da declaração de vontade não dependerá de forma especial, senão quando a lei expressamente a exigir.",
+     "fonte_nome": "Código Civil, art. 107",
+     "fonte": "https://normas.leg.br/?urn=urn:lex:br:federal:lei:2002-01-10;10406"
+    },
+    {
+     "texto": "Art. 111. O silêncio importa anuência, quando as circunstâncias ou os usos o autorizarem, e não for necessária a declaração de vontade expressa.",
+     "fonte_nome": "Código Civil, art. 111",
+     "fonte": "https://normas.leg.br/?urn=urn:lex:br:federal:lei:2002-01-10;10406"
+    },
+    {
+     "texto": "IV - não revestir a forma prescrita em lei;",
+     "fonte_nome": "Código Civil, art. 166, IV",
+     "fonte": "https://normas.leg.br/?urn=urn:lex:br:federal:lei:2002-01-10;10406"
+    }
+   ],
+   "verificacao": {
+    "em": "2026-12-08",
+    "como": "Trechos copiados do Informativo oficial do STJ nº 699; textos de lei copiados da compilação do Código Civil no Normas.leg.br.",
+    "revisao_humana": null
+   }
+  },
+  {
+   "id": "art108-valor-fisco",
+   "aba": "jurisprudencia",
+   "tipo": "Entendimento do STJ (informativo)",
+   "titulo": "Art. 108: qual valor do imóvel se considera para exigir escritura pública",
+   "resumo": "No REsp 1.099.480-MG (julgado em 2/12/2014, DJe 25/5/2015), o STJ decidiu que, para saber se o imóvel ultrapassa o patamar do art. 108 (trinta vezes o maior salário mínimo), deve-se considerar o valor atribuído pelo Fisco, e não o declarado pelos particulares no contrato de compra e venda. O tribunal afirmou que essa interpretação é mais consentânea com a finalidade da norma, que é conferir maior segurança jurídica aos negócios que envolvem imóveis; que o art. 108 se refere ao valor do imóvel, e não ao preço do negócio, de modo que, havendo disparidade, prevalece o valor do imóvel; e que a avaliação da Fazenda Pública para apurar o valor venal se baseia em critérios objetivos, previstos em lei.",
+   "citacoes": [
+    {
+     "texto": "Para a aferição do valor do imóvel para fins de enquadramento no patamar definido no art. 108 do CC - o qual exige escritura pública para os negócios jurídicos acima de trinta salários mínimos -, deve-se considerar o valor atribuído pelo Fisco, e não o declarado pelos particulares no contrato de compra e venda. De fato, essa interpretação do art. 108 do CC é mais consentânea com a finalidade da referida norma, que é justamente conferir maior segurança jurídica aos negócios que envolvem bem imóveis.",
+     "fonte_nome": "STJ, Informativo de Jurisprudência nº 562 (REsp 1.099.480-MG)",
+     "fonte": "https://processo.stj.jus.br/jurisprudencia/externo/informativo/?acao=pesquisarumaedicao&livre=0562.cod."
+    },
+    {
+     "texto": "Ressalte-se ainda que o art. 108 do CC, ao prescrever a escritura pública como essencial à validade dos negócios jurídicos que objetivem a constituição, transferência, modificação ou renúncia de direitos reais sobre imóveis de valor superior a trinta salários mínimos, refere-se ao valor do imóvel e não ao preço do negócio. Assim, havendo disparidade entre ambos, é aquele que deve ser levado em conta para efeito de aplicação da ressalva prevista na parte final desse dispositivo legal.",
+     "fonte_nome": "STJ, Informativo de Jurisprudência nº 562 (REsp 1.099.480-MG)",
+     "fonte": "https://processo.stj.jus.br/jurisprudencia/externo/informativo/?acao=pesquisarumaedicao&livre=0562.cod."
+    },
+    {
+     "texto": "Destaque-se, finalmente, que a avaliação levada a termo pela Fazenda Pública para fins de apuração do valor venal do imóvel é baseada em critérios objetivos, previstos em lei, os quais admitem aos interessados o conhecimento das circunstâncias consideradas na formação do quantum atribuído ao bem. REsp 1.099.480-MG, Rel. Min. Marco Buzzi, julgado em 2/12/2014, DJe 25/5/2015.",
+     "fonte_nome": "STJ, Informativo de Jurisprudência nº 562 (REsp 1.099.480-MG)",
+     "fonte": "https://processo.stj.jus.br/jurisprudencia/externo/informativo/?acao=pesquisarumaedicao&livre=0562.cod."
+    },
+    {
+     "texto": "Art. 108. Não dispondo a lei em contrário, a escritura pública é essencial à validade dos negócios jurídicos que visem à constituição, transferência, modificação ou renúncia de direitos reais sobre imóveis de valor superior a trinta vezes o maior salário mínimo vigente no País.",
+     "fonte_nome": "Código Civil, art. 108",
+     "fonte": "https://normas.leg.br/?urn=urn:lex:br:federal:lei:2002-01-10;10406"
+    }
+   ],
+   "verificacao": {
+    "em": "2026-12-08",
+    "como": "Trechos copiados do Informativo oficial do STJ nº 562; art. 108 copiado da compilação do Código Civil.",
+    "revisao_humana": null
+   }
+  },
+  {
+   "id": "procuracao-forma-publica",
+   "aba": "jurisprudencia",
+   "tipo": "Entendimento do STJ (informativo)",
+   "titulo": "Procuração para negócio que exige escritura pública: a mesma forma pública",
+   "resumo": "No REsp 1.894.758-DF (Quarta Turma, por maioria, julgado em 19/10/2021), o STJ partiu dos arts. 104, 108 e 166 do Código Civil para decidir que a procuração para transferir imóvel de valor superior ao teto legal deve ter necessariamente a mesma forma pública exigida para o ato, em atenção ao princípio da simetria da forma, porque é nulo o negócio que não reveste a forma prescrita em lei (art. 166, IV). Apoiou-se também no art. 657, segundo o qual a outorga do mandato está sujeita à forma exigida por lei para o ato a ser praticado, regra que, para o tribunal, inovou em relação ao art. 1.291 do Código de 1916. Com maior razão a forma pública vale para a procuração em causa própria (art. 685), que é irrevogável, não se extingue pela morte de qualquer das partes e dispensa o mandatário de prestar contas. O informativo registra que essa procuração, por si só, não formaliza a transferência da propriedade, que depende de escritura pública e registro imobiliário, mas opera a transmissão do direito formativo de dispor da propriedade.",
+   "citacoes": [
+    {
+     "texto": "REsp 1.894.758-DF, Rel. Min. Luis Felipe Salomão, Rel. Acd. Min. Maria Isabel Gallotti, Quarta Turma, por maioria, julgado em 19/10/2021.",
+     "fonte_nome": "STJ, Informativo de Jurisprudência nº 715 (REsp 1.894.758-DF, cabeçalho do julgado)",
+     "fonte": "https://processo.stj.jus.br/jurisprudencia/externo/informativo/?acao=pesquisarumaedicao&livre=0715.cod."
+    },
+    {
+     "texto": "Dispõe o artigo 104 do Código Civil que \"A validade do negócio jurídico requer agente capaz; objeto lícito, possível, determinado ou determinável; e forma prescrita ou não defesa em lei\"",
+     "fonte_nome": "STJ, Informativo de Jurisprudência nº 715 (REsp 1.894.758-DF)",
+     "fonte": "https://processo.stj.jus.br/jurisprudencia/externo/informativo/?acao=pesquisarumaedicao&livre=0715.cod."
+    },
+    {
+     "texto": "Já no artigo 166 a lei esclarece que é nulo o negócio jurídico quando não revestir a forma prescrita em lei e/ou for preterida alguma solenidade que a lei considere essencial para a sua validade.",
+     "fonte_nome": "STJ, Informativo de Jurisprudência nº 715 (REsp 1.894.758-DF)",
+     "fonte": "https://processo.stj.jus.br/jurisprudencia/externo/informativo/?acao=pesquisarumaedicao&livre=0715.cod."
+    },
+    {
+     "texto": "A procuração para transferência do imóvel com valor superior ao teto legal, ato cuja exigência de instrumento público é essencial para a sua validade, deve necessariamente ter a mesma forma pública que é exigida para o ato.",
+     "fonte_nome": "STJ, Informativo de Jurisprudência nº 715 (REsp 1.894.758-DF, destaque)",
+     "fonte": "https://processo.stj.jus.br/jurisprudencia/externo/informativo/?acao=pesquisarumaedicao&livre=0715.cod."
+    },
+    {
+     "texto": "Em atenção ao princípio da simetria da forma, a procuração para a transferência do imóvel, ato cuja exigência de instrumento público é essencial para a sua validade, deve ter necessariamente a mesma forma pública para ele exigida, sob pena de não atingir os fins aos quais se presta, notadamente porque é nulo o negócio jurídico quando não revestir a forma prescrita em lei, nos termos do artigo 166, IV, do Código Civil.",
+     "fonte_nome": "STJ, Informativo de Jurisprudência nº 715 (REsp 1.894.758-DF)",
+     "fonte": "https://processo.stj.jus.br/jurisprudencia/externo/informativo/?acao=pesquisarumaedicao&livre=0715.cod."
+    },
+    {
+     "texto": "O art. 657 do Código Civil de 2002, ao dispor que \"A outorga do mandato está sujeita à forma exigida em lei para o ato a ser praticado\", inovou em relação à regra anterior do art. 1.291 do Código de 1916, segundo o qual \"para os atos que exigem instrumento público ou particular, não se admite mandato verbal\".",
+     "fonte_nome": "STJ, Informativo de Jurisprudência nº 715 (REsp 1.894.758-DF)",
+     "fonte": "https://processo.stj.jus.br/jurisprudencia/externo/informativo/?acao=pesquisarumaedicao&livre=0715.cod."
+    },
+    {
+     "texto": "Se essa regra vale para os instrumentos de mandato em geral destinados à celebração de negócios jurídicos dependentes de escritura pública, os quais podem ser revogados ad nutum do outorgante, com maior razão ainda deverá ser seguida no caso de procuração em causa própria (Código Civil, art. 685). Isso porque tal tipo de mandato é irrevogável, não se extingue pela morte de qualquer das partes, sendo isento o mandatário de prestar contas, podendo transferir para si os bens móveis ou imóveis objeto do mandado, obedecidas as formalidades legais.",
+     "fonte_nome": "STJ, Informativo de Jurisprudência nº 715 (REsp 1.894.758-DF)",
+     "fonte": "https://processo.stj.jus.br/jurisprudencia/externo/informativo/?acao=pesquisarumaedicao&livre=0715.cod."
+    },
+    {
+     "texto": "É certo que a procuração (ou o mandato) em causa própria, por si só, não formaliza a transferência da propriedade, o que depende de contrato por meio de escritura pública e registro imobiliário. Mas também é certo que o mandato em causa própria opera a transmissão do direito formativo de dispor da propriedade.",
+     "fonte_nome": "STJ, Informativo de Jurisprudência nº 715 (REsp 1.894.758-DF)",
+     "fonte": "https://processo.stj.jus.br/jurisprudencia/externo/informativo/?acao=pesquisarumaedicao&livre=0715.cod."
+    },
+    {
+     "texto": "Art. 657. A outorga do mandato está sujeita à forma exigida por lei para o ato a ser praticado. Não se admite mandato verbal quando o ato deva ser celebrado por escrito.",
+     "fonte_nome": "Código Civil, art. 657",
+     "fonte": "https://normas.leg.br/?urn=urn:lex:br:federal:lei:2002-01-10;10406"
+    }
+   ],
+   "verificacao": {
+    "em": "2026-12-08",
+    "como": "Trechos copiados do Informativo oficial do STJ nº 715; art. 657 copiado da compilação do Código Civil.",
+    "revisao_humana": null
+   }
+  },
+  {
+   "id": "silencio-seguro",
+   "aba": "jurisprudencia",
+   "tipo": "Entendimento do STJ (informativo)",
+   "titulo": "Silêncio da seguradora diante da proposta (arts. 111 e 432)",
+   "resumo": "No REsp 1.306.367-SP (julgado em 20/3/2014), o STJ decidiu que a seguradora de veículos não pode negar a indenização com a justificativa de que a apólice não foi emitida, se não recusou a proposta em prazo razoável, mas apenas muito tempo depois e exclusivamente em razão do sinistro. O tribunal registrou que o seguro é contrato consensual, que se aperfeiçoa com a manifestação de vontade, independentemente da emissão da apólice; que, na prática do mercado, a seguradora não manifesta expressamente a aceitação, apenas recusa a proposta ou emite a apólice; e que a Circular SUSEP 251/2004 considera aceitação tácita a ausência de manifestação da seguradora no prazo de quinze dias. Aplicou o art. 432 e o art. 111 do Código Civil e afirmou ser ofensiva à boa-fé contratual a inércia da seguradora que só recusa a contratação depois da notícia do sinistro.",
+   "citacoes": [
+    {
+     "texto": "A seguradora de veículos não pode, sob a justificativa de não ter sido emitida a apólice de seguro, negar-se a indenizar sinistro ocorrido após a contratação do seguro junto à corretora de seguros se não houve recusa da proposta pela seguradora em um prazo razoável, mas apenas muito tempo depois e exclusivamente em razão do sinistro. Isso porque o seguro é contrato consensual e aperfeiçoa-se tão logo haja manifestação de vontade, independentemente da emissão da apólice, que é ato unilateral da seguradora, de sorte que a existência da relação contratual não poderia ficar a mercê exclusivamente da vontade de um dos contratantes, sob pena de se ter uma conduta puramente potestativa, o que é vedado pelo art. 122 do CC.",
+     "fonte_nome": "STJ, Informativo de Jurisprudência nº 537 (REsp 1.306.367-SP)",
+     "fonte": "https://processo.stj.jus.br/jurisprudencia/externo/informativo/?acao=pesquisarumaedicao&livre=0537.cod."
+    },
+    {
+     "texto": "Além disso, é fato notório que o contrato de seguro é celebrado, na prática, entre corretora e segurado, de modo que a seguradora não manifesta expressamente sua aceitação quanto à proposta, apenas a recusa ou emite a apólice do seguro, enviando-a ao contratante juntamente com as chamadas condições gerais do seguro. A propósito dessa praxe, a própria SUSEP disciplinou que a ausência de manifestação por parte da seguradora, no prazo de quinze dias, configura aceitação tácita da cobertura do risco, conforme dispõe o art. 2º, caput e § 6º, da Circular SUSEP 251/2004.",
+     "fonte_nome": "STJ, Informativo de Jurisprudência nº 537 (REsp 1.306.367-SP)",
+     "fonte": "https://processo.stj.jus.br/jurisprudencia/externo/informativo/?acao=pesquisarumaedicao&livre=0537.cod."
+    },
+    {
+     "texto": "Com efeito, havendo essa prática no mercado de seguro, a qual, inclusive, recebeu disciplina normativa pelo órgão regulador do setor, há de ser aplicado o art. 432 do CC, segundo o qual, \"se o negócio for daqueles em que não seja costume a aceitação expressa, ou o proponente a tiver dispensado, reputar-se-á concluído o contrato, não chegando a tempo a recusa\". Na mesma linha, o art. 111 do CC preceitua que \"o silêncio importa anuência, quando as circunstâncias ou os usos o autorizarem, e não for necessária a declaração de vontade expressa\".",
+     "fonte_nome": "STJ, Informativo de Jurisprudência nº 537 (REsp 1.306.367-SP)",
+     "fonte": "https://processo.stj.jus.br/jurisprudencia/externo/informativo/?acao=pesquisarumaedicao&livre=0537.cod."
+    },
+    {
+     "texto": "De fato, é ofensivo à boa-fé contratual a inércia da seguradora em aceitar expressamente a contratação, vindo a recusá-la somente depois da notícia de ocorrência do sinistro. REsp 1.306.367-SP, Rel. Min. Luis Felipe Salomão, julgado em 20/3/2014.",
+     "fonte_nome": "STJ, Informativo de Jurisprudência nº 537 (REsp 1.306.367-SP)",
+     "fonte": "https://processo.stj.jus.br/jurisprudencia/externo/informativo/?acao=pesquisarumaedicao&livre=0537.cod."
+    }
+   ],
+   "verificacao": {
+    "em": "2026-12-08",
+    "como": "Trechos copiados do Informativo oficial do STJ nº 537.",
+    "revisao_humana": null
+   }
+  },
+  {
+   "id": "silencio-abstencao",
+   "aba": "jurisprudencia",
+   "tipo": "Entendimento do STJ (informativo)",
+   "titulo": "Abstenção de credor na assembleia da recuperação judicial e o art. 111",
+   "resumo": "No REsp 1.992.192-SC (Quarta Turma, por maioria, julgado em 6/12/2022), o STJ afastou a aplicação do art. 111 à abstenção de credor presente na assembleia geral de credores: a Lei nº 11.101/2005 exige votação favorável da maioria dos credores, ou seja, declaração de vontade expressa, e não se pode compreender que quem não manifesta sua posição anuiu com o plano. Ao credor que se abstém deve ser dado o mesmo tratamento do credor ausente: ele não compõe o quorum de deliberação.",
+   "citacoes": [
+    {
+     "texto": "REsp 1.992.192-SC, Rel. Ministro Luis Felipe Salomão, Rel. para acórdão Ministro Raul Araújo, Quarta Turma, por maioria, julgado em 6/12/2022.",
+     "fonte_nome": "STJ, Informativo de Jurisprudência nº 760 (REsp 1.992.192-SC, cabeçalho do julgado)",
+     "fonte": "https://processo.stj.jus.br/jurisprudencia/externo/informativo/?acao=pesquisarumaedicao&livre=0760.cod."
+    },
+    {
+     "texto": "No entanto, diante da lacuna na lei quanto à qualificação do credor que, apesar de presente na assembleia geral, se abstém do exercício do seu direito de voto, não se mostra viável compreender, que aquele que não manifesta sua posição, independentemente do motivo, anuiu com o plano proposto, de modo a computar sua abstenção como apta a compor a aprovação do plano de recuperação judicial.",
+     "fonte_nome": "STJ, Informativo de Jurisprudência nº 760 (REsp 1.992.192-SC)",
+     "fonte": "https://processo.stj.jus.br/jurisprudencia/externo/informativo/?acao=pesquisarumaedicao&livre=0760.cod."
+    },
+    {
+     "texto": "Nessa hipótese, não se apresenta possível a aplicação do disposto no art. 111 do Código Civil de 2002 que estabelece: \"O silêncio importa anuência, quando as circunstâncias ou os usos o autorizarem, e não for necessária a declaração de vontade expressa\", porquanto a Lei n. 11.101/2005 impõe a necessidade de votação favorável da maioria dos credores, ou seja, é imprescindível a declaração de vontade expressa favorável para a aprovação do plano de recuperação.",
+     "fonte_nome": "STJ, Informativo de Jurisprudência nº 760 (REsp 1.992.192-SC)",
+     "fonte": "https://processo.stj.jus.br/jurisprudencia/externo/informativo/?acao=pesquisarumaedicao&livre=0760.cod."
+    },
+    {
+     "texto": "Por fim, ao credor que, presente na assembleia geral, se abstém de votar, deve ser conferido o mesmo tratamento dado ao credor ausente, ou seja, não pode compor o quorum de deliberação, seja pelo valor do crédito seja pelo número de credores, pois a abstenção não pode influenciar no resultado da deliberação pela aprovação ou rejeição da proposta.",
+     "fonte_nome": "STJ, Informativo de Jurisprudência nº 760 (REsp 1.992.192-SC)",
+     "fonte": "https://processo.stj.jus.br/jurisprudencia/externo/informativo/?acao=pesquisarumaedicao&livre=0760.cod."
+    }
+   ],
+   "verificacao": {
+    "em": "2026-12-08",
+    "como": "Trechos copiados do Informativo oficial do STJ nº 760.",
+    "revisao_humana": null
+   }
+  },
+  {
+   "id": "intencao-112-seguro",
+   "aba": "jurisprudencia",
+   "tipo": "Entendimento do STJ (informativo)",
+   "titulo": "Art. 112: a intenção da declaração e o início da cobertura do seguro",
+   "resumo": "No REsp 2.189.140-SP (Terceira Turma, julgado em 7/4/2026), a seguradora havia declarado, em 30/9/2016, que uma colheitadeira estava coberta desde 16/9/2016, com a apólice ainda em processo de emissão; a apólice só foi formalizada em 29/9/2016, e o incêndio ocorreu em 24/9/2016. Com base no art. 112, o STJ entendeu que a vontade real era a de que a máquina estava segurada desde 16/9/2016 e que a declaração deve ser interpretada como início da cobertura, vinculando a seguradora desde a data nela mencionada. O tribunal invocou ainda a boa-fé (art. 422), a natureza consensual do seguro (art. 757) e a função social do contrato (art. 421).",
+   "citacoes": [
+    {
+     "texto": "REsp 2.189.140-SP, Rel. Ministro Moura Ribeiro, Terceira Turma, por unanimidade, julgado em 7/4/2026.",
+     "fonte_nome": "STJ, Informativo de Jurisprudência nº 884 (REsp 2.189.140-SP, cabeçalho do julgado)",
+     "fonte": "https://processo.stj.jus.br/jurisprudencia/externo/informativo/?acao=pesquisarumaedicao&livre=0884.cod."
+    },
+    {
+     "texto": "Em primeiro grau, reconheceu-se a cobertura do sinistro com fundamento na declaração expressa da seguradora, emitida em 30/9/2016, na qual ela afirmava que o bem se encontrava coberto desde 16/9/2016, apesar de a apólice ainda estar em processo de emissão. O Tribunal estadual, contudo, afastou esse entendimento ao considerar que a apólice, formalizada apenas em 29/9/2016, não abrangia o evento ocorrido anteriormente, atribuindo à referida declaração caráter insuficiente para comprovar a cobertura.",
+     "fonte_nome": "STJ, Informativo de Jurisprudência nº 884 (REsp 2.189.140-SP)",
+     "fonte": "https://processo.stj.jus.br/jurisprudencia/externo/informativo/?acao=pesquisarumaedicao&livre=0884.cod."
+    },
+    {
+     "texto": "Trata-se de ação de cobrança promovida contra seguradora visando ao pagamento de indenização securitária por perda total de colheitadeira em incêndio ocorrido em 24/9/2016.",
+     "fonte_nome": "STJ, Informativo de Jurisprudência nº 884 (REsp 2.189.140-SP)",
+     "fonte": "https://processo.stj.jus.br/jurisprudencia/externo/informativo/?acao=pesquisarumaedicao&livre=0884.cod."
+    },
+    {
+     "texto": "Isso posto, diante da dicção categórica do art. 112 do Código Civil - CC/02 (Nas declarações de vontade se atenderá mais à intenção nelas consubstanciada do que ao sentido literal da linguagem), a vontade real, indubitavelmente, é a de que a máquina agrícola estava assegurada desde 16/9/2016, porque a respectiva apólice estava \"em processo de emissão\".",
+     "fonte_nome": "STJ, Informativo de Jurisprudência nº 884 (REsp 2.189.140-SP)",
+     "fonte": "https://processo.stj.jus.br/jurisprudencia/externo/informativo/?acao=pesquisarumaedicao&livre=0884.cod."
+    },
+    {
+     "texto": "Portanto, a declaração da seguradora, ainda que feita posteriormente à emissão formal da apólice, mas que se referia a uma cobertura anterior, deve ser interpretada como início da cobertura, vinculando-a desde a data mencionada no aludido documento. Além do mais, negar eficácia a manifestação expressa da seguradora equivaleria a frustrar a confiança depositada pelo segurado, configurando violação da boa-fé contratual e do princípio da função social do contrato (art. 421 do CC/02).",
+     "fonte_nome": "STJ, Informativo de Jurisprudência nº 884 (REsp 2.189.140-SP)",
+     "fonte": "https://processo.stj.jus.br/jurisprudencia/externo/informativo/?acao=pesquisarumaedicao&livre=0884.cod."
+    },
+    {
+     "texto": "Nos termos do art. 422 do CC/02, os contratantes devem guardar, tanto na conclusão quanto na execução do contrato, os princípios de probidade e boa-fé.",
+     "fonte_nome": "STJ, Informativo de Jurisprudência nº 884 (REsp 2.189.140-SP)",
+     "fonte": "https://processo.stj.jus.br/jurisprudencia/externo/informativo/?acao=pesquisarumaedicao&livre=0884.cod."
+    },
+    {
+     "texto": "Nesse sentido, abalizada doutrina confirma a natureza consensual do contrato de seguro, conforme se vê do art. 757 do CC/02.",
+     "fonte_nome": "STJ, Informativo de Jurisprudência nº 884 (REsp 2.189.140-SP)",
+     "fonte": "https://processo.stj.jus.br/jurisprudencia/externo/informativo/?acao=pesquisarumaedicao&livre=0884.cod."
+    }
+   ],
+   "verificacao": {
+    "em": "2026-12-08",
+    "como": "Trechos copiados do Informativo oficial do STJ nº 884.",
+    "revisao_humana": null
+   }
+  },
+  {
+   "id": "usos-113-benfeitorias",
+   "aba": "jurisprudencia",
+   "tipo": "Entendimento do STJ (informativo)",
+   "titulo": "Usos do lugar (art. 113) e interpretação estrita (art. 114) na cláusula de renúncia a benfeitorias",
+   "resumo": "No REsp 1.899.963-SP (Quarta Turma, por maioria, julgado em 4/8/2026), o STJ examinou se a cláusula de renúncia à indenização por benfeitorias, num contrato de locação em que o locatário alugou terreno vazio sabendo que precisaria construir para exercer sua atividade, abrange também as acessões. Para o tribunal, a aplicação do art. 113, segundo o qual os negócios jurídicos devem ser interpretados conforme a boa-fé e os usos do lugar de sua celebração, conduz à conclusão de que, nas locações urbanas, tornou-se costume designar genericamente como benfeitorias todas as obras e construções realizadas pelo locatário; por isso, a vedação à interpretação extensiva da cláusula (art. 114) não pode dar lugar à pretensão de distinguir rigorosamente benfeitorias de acessões, na situação examinada. O informativo lembra que o art. 35 da Lei nº 8.245/1991 fala só em benfeitorias e que a Súmula 335 do STJ considerou válida a cláusula de renúncia sem ressalva quanto às acessões.",
+   "citacoes": [
+    {
+     "texto": "REsp 1.899.963-SP, Rel. Ministro Antonio Carlos Ferreira, Rel. para acórdão Ministra Maria Isabel Gallotti, Quarta Turma, por maioria, julgado em 4/8/2026.",
+     "fonte_nome": "STJ, Informativo de Jurisprudência nº 898 (REsp 1.899.963-SP, cabeçalho do julgado)",
+     "fonte": "https://processo.stj.jus.br/jurisprudencia/externo/informativo/?acao=pesquisarumaedicao&livre=0898.cod."
+    },
+    {
+     "texto": "Inicialmente, é imperioso considerar o contexto específico da relação locatícia estabelecida entre as partes, na qual, no momento do ajuste, o locatário contratou ciente de que alugava terreno vazio e de que seria necessário realizar investimentos em construções para viabilizar sua atividade empresarial no ramo desportivo.",
+     "fonte_nome": "STJ, Informativo de Jurisprudência nº 898 (REsp 1.899.963-SP)",
+     "fonte": "https://processo.stj.jus.br/jurisprudencia/externo/informativo/?acao=pesquisarumaedicao&livre=0898.cod."
+    },
+    {
+     "texto": "No ponto, importa destacar que a legislação de regência não trata de acessões. O art. 35 da Lei n. 8.245/1991 refere-se exclusivamente a benfeitorias, sem mencionar as acessões, o que revela que o legislador, ao disciplinar as relações locatícias, utilizou o termo \"benfeitorias\" em sentido amplo, abrangente de todas as modificações e construções que possam ser realizadas no imóvel locado.",
+     "fonte_nome": "STJ, Informativo de Jurisprudência nº 898 (REsp 1.899.963-SP)",
+     "fonte": "https://processo.stj.jus.br/jurisprudencia/externo/informativo/?acao=pesquisarumaedicao&livre=0898.cod."
+    },
+    {
+     "texto": "Note-se que esse mesmo raciocínio foi o adotado pelo Superior Tribunal de Justiça quando da edição da Súmula 335, ao considerar a validade da cláusula de renúncia, sem qualquer ressalva quanto às acessões, limitando-se a referir \"benfeitorias\".",
+     "fonte_nome": "STJ, Informativo de Jurisprudência nº 898 (REsp 1.899.963-SP)",
+     "fonte": "https://processo.stj.jus.br/jurisprudencia/externo/informativo/?acao=pesquisarumaedicao&livre=0898.cod."
+    },
+    {
+     "texto": "Nesse contexto, a aplicação do art. 113 do Código Civil, segundo o qual os negócios jurídicos devem ser interpretados conforme a boa-fé e os usos do lugar de sua celebração, conduz à conclusão de que, no âmbito das locações urbanas, tornou-se costume designar genericamente como \"benfeitorias\" todas as obras e construções realizadas pelo locatário, independentemente da classificação técnica que lhes caiba segundo a teoria geral dos direitos reais. Assim, a vedação à interpretação extensiva da cláusula contratual (art. 114 do CC) não pode dar lugar à pretensão de distinguir rigorosamente benfeitorias de acessões, na situação em exame.",
+     "fonte_nome": "STJ, Informativo de Jurisprudência nº 898 (REsp 1.899.963-SP)",
+     "fonte": "https://processo.stj.jus.br/jurisprudencia/externo/informativo/?acao=pesquisarumaedicao&livre=0898.cod."
+    }
+   ],
+   "interpretacao": "A decisão é de uma Turma, tomada por maioria e apoiada nas particularidades do caso (terreno vazio e construções previstas desde a contratação); não é tese de recurso repetitivo.",
+   "verificacao": {
+    "em": "2026-12-08",
+    "como": "Trechos copiados do Informativo oficial do STJ nº 898.",
+    "revisao_humana": null
+   }
+  },
+  {
+   "id": "renuncia-114-transacao",
+   "aba": "jurisprudencia",
+   "tipo": "Entendimento do STJ (informativo)",
+   "titulo": "Art. 114: a transação, como renúncia a direitos, interpreta-se restritivamente",
+   "resumo": "Em processo em segredo de justiça (Quarta Turma, julgado em 15/03/2022, sob o CPC/1973), o STJ afirmou que, enquanto instrumento de declaração ou renúncia a direitos, a transação deve ser interpretada de forma restritiva, em linha com o art. 114. No caso, o acordo na audiência de conciliação transformou a separação litigiosa em consensual e acertou guarda e visitas, mas a autora em nenhum momento declarou expressamente desistência ou renúncia ao direito em que se fundava o pedido condenatório (danos morais e patrimoniais). Para o tribunal, a interpretação ampliativa cercearia o direito de ação e poderia desestimular a autocomposição. O próprio Código diz que a transação se interpreta restritivamente (art. 843).",
+   "citacoes": [
+    {
+     "texto": "Processo em segredo de justiça, Rel. Min. Marco Buzzi, Quarta Turma, por unanimidade, julgado em 15/03/2022.",
+     "fonte_nome": "STJ, Informativo de Jurisprudência nº 729 (processo em segredo de justiça, Quarta Turma)",
+     "fonte": "https://processo.stj.jus.br/jurisprudencia/externo/informativo/?acao=pesquisarumaedicao&livre=0729.cod."
+    },
+    {
+     "texto": "Destaca-se que, enquanto instrumento de declaração ou renúncia a direitos, a transação deve ser interpretada de forma restritiva, o que vai ao encontro, aliás, do vetor hermenêutico consubstanciado no artigo 114 do Código Civil, in verbis: os negócios jurídicos benéficos e a renúncia interpretam-se estritamente.",
+     "fonte_nome": "STJ, Informativo de Jurisprudência nº 729 (processo em segredo de justiça, Quarta Turma)",
+     "fonte": "https://processo.stj.jus.br/jurisprudencia/externo/informativo/?acao=pesquisarumaedicao&livre=0729.cod."
+    },
+    {
+     "texto": "No caso, nada obstante tenha a parte autora, ao entabular acordo, transmudado a natureza da demanda, no que se refere à separação - de litigiosa para consensual -, com o acertamento dos demais pedidos decorrentes (guarda, visitas), em nenhum momento declarou expressamente desistência ou renúncia ao direito em que fundamentado o pedido condenatório.",
+     "fonte_nome": "STJ, Informativo de Jurisprudência nº 729 (processo em segredo de justiça, Quarta Turma)",
+     "fonte": "https://processo.stj.jus.br/jurisprudencia/externo/informativo/?acao=pesquisarumaedicao&livre=0729.cod."
+    },
+    {
+     "texto": "Adotar a interpretação ampliativa implica um cerceamento ao exercício do direito de ação titularizado pela parte autora, ao subtrair sua autonomia, exercida por ocasião da celebração da autocomposição. De fato, legitimar-se-ia, indevidamente, o condicionamento entre a pronta separação judicial à própria renúncia ao direito de ação pertinente aos danos morais e patrimoniais, decorrentes da conduta imputada ao requerido, cônjuge varão.",
+     "fonte_nome": "STJ, Informativo de Jurisprudência nº 729 (processo em segredo de justiça, Quarta Turma)",
+     "fonte": "https://processo.stj.jus.br/jurisprudencia/externo/informativo/?acao=pesquisarumaedicao&livre=0729.cod."
+    },
+    {
+     "texto": "Ademais, a manutenção desse entendimento, com a ampliação dos termos da transação, entendendo-se pela renúncia de direito não indicado, poderia implicar um desestímulo à autocomposição, na medida em que causaria certa insegurança jurídica no que concerne aos limites daquilo que fora acordado e as interpretações judiciais decorrentes.",
+     "fonte_nome": "STJ, Informativo de Jurisprudência nº 729 (processo em segredo de justiça, Quarta Turma)",
+     "fonte": "https://processo.stj.jus.br/jurisprudencia/externo/informativo/?acao=pesquisarumaedicao&livre=0729.cod."
+    },
+    {
+     "texto": "Ação de separação judicial cumulada com pedido condenatório. CPC/1973. Autocomposição parcial em audiência de conciliação. Renúncia. Inocorrência. Interpretação restritiva.",
+     "fonte_nome": "STJ, Informativo de Jurisprudência nº 729 (processo em segredo de justiça, Quarta Turma, tema)",
+     "fonte": "https://processo.stj.jus.br/jurisprudencia/externo/informativo/?acao=pesquisarumaedicao&livre=0729.cod."
+    },
+    {
+     "texto": "Art. 843. A transação interpreta-se restritivamente, e por ela não se transmitem, apenas se declaram ou reconhecem direitos.",
+     "fonte_nome": "Código Civil, art. 843",
+     "fonte": "https://normas.leg.br/?urn=urn:lex:br:federal:lei:2002-01-10;10406"
+    }
+   ],
+   "verificacao": {
+    "em": "2026-12-08",
+    "como": "Trechos copiados do Informativo oficial do STJ nº 729; art. 843 copiado da compilação do Código Civil.",
+    "revisao_humana": null
+   }
+  },
+  {
+   "id": "benefico-114-milhas",
+   "aba": "jurisprudencia",
+   "tipo": "Entendimento do STJ (informativo)",
+   "titulo": "Art. 114: programa de milhas tratado como contrato gratuito/benéfico",
+   "resumo": "No REsp 1.878.651-SP (Terceira Turma, julgado em 04/10/2022), o STJ considerou que a adesão ao regulamento do programa de fidelidade de companhia aérea é contrato de adesão, unilateral em seus efeitos (só a instituidora assume obrigações) e gratuito/benéfico, porque o consumidor não desembolsa quantia pelo serviço de acúmulo de pontos. Sendo gratuito, deve ser interpretado de forma restritiva, nos termos do art. 114. Com esses fundamentos, o tribunal concluiu que não é abusiva a cláusula que impede a transferência dos pontos aos sucessores do titular, em caso de falecimento.",
+   "citacoes": [
+    {
+     "texto": "REsp 1.878.651-SP, Rel. Min. Moura Ribeiro, Terceira Turma, por unanimidade, julgado em 04/10/2022, DJe 07/10/2022.",
+     "fonte_nome": "STJ, Informativo de Jurisprudência nº 753 (REsp 1.878.651-SP, cabeçalho do julgado)",
+     "fonte": "https://processo.stj.jus.br/jurisprudencia/externo/informativo/?acao=pesquisarumaedicao&livre=0753.cod."
+    },
+    {
+     "texto": "Não é abusiva a cláusula constante de programa de fidelidade que impede a transferência de pontos/bônus de milhagem aérea aos sucessores do cliente titular no caso de seu falecimento.",
+     "fonte_nome": "STJ, Informativo de Jurisprudência nº 753 (REsp 1.878.651-SP, destaque)",
+     "fonte": "https://processo.stj.jus.br/jurisprudencia/externo/informativo/?acao=pesquisarumaedicao&livre=0753.cod."
+    },
+    {
+     "texto": "Além de ser considerado como um contrato de adesão e unilateral, em seus efeitos, a adesão ao Regulamento do Programa de benefícios instituído também deve ser considerada como sendo um contrato gratuito/benéfico, pois ao passo que gera obrigações somente à instituidora do programa, o consumidor que pretende a ele aderir e dele se beneficiar, não precisa desembolsar nenhuma quantia. Ou seja, pelo fornecimento do serviço de acúmulo de pontos não há uma contraprestação pecuniária do consumidor.",
+     "fonte_nome": "STJ, Informativo de Jurisprudência nº 753 (REsp 1.878.651-SP)",
+     "fonte": "https://processo.stj.jus.br/jurisprudencia/externo/informativo/?acao=pesquisarumaedicao&livre=0753.cod."
+    },
+    {
+     "texto": "E, em sendo contrato gratuito, deve ser interpretado de forma restritiva, nos termos do disposto no art. 114 do CC/2002, que é claro ao pontuar que os negócios jurídicos benéficos e a renúncia interpretam-se estritamente",
+     "fonte_nome": "STJ, Informativo de Jurisprudência nº 753 (REsp 1.878.651-SP)",
+     "fonte": "https://processo.stj.jus.br/jurisprudencia/externo/informativo/?acao=pesquisarumaedicao&livre=0753.cod."
+    }
+   ],
+   "verificacao": {
+    "em": "2026-12-08",
+    "como": "Trechos copiados do Informativo oficial do STJ nº 753.",
+    "revisao_humana": null
+   }
+  },
+  {
+   "id": "alteracao-13874",
+   "aba": "lei",
+   "tipo": "Evolução legislativa",
+   "titulo": "Art. 113: os §§ 1º e 2º vieram da Lei nº 13.874/2019",
+   "resumo": "Na publicação original do Código (DOU de 11/01/2002), o art. 113 tinha só o caput. Os §§ 1º e 2º foram acrescentados pelo art. 7º da Lei nº 13.874, de 20/09/2019, que institui a Declaração de Direitos de Liberdade Econômica; a lei foi publicada no DOU de 20/09/2019 (edição extra) e, pelo seu art. 20, entrou em vigor na data da publicação para os demais artigos (inciso II; o inciso I foi vetado). A mesma lei incluiu no Código o art. 421-A, cujo inciso I permite às partes estabelecer parâmetros objetivos para a interpretação das cláusulas negociais. Os demais artigos deste capítulo (104 a 112 e 114) mantêm a redação de 2002. O próprio Código entrou em vigor um ano após a sua publicação (art. 2.044).",
+   "citacoes": [
+    {
+     "texto": "Art. 113. Os negócios jurídicos devem ser interpretados conforme a boa-fé e os usos do lugar de sua celebração.",
+     "fonte_nome": "Código Civil, art. 113 — redação original de 2002",
+     "fonte": "https://normas.leg.br/?urn=urn:lex:br:federal:lei:2002-01-10;10406"
+    },
+    {
+     "texto": "Institui a Declaração de Direitos de Liberdade Econômica; estabelece garantias de livre mercado; altera as Leis nºs 10.406, de 10 de janeiro de 2002 (Código Civil)",
+     "fonte_nome": "Lei nº 13.874/2019, ementa",
+     "fonte": "https://normas.leg.br/?urn=urn:lex:br:federal:lei:2019-09-20;13874"
+    },
+    {
+     "texto": "Art. 7º A Lei nº 10.406, de 10 de janeiro de 2002 (Código Civil), passa a vigorar com as seguintes alterações:",
+     "fonte_nome": "Lei nº 13.874/2019, art. 7º",
+     "fonte": "https://normas.leg.br/?urn=urn:lex:br:federal:lei:2019-09-20;13874"
+    },
+    {
+     "texto": "§ 2º As partes poderão livremente pactuar regras de interpretação, de preenchimento de lacunas e de integração dos negócios jurídicos diversas daquelas previstas em lei.” (NR)",
+     "fonte_nome": "Lei nº 13.874/2019, art. 7º (art. 113, § 2º, do Código Civil)",
+     "fonte": "https://normas.leg.br/?urn=urn:lex:br:federal:lei:2019-09-20;13874"
+    },
+    {
+     "texto": "Art. 20. Esta Lei entra em vigor: I – (VETADO); II – na data de sua publicação, para os demais artigos.",
+     "fonte_nome": "Lei nº 13.874/2019, art. 20",
+     "fonte": "https://normas.leg.br/?urn=urn:lex:br:federal:lei:2019-09-20;13874"
+    },
+    {
+     "texto": "Publicação Original [Lei nº 13.874 de 20/09/2019] [Diário Oficial da União - Edição Extra de 20/09/2019 - nº 183-B] (p. 1, col. 1)",
+     "fonte_nome": "Normas.leg.br, metadados da Lei nº 13.874/2019 (publicação original)",
+     "fonte": "https://normas.leg.br/?urn=urn:lex:br:federal:lei:2019-09-20;13874"
+    },
+    {
+     "texto": "Art. 421-A. Os contratos civis e empresariais presumem-se paritários e simétricos até a presença de elementos concretos que justifiquem o afastamento dessa presunção, ressalvados os regimes jurídicos previstos em leis especiais, garantido também que: I - as partes negociantes poderão estabelecer parâmetros objetivos para a interpretação das cláusulas negociais e de seus pressupostos de revisão ou de resolução;",
+     "fonte_nome": "Código Civil, art. 421-A, caput e I",
+     "fonte": "https://normas.leg.br/?urn=urn:lex:br:federal:lei:2002-01-10;10406"
+    },
+    {
+     "texto": "Art. 2.044. Este Código entrará em vigor 1 (um) ano após a sua publicação.",
+     "fonte_nome": "Código Civil, art. 2.044",
+     "fonte": "https://normas.leg.br/?urn=urn:lex:br:federal:lei:2002-01-10;10406"
+    }
+   ],
+   "verificacao": {
+    "em": "2026-12-08",
+    "como": "Redação de 2002 copiada da publicação original do Código no Normas.leg.br; texto, vigência e data de publicação da Lei 13.874/2019 conferidos na publicação original e nos metadados oficiais; arts. 421-A e 2.044 copiados da compilação.",
+    "revisao_humana": null
+   }
+  },
+  {
+   "id": "requisitos-validade",
+   "aba": "lei",
+   "tipo": "Remissão",
+   "titulo": "Os requisitos do art. 104 e as regras de nulidade e anulabilidade (arts. 3º, 4º, 166 e 171)",
+   "resumo": "O art. 104 exige, para a validade do negócio, agente capaz; objeto lícito, possível, determinado ou determinável; e forma prescrita ou não defesa em lei. Os arts. 166 e 171 tratam das invalidades: é nulo o negócio celebrado por pessoa absolutamente incapaz, o de objeto ilícito, impossível ou indeterminável, o que não revestir a forma prescrita em lei e aquele em que for preterida solenidade que a lei considere essencial (art. 166, I, II, IV e V); é anulável o negócio por incapacidade relativa do agente (art. 171, I). São absolutamente incapazes os menores de 16 anos (art. 3º); são relativamente incapazes os maiores de dezesseis e menores de dezoito anos, os ébrios habituais e os viciados em tóxico, aqueles que, por causa transitória ou permanente, não puderem exprimir sua vontade, e os pródigos (art. 4º).",
+   "citacoes": [
+    {
+     "texto": "Art. 104. A validade do negócio jurídico requer: I - agente capaz; II - objeto lícito, possível, determinado ou determinável; III - forma prescrita ou não defesa em lei.",
+     "fonte_nome": "Código Civil, art. 104",
+     "fonte": "https://normas.leg.br/?urn=urn:lex:br:federal:lei:2002-01-10;10406"
+    },
+    {
+     "texto": "Art. 166. É nulo o negócio jurídico quando: I - celebrado por pessoa absolutamente incapaz; II - for ilícito, impossível ou indeterminável o seu objeto; III - o motivo determinante, comum a ambas as partes, for ilícito; IV - não revestir a forma prescrita em lei; V - for preterida alguma solenidade que a lei considere essencial para a sua validade;",
+     "fonte_nome": "Código Civil, art. 166, I a V",
+     "fonte": "https://normas.leg.br/?urn=urn:lex:br:federal:lei:2002-01-10;10406"
+    },
+    {
+     "texto": "Art. 171. Além dos casos expressamente declarados na lei, é anulável o negócio jurídico: I - por incapacidade relativa do agente;",
+     "fonte_nome": "Código Civil, art. 171, caput e I",
+     "fonte": "https://normas.leg.br/?urn=urn:lex:br:federal:lei:2002-01-10;10406"
+    },
+    {
+     "texto": "Art. 3º São absolutamente incapazes de exercer pessoalmente os atos da vida civil os menores de 16 (dezesseis) anos.",
+     "fonte_nome": "Código Civil, art. 3º",
+     "fonte": "https://normas.leg.br/?urn=urn:lex:br:federal:lei:2002-01-10;10406"
+    },
+    {
+     "texto": "Art. 4º São incapazes, relativamente a certos atos ou à maneira de os exercer: I - os maiores de dezesseis e menores de dezoito anos; II - os ébrios habituais e os viciados em tóxico; III - aqueles que, por causa transitória ou permanente, não puderem exprimir sua vontade; IV - os pródigos.",
+     "fonte_nome": "Código Civil, art. 4º, I a IV",
+     "fonte": "https://normas.leg.br/?urn=urn:lex:br:federal:lei:2002-01-10;10406"
+    }
+   ],
+   "verificacao": {
+    "em": "2026-12-08",
+    "como": "Textos copiados da compilação do Código Civil no Normas.leg.br.",
+    "revisao_humana": null
+   }
+  },
+  {
+   "id": "incapacidade-relativa-105",
+   "aba": "lei",
+   "tipo": "Remissão",
+   "titulo": "Art. 105: quem pode alegar a incapacidade relativa, e em que prazo (arts. 177 e 178)",
+   "resumo": "O art. 105 impede que a incapacidade relativa de uma das partes seja invocada pela outra em benefício próprio e que aproveite aos cointeressados capazes, salvo se for indivisível o objeto do direito ou da obrigação comum. O art. 177, sobre a anulabilidade em geral, dispõe que ela não tem efeito antes de julgada por sentença, nem se pronuncia de ofício; só os interessados a podem alegar, e aproveita exclusivamente aos que a alegarem, salvo o caso de solidariedade ou indivisibilidade. O prazo de decadência para pleitear a anulação dos atos de incapazes é de quatro anos, contado do dia em que cessar a incapacidade (art. 178, III).",
+   "citacoes": [
+    {
+     "texto": "Art. 105. A incapacidade relativa de uma das partes não pode ser invocada pela outra em benefício próprio, nem aproveita aos co-interessados capazes, salvo se, neste caso, for indivisível o objeto do direito ou da obrigação comum.",
+     "fonte_nome": "Código Civil, art. 105",
+     "fonte": "https://normas.leg.br/?urn=urn:lex:br:federal:lei:2002-01-10;10406"
+    },
+    {
+     "texto": "Art. 177. A anulabilidade não tem efeito antes de julgada por sentença, nem se pronuncia de ofício; só os interessados a podem alegar, e aproveita exclusivamente aos que a alegarem, salvo o caso de solidariedade ou indivisibilidade.",
+     "fonte_nome": "Código Civil, art. 177",
+     "fonte": "https://normas.leg.br/?urn=urn:lex:br:federal:lei:2002-01-10;10406"
+    },
+    {
+     "texto": "Art. 178. É de quatro anos o prazo de decadência para pleitear-se a anulação do negócio jurídico, contado:",
+     "fonte_nome": "Código Civil, art. 178, caput",
+     "fonte": "https://normas.leg.br/?urn=urn:lex:br:federal:lei:2002-01-10;10406"
+    },
+    {
+     "texto": "III - no de atos de incapazes, do dia em que cessar a incapacidade.",
+     "fonte_nome": "Código Civil, art. 178, III",
+     "fonte": "https://normas.leg.br/?urn=urn:lex:br:federal:lei:2002-01-10;10406"
+    }
+   ],
+   "verificacao": {
+    "em": "2026-12-08",
+    "como": "Textos copiados da compilação do Código Civil no Normas.leg.br.",
+    "revisao_humana": null
+   }
+  },
+  {
+   "id": "objeto-impossivel-106",
+   "aba": "lei",
+   "tipo": "Remissão",
+   "titulo": "Impossibilidade do objeto e condição: arts. 106, 123, 125 e 166, II",
+   "resumo": "Pelo art. 106, a impossibilidade inicial do objeto não invalida o negócio jurídico se for relativa, ou se cessar antes de realizada a condição a que ele estiver subordinado. O art. 166, II, declara nulo o negócio quando for impossível o seu objeto. Quanto às condições, invalidam os negócios a elas subordinados as condições física ou juridicamente impossíveis, quando suspensivas (art. 123, I), e, enquanto a condição suspensiva não se verificar, não se terá adquirido o direito a que o negócio visa (art. 125).",
+   "citacoes": [
+    {
+     "texto": "Art. 106. A impossibilidade inicial do objeto não invalida o negócio jurídico se for relativa, ou se cessar antes de realizada a condição a que ele estiver subordinado.",
+     "fonte_nome": "Código Civil, art. 106",
+     "fonte": "https://normas.leg.br/?urn=urn:lex:br:federal:lei:2002-01-10;10406"
+    },
+    {
+     "texto": "II - for ilícito, impossível ou indeterminável o seu objeto;",
+     "fonte_nome": "Código Civil, art. 166, II",
+     "fonte": "https://normas.leg.br/?urn=urn:lex:br:federal:lei:2002-01-10;10406"
+    },
+    {
+     "texto": "Art. 123. Invalidam os negócios jurídicos que lhes são subordinados: I - as condições física ou juridicamente impossíveis, quando suspensivas;",
+     "fonte_nome": "Código Civil, art. 123, caput e I",
+     "fonte": "https://normas.leg.br/?urn=urn:lex:br:federal:lei:2002-01-10;10406"
+    },
+    {
+     "texto": "Art. 125. Subordinando-se a eficácia do negócio jurídico à condição suspensiva, enquanto esta se não verificar, não se terá adquirido o direito, a que ele visa.",
+     "fonte_nome": "Código Civil, art. 125",
+     "fonte": "https://normas.leg.br/?urn=urn:lex:br:federal:lei:2002-01-10;10406"
+    }
+   ],
+   "verificacao": {
+    "em": "2026-12-08",
+    "como": "Textos copiados da compilação do Código Civil no Normas.leg.br.",
+    "revisao_humana": null
+   }
+  },
+  {
+   "id": "forma-107-109",
+   "aba": "lei",
+   "tipo": "Remissão",
+   "titulo": "Forma do negócio: arts. 107 a 109 e as regras ligadas a eles (arts. 166, 183, 215 e 1.245)",
+   "resumo": "A validade da declaração de vontade só depende de forma especial quando a lei expressamente a exigir (art. 107). O art. 108 torna a escritura pública essencial, não dispondo a lei em contrário, aos negócios que visem à constituição, transferência, modificação ou renúncia de direitos reais sobre imóveis de valor superior a trinta vezes o maior salário mínimo vigente no País; e, pelo art. 109, se as partes pactuarem que o negócio não vale sem instrumento público, este é da substância do ato. É nulo o negócio que não revestir a forma prescrita em lei ou em que for preterida solenidade essencial (art. 166, IV e V); mas a invalidade do instrumento não induz a do negócio sempre que este puder provar-se por outro meio (art. 183). A escritura pública, lavrada em notas de tabelião, faz prova plena (art. 215), e a propriedade se transfere entre vivos mediante o registro do título translativo no Registro de Imóveis (art. 1.245).",
+   "citacoes": [
+    {
+     "texto": "Art. 107. A validade da declaração de vontade não dependerá de forma especial, senão quando a lei expressamente a exigir.",
+     "fonte_nome": "Código Civil, art. 107",
+     "fonte": "https://normas.leg.br/?urn=urn:lex:br:federal:lei:2002-01-10;10406"
+    },
+    {
+     "texto": "Art. 108. Não dispondo a lei em contrário, a escritura pública é essencial à validade dos negócios jurídicos que visem à constituição, transferência, modificação ou renúncia de direitos reais sobre imóveis de valor superior a trinta vezes o maior salário mínimo vigente no País.",
+     "fonte_nome": "Código Civil, art. 108",
+     "fonte": "https://normas.leg.br/?urn=urn:lex:br:federal:lei:2002-01-10;10406"
+    },
+    {
+     "texto": "Art. 109. No negócio jurídico celebrado com a cláusula de não valer sem instrumento público, este é da substância do ato.",
+     "fonte_nome": "Código Civil, art. 109",
+     "fonte": "https://normas.leg.br/?urn=urn:lex:br:federal:lei:2002-01-10;10406"
+    },
+    {
+     "texto": "IV - não revestir a forma prescrita em lei; V - for preterida alguma solenidade que a lei considere essencial para a sua validade;",
+     "fonte_nome": "Código Civil, art. 166, IV e V",
+     "fonte": "https://normas.leg.br/?urn=urn:lex:br:federal:lei:2002-01-10;10406"
+    },
+    {
+     "texto": "Art. 183. A invalidade do instrumento não induz a do negócio jurídico sempre que este puder provar-se por outro meio.",
+     "fonte_nome": "Código Civil, art. 183",
+     "fonte": "https://normas.leg.br/?urn=urn:lex:br:federal:lei:2002-01-10;10406"
+    },
+    {
+     "texto": "Art. 215. A escritura pública, lavrada em notas de tabelião, é documento dotado de fé pública, fazendo prova plena.",
+     "fonte_nome": "Código Civil, art. 215, caput",
+     "fonte": "https://normas.leg.br/?urn=urn:lex:br:federal:lei:2002-01-10;10406"
+    },
+    {
+     "texto": "Art. 1.245. Transfere-se entre vivos a propriedade mediante o registro do título translativo no Registro de Imóveis.",
+     "fonte_nome": "Código Civil, art. 1.245, caput",
+     "fonte": "https://normas.leg.br/?urn=urn:lex:br:federal:lei:2002-01-10;10406"
+    }
+   ],
+   "verificacao": {
+    "em": "2026-12-08",
+    "como": "Textos copiados da compilação do Código Civil no Normas.leg.br.",
+    "revisao_humana": null
+   }
+  },
+  {
+   "id": "reserva-mental-110",
+   "aba": "lei",
+   "tipo": "Remissão",
+   "titulo": "Reserva mental (art. 110) e simulação (art. 167): os dois textos",
+   "resumo": "Pelo art. 110, a manifestação de vontade subsiste ainda que o seu autor tenha feito a reserva mental de não querer o que manifestou, salvo se o destinatário tinha conhecimento da reserva. A simulação é tratada no art. 167: é nulo o negócio jurídico simulado, mas subsiste o que se dissimulou, se válido for na substância e na forma; o § 1º enumera as hipóteses de simulação e o § 2º ressalva os direitos de terceiros de boa-fé.",
+   "citacoes": [
+    {
+     "texto": "Art. 110. A manifestação de vontade subsiste ainda que o seu autor haja feito a reserva mental de não querer o que manifestou, salvo se dela o destinatário tinha conhecimento.",
+     "fonte_nome": "Código Civil, art. 110",
+     "fonte": "https://normas.leg.br/?urn=urn:lex:br:federal:lei:2002-01-10;10406"
+    },
+    {
+     "texto": "Art. 167. É nulo o negócio jurídico simulado, mas subsistirá o que se dissimulou, se válido for na substância e na forma. § 1º Haverá simulação nos negócios jurídicos quando: I - aparentarem conferir ou transmitir direitos a pessoas diversas daquelas às quais realmente se conferem, ou transmitem; II - contiverem declaração, confissão, condição ou cláusula não verdadeira; III - os instrumentos particulares forem antedatados, ou pós-datados. § 2º Ressalvam-se os direitos de terceiros de boa-fé em face dos contraentes do negócio jurídico simulado.",
+     "fonte_nome": "Código Civil, art. 167",
+     "fonte": "https://normas.leg.br/?urn=urn:lex:br:federal:lei:2002-01-10;10406"
+    }
+   ],
+   "interpretacao": "O art. 110 não diz expressamente o que acontece com o negócio quando o destinatário conhecia a reserva. Os dois artigos aparecem juntos aqui só para estudo; nenhuma decisão ou enunciado oficial que trate da relação entre eles foi conferido nesta verificação.",
+   "verificacao": {
+    "em": "2026-12-08",
+    "como": "Textos copiados da compilação do Código Civil no Normas.leg.br.",
+    "revisao_humana": null
+   }
+  },
+  {
+   "id": "silencio-111",
+   "aba": "lei",
+   "tipo": "Remissão",
+   "titulo": "Silêncio com efeito jurídico: arts. 111, 432 e 539",
+   "resumo": "O art. 111 estabelece que o silêncio importa anuência quando as circunstâncias ou os usos o autorizarem e não for necessária a declaração de vontade expressa. Outros artigos dão efeito à falta de manifestação: na formação do contrato, se o negócio for daqueles em que não seja costume a aceitação expressa, ou o proponente a tiver dispensado, reputa-se concluído o contrato, não chegando a tempo a recusa (art. 432); na doação, se o donatário, ciente do prazo fixado pelo doador, não declarar dentro dele se aceita, entende-se que aceitou, se a doação não for sujeita a encargo (art. 539).",
+   "citacoes": [
+    {
+     "texto": "Art. 111. O silêncio importa anuência, quando as circunstâncias ou os usos o autorizarem, e não for necessária a declaração de vontade expressa.",
+     "fonte_nome": "Código Civil, art. 111",
+     "fonte": "https://normas.leg.br/?urn=urn:lex:br:federal:lei:2002-01-10;10406"
+    },
+    {
+     "texto": "Art. 432. Se o negócio for daqueles em que não seja costume a aceitação expressa, ou o proponente a tiver dispensado, reputar-se-á concluído o contrato, não chegando a tempo a recusa.",
+     "fonte_nome": "Código Civil, art. 432",
+     "fonte": "https://normas.leg.br/?urn=urn:lex:br:federal:lei:2002-01-10;10406"
+    },
+    {
+     "texto": "Art. 539. O doador pode fixar prazo ao donatário, para declarar se aceita ou não a liberalidade. Desde que o donatário, ciente do prazo, não faça, dentro dele, a declaração, entender-se-á que aceitou, se a doação não for sujeita a encargo.",
+     "fonte_nome": "Código Civil, art. 539",
+     "fonte": "https://normas.leg.br/?urn=urn:lex:br:federal:lei:2002-01-10;10406"
+    }
+   ],
+   "verificacao": {
+    "em": "2026-12-08",
+    "como": "Textos copiados da compilação do Código Civil no Normas.leg.br.",
+    "revisao_humana": null
+   }
+  },
+  {
+   "id": "interpretacao-remissoes",
+   "aba": "lei",
+   "tipo": "Remissão",
+   "titulo": "Boa-fé e interpretação em outros pontos do Código (arts. 421-A, 422, 423, 819, 843 e 1.899)",
+   "resumo": "Além dos arts. 112 a 114, o Código traz regras sobre boa-fé e interpretação em pontos específicos: os contratantes devem guardar, na conclusão e na execução do contrato, os princípios de probidade e boa-fé (art. 422); no contrato de adesão, cláusulas ambíguas ou contraditórias recebem a interpretação mais favorável ao aderente (art. 423); a fiança não admite interpretação extensiva (art. 819); a transação interpreta-se restritivamente (art. 843); e, se a cláusula testamentária for suscetível de interpretações diferentes, prevalece a que melhor assegure a observância da vontade do testador (art. 1.899). Nos contratos civis e empresariais, as partes podem estabelecer parâmetros objetivos para a interpretação das cláusulas negociais (art. 421-A, I).",
+   "citacoes": [
+    {
+     "texto": "Art. 422. Os contratantes são obrigados a guardar, assim na conclusão do contrato, como em sua execução, os princípios de probidade e boa-fé.",
+     "fonte_nome": "Código Civil, art. 422",
+     "fonte": "https://normas.leg.br/?urn=urn:lex:br:federal:lei:2002-01-10;10406"
+    },
+    {
+     "texto": "Art. 423. Quando houver no contrato de adesão cláusulas ambíguas ou contraditórias, dever-se-á adotar a interpretação mais favorável ao aderente.",
+     "fonte_nome": "Código Civil, art. 423",
+     "fonte": "https://normas.leg.br/?urn=urn:lex:br:federal:lei:2002-01-10;10406"
+    },
+    {
+     "texto": "Art. 819. A fiança dar-se-á por escrito, e não admite interpretação extensiva.",
+     "fonte_nome": "Código Civil, art. 819",
+     "fonte": "https://normas.leg.br/?urn=urn:lex:br:federal:lei:2002-01-10;10406"
+    },
+    {
+     "texto": "Art. 843. A transação interpreta-se restritivamente, e por ela não se transmitem, apenas se declaram ou reconhecem direitos.",
+     "fonte_nome": "Código Civil, art. 843",
+     "fonte": "https://normas.leg.br/?urn=urn:lex:br:federal:lei:2002-01-10;10406"
+    },
+    {
+     "texto": "Art. 1.899. Quando a cláusula testamentária for suscetível de interpretações diferentes, prevalecerá a que melhor assegure a observância da vontade do testador.",
+     "fonte_nome": "Código Civil, art. 1.899",
+     "fonte": "https://normas.leg.br/?urn=urn:lex:br:federal:lei:2002-01-10;10406"
+    },
+    {
+     "texto": "Art. 421-A. Os contratos civis e empresariais presumem-se paritários e simétricos até a presença de elementos concretos que justifiquem o afastamento dessa presunção, ressalvados os regimes jurídicos previstos em leis especiais, garantido também que: I - as partes negociantes poderão estabelecer parâmetros objetivos para a interpretação das cláusulas negociais e de seus pressupostos de revisão ou de resolução;",
+     "fonte_nome": "Código Civil, art. 421-A, caput e I",
+     "fonte": "https://normas.leg.br/?urn=urn:lex:br:federal:lei:2002-01-10;10406"
+    }
+   ],
+   "verificacao": {
+    "em": "2026-12-08",
+    "como": "Textos copiados da compilação do Código Civil no Normas.leg.br.",
+    "revisao_humana": null
+   }
+  }
+ ],
+ "pendentes": [
+  {
+   "o_que": "Enunciados das Jornadas de Direito Civil do CJF (doutrina) sobre os arts. 104 a 114",
+   "motivo": "O portal do CJF (www.cjf.jus.br/enunciados) não pôde ser aberto a partir do servidor desta verificação (acesso recusado pela rede), e a página de enunciados do site de jurisprudência do STJ devolveu \"Request Rejected\"; nenhum enunciado foi conferido literalmente."
+  },
+  {
+   "o_que": "Doutrina com nome de autor, obra e página",
+   "motivo": "As fontes oficiais conferidas (informativos do STJ) não nomeiam autor ou obra nos trechos usados; só entra quando o trecho for conferido na obra ou em decisão oficial que o cite."
+  },
+  {
+   "o_que": "Temas repetitivos do STJ sobre os arts. 104 a 114",
+   "motivo": "Nenhum tema repetitivo cuja tese trate destes artigos foi encontrado nas buscas nem no documento oficial \"Repetitivos e IACs organizados por ramos do direito\" (novembro de 2024). O Tema 1167 cita os arts. 107 e 110 só de passagem, na fundamentação sobre a Lei Maria da Penha, e por isso não entrou."
+  },
+  {
+   "o_que": "Julgado da Terceira Turma (2024) sobre cláusula de renúncia a benfeitorias e acessões",
+   "motivo": "Uma busca indicou notícia do STJ de 27/02/2024 sobre o tema, possivelmente em sentido diferente do REsp 1.899.963-SP; a página da notícia foi bloqueada pelo site do STJ (\"Request Rejected\") e o informativo correspondente não foi localizado, então nada foi conferido."
+  },
+  {
+   "o_que": "Íntegra dos acórdãos citados (REsp 1.099.480-MG, 1.306.367-SP, 1.881.149-DF, 1.894.758-DF, 1.878.651-SP, 1.992.192-SC, 1.899.963-SP, 2.189.140-SP e o processo em segredo de justiça do Informativo 729)",
+   "motivo": "Os acórdãos e as buscas de jurisprudência do STJ ficam atrás do bloqueio automático do tribunal; foram usados só os Informativos de Jurisprudência oficiais."
+  },
+  {
+   "o_que": "Súmulas do STF",
+   "motivo": "O portal do STF recusa acessos automatizados vindos do servidor desta verificação."
+  },
+  {
+   "o_que": "Súmulas do STJ aprovadas depois de 05/12/2025",
+   "motivo": "O documento oficial \"Enunciados das Súmulas do STJ\" usado nesta verificação foi gerado em 05/12/2025; súmulas posteriores, se houver, não foram conferidas."
+  },
+  {
+   "o_que": "Alterações do Código Civil posteriores a dezembro de 2024",
+   "motivo": "A compilação da Câmara usada (metadados: modificada em 28/06/2024) traz notas de alteração até a Lei nº 15.068, de 23/12/2024. Se lei posterior tiver mudado algum dos arts. 104 a 114, a mudança não aparece aqui; o texto compilado do Planalto, que serviria de comparação, não pôde ser aberto."
+  }
+ ]
+}

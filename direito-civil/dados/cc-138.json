@@ -1,0 +1,496 @@
+{
+ "id": "cc-138",
+ "lei": "Código Civil (Lei nº 10.406, de 10 de janeiro de 2002)",
+ "local": "Parte Geral · Livro III — Dos Fatos Jurídicos · Título I — Do Negócio Jurídico · Capítulo IV — Dos Defeitos do Negócio Jurídico · Seção I — Do Erro ou Ignorância · Seção II — Do Dolo",
+ "artigo": "Arts. 138 a 150",
+ "rubrica": "Do Erro ou Ignorância e Do Dolo",
+ "tema_jurimetria": null,
+ "texto": {
+  "fonte": "Compilação do Código Civil feita pela Câmara dos Deputados, publicada no portal Normas.leg.br",
+  "url": "https://normas.leg.br/?urn=urn:lex:br:federal:lei:2002-01-10;10406",
+  "documento_atualizado_em": "2024-06-28",
+  "consultado_em": "2026-12-09",
+  "aviso": "Compilações não têm valor oficial: o texto que vale é o publicado no Diário Oficial da União. O texto compilado do Planalto não pôde ser aberto nesta verificação. A compilação consultada traz notas de alteração até a Lei nº 15.068, de 23/12/2024; mudanças posteriores no Código, se houver, não aparecem nela. O nome do tema junta os títulos das Seções I (Do Erro ou Ignorância) e II (Do Dolo) do Capítulo IV; a junção é do JusLab.IA.",
+  "dispositivos": [
+   {
+    "rotulo": "caput",
+    "texto": "Art. 138. São anuláveis os negócios jurídicos, quando as declarações de vontade emanarem de erro substancial que poderia ser percebido por pessoa de diligência normal, em face das circunstâncias do negócio.",
+    "alteracao": "",
+    "referencia": "art. 138",
+    "rubrica": "Seção I — Do Erro ou Ignorância"
+   },
+   {
+    "rotulo": "caput",
+    "texto": "Art. 139. O erro é substancial quando:",
+    "alteracao": "",
+    "referencia": "art. 139, caput"
+   },
+   {
+    "rotulo": "I",
+    "texto": "I - interessa à natureza do negócio, ao objeto principal da declaração, ou a alguma das qualidades a ele essenciais;",
+    "alteracao": "",
+    "referencia": "art. 139, I"
+   },
+   {
+    "rotulo": "II",
+    "texto": "II - concerne à identidade ou à qualidade essencial da pessoa a quem se refira a declaração de vontade, desde que tenha influído nesta de modo relevante;",
+    "alteracao": "",
+    "referencia": "art. 139, II"
+   },
+   {
+    "rotulo": "III",
+    "texto": "III - sendo de direito e não implicando recusa à aplicação da lei, for o motivo único ou principal do negócio jurídico.",
+    "alteracao": "",
+    "referencia": "art. 139, III"
+   },
+   {
+    "rotulo": "caput",
+    "texto": "Art. 140. O falso motivo só vicia a declaração de vontade quando expresso como razão determinante.",
+    "alteracao": "",
+    "referencia": "art. 140"
+   },
+   {
+    "rotulo": "caput",
+    "texto": "Art. 141. A transmissão errônea da vontade por meios interpostos é anulável nos mesmos casos em que o é a declaração direta.",
+    "alteracao": "",
+    "referencia": "art. 141"
+   },
+   {
+    "rotulo": "caput",
+    "texto": "Art. 142. O erro de indicação da pessoa ou da coisa, a que se referir a declaração de vontade, não viciará o negócio quando, por seu contexto e pelas circunstâncias, se puder identificar a coisa ou pessoa cogitada.",
+    "alteracao": "",
+    "referencia": "art. 142"
+   },
+   {
+    "rotulo": "caput",
+    "texto": "Art. 143. O erro de cálculo apenas autoriza a retificação da declaração de vontade.",
+    "alteracao": "",
+    "referencia": "art. 143"
+   },
+   {
+    "rotulo": "caput",
+    "texto": "Art. 144. O erro não prejudica a validade do negócio jurídico quando a pessoa, a quem a manifestação de vontade se dirige, se oferecer para executá-la na conformidade da vontade real do manifestante.",
+    "alteracao": "",
+    "referencia": "art. 144"
+   },
+   {
+    "rotulo": "caput",
+    "texto": "Art. 145. São os negócios jurídicos anuláveis por dolo, quando este for a sua causa.",
+    "alteracao": "",
+    "referencia": "art. 145",
+    "rubrica": "Seção II — Do Dolo"
+   },
+   {
+    "rotulo": "caput",
+    "texto": "Art. 146. O dolo acidental só obriga à satisfação das perdas e danos, e é acidental quando, a seu despeito, o negócio seria realizado, embora por outro modo.",
+    "alteracao": "",
+    "referencia": "art. 146"
+   },
+   {
+    "rotulo": "caput",
+    "texto": "Art. 147. Nos negócios jurídicos bilaterais, o silêncio intencional de uma das partes a respeito de fato ou qualidade que a outra parte haja ignorado, constitui omissão dolosa, provando-se que sem ela o negócio não se teria celebrado.",
+    "alteracao": "",
+    "referencia": "art. 147"
+   },
+   {
+    "rotulo": "caput",
+    "texto": "Art. 148. Pode também ser anulado o negócio jurídico por dolo de terceiro, se a parte a quem aproveite dele tivesse ou devesse ter conhecimento; em caso contrário, ainda que subsista o negócio jurídico, o terceiro responderá por todas as perdas e danos da parte a quem ludibriou.",
+    "alteracao": "",
+    "referencia": "art. 148"
+   },
+   {
+    "rotulo": "caput",
+    "texto": "Art. 149. O dolo do representante legal de uma das partes só obriga o representado a responder civilmente até a importância do proveito que teve; se, porém, o dolo for do representante convencional, o representado responderá solidariamente com ele por perdas e danos.",
+    "alteracao": "",
+    "referencia": "art. 149"
+   },
+   {
+    "rotulo": "caput",
+    "texto": "Art. 150. Se ambas as partes procederem com dolo, nenhuma pode alegá-lo para anular o negócio, ou reclamar indenização.",
+    "alteracao": "",
+    "referencia": "art. 150"
+   }
+  ]
+ },
+ "alteracoes": [],
+ "sumulas": [],
+ "temas": [],
+ "notas": [
+  {
+   "id": "sem-alteracoes",
+   "aba": "lei",
+   "tipo": "Vigência e alterações",
+   "titulo": "Arts. 138 a 150: redação desde a publicação do Código",
+   "resumo": "A compilação do Código Civil feita pela Câmara dos Deputados não traz nota de alteração em nenhum dos arts. 138 a 150, e o texto desses artigos é igual ao da publicação original da Lei nº 10.406, de 10/01/2002, no Diário Oficial da União de 11/01/2002. Por isso, a lista de alterações deste tema está vazia. O Código entrou em vigor 1 (um) ano após a sua publicação (art. 2.044).",
+   "citacoes": [
+    {
+     "texto": "Art. 138. São anuláveis os negócios jurídicos, quando as declarações de vontade emanarem de erro substancial que poderia ser percebido por pessoa de diligência normal, em face das circunstâncias do negócio.",
+     "fonte_nome": "Código Civil, art. 138 — redação original de 2002",
+     "fonte": "https://normas.leg.br/?urn=urn:lex:br:federal:lei:2002-01-10;10406"
+    },
+    {
+     "texto": "Publicação Original [Lei nº 10.406 de 10/01/2002] [Diário Oficial da União de 11/01/2002] (p. 1, col. 1)",
+     "fonte_nome": "Normas.leg.br, metadados do Código Civil (publicação original)",
+     "fonte": "https://normas.leg.br/?urn=urn:lex:br:federal:lei:2002-01-10;10406"
+    },
+    {
+     "texto": "Art. 2.044. Este Código entrará em vigor 1 (um) ano após a sua publicação.",
+     "fonte_nome": "Código Civil, art. 2.044",
+     "fonte": "https://normas.leg.br/?urn=urn:lex:br:federal:lei:2002-01-10;10406"
+    }
+   ],
+   "verificacao": {
+    "em": "2026-12-09",
+    "como": "Texto dos arts. 138 a 150 comparado, dispositivo por dispositivo, entre a compilação atual da Câmara e a publicação original de 2002 (Normas.leg.br); data do DOU conferida nos metadados oficiais.",
+    "revisao_humana": null
+   }
+  },
+  {
+   "id": "anulabilidade",
+   "aba": "lei",
+   "tipo": "Remissão",
+   "titulo": "Erro e dolo tornam o negócio anulável: arts. 171, II, 177 e 182",
+   "resumo": "Os arts. 138 e 145 dizem que os negócios jurídicos são anuláveis por erro substancial e por dolo. O art. 171, II, repete a regra para todos os defeitos: é anulável o negócio jurídico por vício resultante de erro, dolo, coação, estado de perigo, lesão ou fraude contra credores. A anulabilidade não tem efeito antes de julgada por sentença, nem se pronuncia de ofício; só os interessados a podem alegar (art. 177). Anulado o negócio, as partes são restituídas ao estado em que antes dele se achavam e, não sendo possível restituí-las, são indenizadas com o equivalente (art. 182).",
+   "citacoes": [
+    {
+     "texto": "Art. 171. Além dos casos expressamente declarados na lei, é anulável o negócio jurídico:",
+     "fonte_nome": "Código Civil, art. 171, caput",
+     "fonte": "https://normas.leg.br/?urn=urn:lex:br:federal:lei:2002-01-10;10406"
+    },
+    {
+     "texto": "II - por vício resultante de erro, dolo, coação, estado de perigo, lesão ou fraude contra credores.",
+     "fonte_nome": "Código Civil, art. 171, II",
+     "fonte": "https://normas.leg.br/?urn=urn:lex:br:federal:lei:2002-01-10;10406"
+    },
+    {
+     "texto": "Art. 177. A anulabilidade não tem efeito antes de julgada por sentença, nem se pronuncia de ofício; só os interessados a podem alegar, e aproveita exclusivamente aos que a alegarem, salvo o caso de solidariedade ou indivisibilidade.",
+     "fonte_nome": "Código Civil, art. 177",
+     "fonte": "https://normas.leg.br/?urn=urn:lex:br:federal:lei:2002-01-10;10406"
+    },
+    {
+     "texto": "Art. 182. Anulado o negócio jurídico, restituir-se-ão as partes ao estado em que antes dele se achavam, e, não sendo possível restituí-las, serão indenizadas com o equivalente.",
+     "fonte_nome": "Código Civil, art. 182",
+     "fonte": "https://normas.leg.br/?urn=urn:lex:br:federal:lei:2002-01-10;10406"
+    }
+   ],
+   "verificacao": {
+    "em": "2026-12-09",
+    "como": "Textos copiados da compilação do Código Civil no Normas.leg.br.",
+    "revisao_humana": null
+   }
+  },
+  {
+   "id": "prazo-178",
+   "aba": "lei",
+   "tipo": "Prazo",
+   "titulo": "Prazo para pedir a anulação por erro ou dolo: art. 178, II",
+   "resumo": "É de quatro anos o prazo de decadência para pleitear a anulação do negócio jurídico. No caso de erro ou dolo, o prazo é contado do dia em que se realizou o negócio jurídico (art. 178, II). Na coação, ao contrário, conta-se do dia em que ela cessar (art. 178, I). Quando a lei declarar um ato anulável sem estabelecer prazo, este será de dois anos, a contar da data da conclusão do ato (art. 179).",
+   "citacoes": [
+    {
+     "texto": "Art. 178. É de quatro anos o prazo de decadência para pleitear-se a anulação do negócio jurídico, contado:",
+     "fonte_nome": "Código Civil, art. 178, caput",
+     "fonte": "https://normas.leg.br/?urn=urn:lex:br:federal:lei:2002-01-10;10406"
+    },
+    {
+     "texto": "I - no caso de coação, do dia em que ela cessar;",
+     "fonte_nome": "Código Civil, art. 178, I",
+     "fonte": "https://normas.leg.br/?urn=urn:lex:br:federal:lei:2002-01-10;10406"
+    },
+    {
+     "texto": "II - no de erro, dolo, fraude contra credores, estado de perigo ou lesão, do dia em que se realizou o negócio jurídico;",
+     "fonte_nome": "Código Civil, art. 178, II",
+     "fonte": "https://normas.leg.br/?urn=urn:lex:br:federal:lei:2002-01-10;10406"
+    },
+    {
+     "texto": "Art. 179. Quando a lei dispuser que determinado ato é anulável, sem estabelecer prazo para pleitear-se a anulação, será este de dois anos, a contar da data da conclusão do ato.",
+     "fonte_nome": "Código Civil, art. 179",
+     "fonte": "https://normas.leg.br/?urn=urn:lex:br:federal:lei:2002-01-10;10406"
+    }
+   ],
+   "verificacao": {
+    "em": "2026-12-09",
+    "como": "Textos copiados da compilação do Código Civil no Normas.leg.br.",
+    "revisao_humana": null
+   }
+  },
+  {
+   "id": "confirmacao",
+   "aba": "lei",
+   "tipo": "Remissão",
+   "titulo": "Confirmação do negócio anulável: arts. 172 a 175",
+   "resumo": "O negócio anulável pode ser confirmado pelas partes, salvo direito de terceiro (art. 172). O ato de confirmação deve conter a substância do negócio celebrado e a vontade expressa de mantê-lo (art. 173). A confirmação expressa é escusada quando o negócio já foi cumprido em parte pelo devedor, ciente do vício que o inquinava (art. 174). A confirmação expressa, ou a execução voluntária do negócio anulável, importa a extinção de todas as ações, ou exceções, de que contra ele dispusesse o devedor (art. 175).",
+   "citacoes": [
+    {
+     "texto": "Art. 172. O negócio anulável pode ser confirmado pelas partes, salvo direito de terceiro.",
+     "fonte_nome": "Código Civil, art. 172",
+     "fonte": "https://normas.leg.br/?urn=urn:lex:br:federal:lei:2002-01-10;10406"
+    },
+    {
+     "texto": "Art. 173. O ato de confirmação deve conter a substância do negócio celebrado e a vontade expressa de mantê-lo.",
+     "fonte_nome": "Código Civil, art. 173",
+     "fonte": "https://normas.leg.br/?urn=urn:lex:br:federal:lei:2002-01-10;10406"
+    },
+    {
+     "texto": "Art. 174. É escusada a confirmação expressa, quando o negócio já foi cumprido em parte pelo devedor, ciente do vício que o inquinava.",
+     "fonte_nome": "Código Civil, art. 174",
+     "fonte": "https://normas.leg.br/?urn=urn:lex:br:federal:lei:2002-01-10;10406"
+    },
+    {
+     "texto": "Art. 175. A confirmação expressa, ou a execução voluntária de negócio anulável, nos termos dos arts. 172 a 174, importa a extinção de todas as ações, ou exceções, de que contra ele dispusesse o devedor.",
+     "fonte_nome": "Código Civil, art. 175",
+     "fonte": "https://normas.leg.br/?urn=urn:lex:br:federal:lei:2002-01-10;10406"
+    }
+   ],
+   "verificacao": {
+    "em": "2026-12-09",
+    "como": "Textos copiados da compilação do Código Civil no Normas.leg.br.",
+    "revisao_humana": null
+   }
+  },
+  {
+   "id": "terceiro-dolo-coacao",
+   "aba": "lei",
+   "tipo": "Remissão",
+   "titulo": "Dolo de terceiro (art. 148) e coação de terceiro (arts. 154 e 155)",
+   "resumo": "Pelo art. 148, o negócio pode ser anulado por dolo de terceiro se a parte a quem aproveite dele tivesse ou devesse ter conhecimento; em caso contrário, o negócio subsiste e o terceiro responde por todas as perdas e danos da parte a quem ludibriou. Na coação exercida por terceiro, a regra é parecida: o negócio é viciado se a parte a que aproveite tivesse ou devesse ter conhecimento da coação, e essa parte responde solidariamente com o terceiro por perdas e danos (art. 154); sem esse conhecimento, o negócio subsiste, mas o autor da coação responde por todas as perdas e danos que houver causado ao coacto (art. 155).",
+   "citacoes": [
+    {
+     "texto": "Art. 148. Pode também ser anulado o negócio jurídico por dolo de terceiro, se a parte a quem aproveite dele tivesse ou devesse ter conhecimento; em caso contrário, ainda que subsista o negócio jurídico, o terceiro responderá por todas as perdas e danos da parte a quem ludibriou.",
+     "fonte_nome": "Código Civil, art. 148",
+     "fonte": "https://normas.leg.br/?urn=urn:lex:br:federal:lei:2002-01-10;10406"
+    },
+    {
+     "texto": "Art. 154. Vicia o negócio jurídico a coação exercida por terceiro, se dela tivesse ou devesse ter conhecimento a parte a que aproveite, e esta responderá solidariamente com aquele por perdas e danos.",
+     "fonte_nome": "Código Civil, art. 154",
+     "fonte": "https://normas.leg.br/?urn=urn:lex:br:federal:lei:2002-01-10;10406"
+    },
+    {
+     "texto": "Art. 155. Subsistirá o negócio jurídico, se a coação decorrer de terceiro, sem que a parte a que aproveite dela tivesse ou devesse ter conhecimento; mas o autor da coação responderá por todas as perdas e danos que houver causado ao coacto.",
+     "fonte_nome": "Código Civil, art. 155",
+     "fonte": "https://normas.leg.br/?urn=urn:lex:br:federal:lei:2002-01-10;10406"
+    }
+   ],
+   "verificacao": {
+    "em": "2026-12-09",
+    "como": "Textos copiados da compilação do Código Civil no Normas.leg.br.",
+    "revisao_humana": null
+   }
+  },
+  {
+   "id": "erro-indicacao-1903",
+   "aba": "lei",
+   "tipo": "Remissão",
+   "titulo": "Erro de indicação: art. 142 e, no testamento, art. 1.903",
+   "resumo": "Pelo art. 142, o erro de indicação da pessoa ou da coisa não vicia o negócio quando, por seu contexto e pelas circunstâncias, se puder identificar a coisa ou pessoa cogitada. Para o testamento, o art. 1.903 dispõe que o erro na designação da pessoa do herdeiro, do legatário, ou da coisa legada anula a disposição, salvo se, pelo contexto do testamento, por outros documentos, ou por fatos inequívocos, se puder identificar a pessoa ou coisa a que o testador queria referir-se.",
+   "citacoes": [
+    {
+     "texto": "Art. 142. O erro de indicação da pessoa ou da coisa, a que se referir a declaração de vontade, não viciará o negócio quando, por seu contexto e pelas circunstâncias, se puder identificar a coisa ou pessoa cogitada.",
+     "fonte_nome": "Código Civil, art. 142",
+     "fonte": "https://normas.leg.br/?urn=urn:lex:br:federal:lei:2002-01-10;10406"
+    },
+    {
+     "texto": "Art. 1.903. O erro na designação da pessoa do herdeiro, do legatário, ou da coisa legada anula a disposição, salvo se, pelo contexto do testamento, por outros documentos, ou por fatos inequívocos, se puder identificar a pessoa ou coisa a que o testador queria referir-se.",
+     "fonte_nome": "Código Civil, art. 1.903",
+     "fonte": "https://normas.leg.br/?urn=urn:lex:br:federal:lei:2002-01-10;10406"
+    }
+   ],
+   "verificacao": {
+    "em": "2026-12-09",
+    "como": "Textos copiados da compilação do Código Civil no Normas.leg.br.",
+    "revisao_humana": null
+   }
+  },
+  {
+   "id": "erro-dolo-outros-artigos",
+   "aba": "lei",
+   "tipo": "Remissão",
+   "titulo": "Erro e dolo em outras partes do Código: confissão, transação, casamento e testamento",
+   "resumo": "Além dos arts. 138 a 150, o Código trata do erro e do dolo em regras próprias. A confissão é irrevogável, mas pode ser anulada se decorreu de erro de fato ou de coação (art. 214). A transação só se anula por dolo, coação, ou erro essencial quanto à pessoa ou coisa controversa, e não se anula por erro de direito a respeito das questões que foram objeto de controvérsia entre as partes (art. 849 e parágrafo único). O casamento pode ser anulado por vício da vontade, se houve por parte de um dos nubentes, ao consentir, erro essencial quanto à pessoa do outro (art. 1.556), nas hipóteses do art. 1.557; somente o cônjuge que incidiu em erro pode demandar a anulação, e a coabitação, havendo ciência do vício, valida o ato, com as ressalvas do art. 1.559; o prazo da ação, contado da celebração, é de três anos nos casos do art. 1.557 (art. 1.560, III). As disposições testamentárias inquinadas de erro, dolo ou coação são anuláveis, e o direito de anulá-las se extingue em quatro anos, contados de quando o interessado tiver conhecimento do vício (art. 1.909 e parágrafo único).",
+   "citacoes": [
+    {
+     "texto": "Art. 214. A confissão é irrevogável, mas pode ser anulada se decorreu de erro de fato ou de coação.",
+     "fonte_nome": "Código Civil, art. 214",
+     "fonte": "https://normas.leg.br/?urn=urn:lex:br:federal:lei:2002-01-10;10406"
+    },
+    {
+     "texto": "Art. 849. A transação só se anula por dolo, coação, ou erro essencial quanto à pessoa ou coisa controversa.",
+     "fonte_nome": "Código Civil, art. 849, caput",
+     "fonte": "https://normas.leg.br/?urn=urn:lex:br:federal:lei:2002-01-10;10406"
+    },
+    {
+     "texto": "Parágrafo único. A transação não se anula por erro de direito a respeito das questões que foram objeto de controvérsia entre as partes.",
+     "fonte_nome": "Código Civil, art. 849, parágrafo único",
+     "fonte": "https://normas.leg.br/?urn=urn:lex:br:federal:lei:2002-01-10;10406"
+    },
+    {
+     "texto": "Art. 1.556. O casamento pode ser anulado por vício da vontade, se houve por parte de um dos nubentes, ao consentir, erro essencial quanto à pessoa do outro.",
+     "fonte_nome": "Código Civil, art. 1.556",
+     "fonte": "https://normas.leg.br/?urn=urn:lex:br:federal:lei:2002-01-10;10406"
+    },
+    {
+     "texto": "Art. 1.557. Considera-se erro essencial sobre a pessoa do outro cônjuge: I - o que diz respeito à sua identidade, sua honra e boa fama, sendo esse erro tal que o seu conhecimento ulterior torne insuportável a vida em comum ao cônjuge enganado;",
+     "fonte_nome": "Código Civil, art. 1.557, caput e I",
+     "fonte": "https://normas.leg.br/?urn=urn:lex:br:federal:lei:2002-01-10;10406"
+    },
+    {
+     "texto": "Art. 1.559. Somente o cônjuge que incidiu em erro, ou sofreu coação, pode demandar a anulação do casamento; mas a coabitação, havendo ciência do vício, valida o ato, ressalvadas as hipóteses dos incisos III e IV do art. 1.557.",
+     "fonte_nome": "Código Civil, art. 1.559",
+     "fonte": "https://normas.leg.br/?urn=urn:lex:br:federal:lei:2002-01-10;10406"
+    },
+    {
+     "texto": "Art. 1.560. O prazo para ser intentada a ação de anulação do casamento, a contar da data da celebração, é de:",
+     "fonte_nome": "Código Civil, art. 1.560, caput",
+     "fonte": "https://normas.leg.br/?urn=urn:lex:br:federal:lei:2002-01-10;10406"
+    },
+    {
+     "texto": "III - três anos, nos casos dos incisos I a IV do art. 1.557;",
+     "fonte_nome": "Código Civil, art. 1.560, III",
+     "fonte": "https://normas.leg.br/?urn=urn:lex:br:federal:lei:2002-01-10;10406"
+    },
+    {
+     "texto": "Art. 1.909. São anuláveis as disposições testamentárias inquinadas de erro, dolo ou coação.",
+     "fonte_nome": "Código Civil, art. 1.909, caput",
+     "fonte": "https://normas.leg.br/?urn=urn:lex:br:federal:lei:2002-01-10;10406"
+    },
+    {
+     "texto": "Parágrafo único. Extingue-se em quatro anos o direito de anular a disposição, contados de quando o interessado tiver conhecimento do vício.",
+     "fonte_nome": "Código Civil, art. 1.909, parágrafo único",
+     "fonte": "https://normas.leg.br/?urn=urn:lex:br:federal:lei:2002-01-10;10406"
+    }
+   ],
+   "interpretacao": "Nessas regras especiais o prazo ou o termo inicial muda: no testamento, os quatro anos contam do conhecimento do vício (art. 1.909, parágrafo único), e não do dia do negócio, como no art. 178, II.",
+   "verificacao": {
+    "em": "2026-12-09",
+    "como": "Textos copiados da compilação do Código Civil no Normas.leg.br.",
+    "revisao_humana": null
+   }
+  },
+  {
+   "id": "menor-oculta-idade-180",
+   "aba": "lei",
+   "tipo": "Remissão",
+   "titulo": "Art. 180: o menor que oculta a idade",
+   "resumo": "O menor, entre dezesseis e dezoito anos, não pode, para eximir-se de uma obrigação, invocar a sua idade se dolosamente a ocultou quando inquirido pela outra parte, ou se, no ato de obrigar-se, declarou-se maior (art. 180).",
+   "citacoes": [
+    {
+     "texto": "Art. 180. O menor, entre dezesseis e dezoito anos, não pode, para eximir-se de uma obrigação, invocar a sua idade se dolosamente a ocultou quando inquirido pela outra parte, ou se, no ato de obrigar-se, declarou-se maior.",
+     "fonte_nome": "Código Civil, art. 180",
+     "fonte": "https://normas.leg.br/?urn=urn:lex:br:federal:lei:2002-01-10;10406"
+    }
+   ],
+   "verificacao": {
+    "em": "2026-12-09",
+    "como": "Texto copiado da compilação do Código Civil no Normas.leg.br.",
+    "revisao_humana": null
+   }
+  },
+  {
+   "id": "erro-conceito-stj",
+   "aba": "doutrina",
+   "tipo": "Fundamentação do STJ",
+   "titulo": "O que é o erro e como ele precisa ser provado (Informativo 411)",
+   "resumo": "No REsp 1.078.285-MS (julgado em 13/10/2009), sobre ação negatória de paternidade, o STJ observou que o reconhecimento espontâneo da paternidade só pode ser desfeito se demonstrado vício de consentimento ou falsidade do registro, conforme o art. 1.604. O tribunal explicou que, por erro, deve-se compreender a falsa representação da realidade ou ideia falsa da realidade, como apregoado na doutrina, e que o erro essencial apto a anular a filiação assentada no registro civil deve estar evidenciado nos autos de forma clara e robusta. No caso, não se reconheceu o erro.",
+   "citacoes": [
+    {
+     "texto": "Observou que o reconhecimento espontâneo da paternidade somente pode ser desfeito se demonstrado o vício de consentimento ou falsidade do registrado, conforme disposto no art. 1.604 do CC/2002. Esclareceu que, por erro de conhecimento, deve-se compreender a falsa representação da realidade ou idéia falsa da realidade, tal como apregoado na doutrina. Ademais, no contexto dos autos, não se denota emprego de diligência apta a configurar o alegado erro substancial escusável. Anotou ainda que o erro essencial apto a anular a filiação assentada no registro civil deve estar evidenciado nos autos de forma clara e robusta, o que não se verificou no caso.",
+     "fonte_nome": "STJ, Informativo de Jurisprudência nº 411 (REsp 1.078.285-MS)",
+     "fonte": "https://processo.stj.jus.br/jurisprudencia/externo/informativo/?acao=pesquisarumaedicao&livre=0411.cod."
+    },
+    {
+     "texto": "REsp 1.078.285-MS, Rel. Min. Massami Uyeda, julgado em 13/10/2009.",
+     "fonte_nome": "STJ, Informativo de Jurisprudência nº 411 (REsp 1.078.285-MS, identificação do julgado)",
+     "fonte": "https://processo.stj.jus.br/jurisprudencia/externo/informativo/?acao=pesquisarumaedicao&livre=0411.cod."
+    },
+    {
+     "texto": "Art. 1.604. Ninguém pode vindicar estado contrário ao que resulta do registro de nascimento, salvo provando-se erro ou falsidade do registro.",
+     "fonte_nome": "Código Civil, art. 1.604",
+     "fonte": "https://normas.leg.br/?urn=urn:lex:br:federal:lei:2002-01-10;10406"
+    }
+   ],
+   "interpretacao": "O caso é de Direito de Família (art. 1.604), não de contrato; a definição de erro, porém, é a mesma ideia de vício de consentimento dos arts. 138 a 144. O informativo não nomeia o autor da doutrina a que se refere.",
+   "verificacao": {
+    "em": "2026-12-09",
+    "como": "Trechos copiados do Informativo oficial do STJ nº 411; art. 1.604 copiado da compilação do Código Civil no Normas.leg.br.",
+    "revisao_humana": null
+   }
+  },
+  {
+   "id": "prazo-178-partilha-stj",
+   "aba": "jurisprudencia",
+   "tipo": "Entendimento do STJ (informativo)",
+   "titulo": "Prazo do art. 178 para anular partilha em dissolução de união estável (Informativo 600)",
+   "resumo": "No REsp 1.621.610-SP (julgado em 7/2/2017, DJe 20/3/2017), o STJ decidiu que é de quatro anos o prazo de decadência para anular partilha de bens em dissolução de união estável por vício de consentimento. O tribunal recusou aplicar por analogia o prazo de um ano da partilha hereditária (art. 2.027, parágrafo único) e afirmou que o art. 178 estabelece o prazo de decadência de 4 anos para anular, por vício da vontade (erro, dolo, coação e lesão), o negócio jurídico.",
+   "citacoes": [
+    {
+     "texto": "REsp 1.621.610-SP, Rel. Min. Luis Felipe Salomão, por unanimidade, julgado em 7/2/2017, DJe 20/3/2017.",
+     "fonte_nome": "STJ, Informativo de Jurisprudência nº 600 (REsp 1.621.610-SP, identificação do julgado)",
+     "fonte": "https://processo.stj.jus.br/jurisprudencia/externo/informativo/?acao=pesquisarumaedicao&livre=0600.cod."
+    },
+    {
+     "texto": "É de quatro anos o prazo de decadência para anular partilha de bens em dissolução de união estável, por vício de consentimento (coação), nos termos do art. 178 do Código Civil.",
+     "fonte_nome": "STJ, Informativo de Jurisprudência nº 600 (REsp 1.621.610-SP, destaque)",
+     "fonte": "https://processo.stj.jus.br/jurisprudencia/externo/informativo/?acao=pesquisarumaedicao&livre=0600.cod."
+    },
+    {
+     "texto": "Ademais, não parece possível a exegese extensiva, por meio da analogia, quando sabidamente existe, no próprio ordenamento jurídico, regra jurídica geral que se amolda perfeitamente à tipicidade do caso - art. 178 do CC, que estabelece o prazo de decadência de 4 anos para anular, por vício da vontade (erro, dolo, coação e lesão) o negócio jurídico, como sói a partilha fruto da autonomia da vontade para dissolução de casamento ou união estável.",
+     "fonte_nome": "STJ, Informativo de Jurisprudência nº 600 (REsp 1.621.610-SP)",
+     "fonte": "https://processo.stj.jus.br/jurisprudencia/externo/informativo/?acao=pesquisarumaedicao&livre=0600.cod."
+    },
+    {
+     "texto": "Art. 178. É de quatro anos o prazo de decadência para pleitear-se a anulação do negócio jurídico, contado:",
+     "fonte_nome": "Código Civil, art. 178, caput",
+     "fonte": "https://normas.leg.br/?urn=urn:lex:br:federal:lei:2002-01-10;10406"
+    },
+    {
+     "texto": "Parágrafo único. Extingue-se em um ano o direito de anular a partilha.",
+     "fonte_nome": "Código Civil, art. 2.027, parágrafo único",
+     "fonte": "https://normas.leg.br/?urn=urn:lex:br:federal:lei:2002-01-10;10406"
+    }
+   ],
+   "interpretacao": "O caso concreto era de coação; a menção a erro e dolo está na fundamentação. É decisão de turma, não tese repetitiva.",
+   "verificacao": {
+    "em": "2026-12-09",
+    "como": "Trechos copiados do Informativo oficial do STJ nº 600; textos de lei copiados da compilação do Código Civil no Normas.leg.br.",
+    "revisao_humana": null
+   }
+  }
+ ],
+ "pendentes": [
+  {
+   "o_que": "Enunciados das Jornadas de Direito Civil do CJF (doutrina) sobre os arts. 138 a 150",
+   "motivo": "O portal do CJF (www.cjf.jus.br/enunciados) abre, mas o conteúdo dos enunciados não carrega em acesso automatizado (teste de 09/12/2026, inclusive com navegador headless); nenhum enunciado foi conferido literalmente no portal oficial."
+  },
+  {
+   "o_que": "Doutrina com nome de autor, obra e página",
+   "motivo": "As fontes oficiais conferidas (informativos do STJ) não nomeiam autor ou obra nos trechos usados; só entra quando o trecho for conferido na obra ou em decisão oficial que o cite."
+  },
+  {
+   "o_que": "Íntegra dos acórdãos citados",
+   "motivo": "Os acórdãos e as buscas de jurisprudência do STJ ficam atrás do bloqueio automático do tribunal; foram usados só os Informativos de Jurisprudência oficiais."
+  },
+  {
+   "o_que": "Súmulas do STF",
+   "motivo": "O portal do STF recusa acessos automatizados vindos do servidor desta verificação."
+  },
+  {
+   "o_que": "Súmulas do STJ aprovadas depois de 05/12/2025",
+   "motivo": "O documento oficial \"Enunciados das Súmulas do STJ\" usado nesta verificação foi gerado em 05/12/2025; súmulas posteriores, se houver, não foram conferidas."
+  },
+  {
+   "o_que": "Alterações do Código Civil posteriores a dezembro de 2024",
+   "motivo": "A compilação da Câmara usada (metadados: modificada em 28/06/2024) traz notas de alteração até a Lei nº 15.068, de 23/12/2024. Se lei posterior tiver mudado algum dos arts. 138 a 150, a mudança não aparece aqui; o texto compilado do Planalto, que serviria de comparação, não pôde ser aberto."
+  },
+  {
+   "o_que": "Súmulas do STJ sobre erro ou dolo (arts. 138 a 150)",
+   "motivo": "A busca no documento oficial \"Enunciados das Súmulas do STJ\" (gerado em 05/12/2025) por erro, dolo, anulação e vício de consentimento não achou enunciado sobre estes artigos (a Súmula 322 fala em \"prova do erro\" na repetição de indébito, trata de repetição de indébito em contratos de abertura de crédito, não destes artigos)."
+  },
+  {
+   "o_que": "Temas repetitivos do STJ sobre os arts. 138 a 150",
+   "motivo": "A busca feita nesta verificação não indicou tema repetitivo cuja tese trate destes artigos; nenhum foi conferido."
+  },
+  {
+   "o_que": "Prazo para anular ato doloso do procurador (notícia do STJ de 03/12/2025) e REsp 1.073.340-PB (dolo por omissão na compra e venda)",
+   "motivo": "A busca indicou a notícia e uma revista eletrônica do STJ, mas não o Informativo de Jurisprudência correspondente; o portal de notícias e os acórdãos do STJ bloqueiam acesso automatizado, e nada sobre esses casos foi conferido. Os Informativos 664 e 32 (edição extraordinária), apontados pela busca, foram baixados e não tratam destes artigos."
+  }
+ ]
+}
