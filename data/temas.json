@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-08T21:33:29+00:00",
+ "gerado_em": "2026-12-09T20:13:13+00:00",
  "fonte": "API Pública do DataJud (CNJ)",
  "temas": {
   "cp-121": {
@@ -467,6 +467,19 @@
      "coletado_em": "2026-11-25T16:54:09+00:00"
     },
     {
+     "alias": "tre-pa",
+     "sigla": "TRE-PA",
+     "nome": "Tribunal Regional Eleitoral do Pará",
+     "ramo": "Eleitoral",
+     "total": 2,
+     "por_assunto": {
+      "3370": 2,
+      "3371": 0,
+      "3372": 0
+     },
+     "coletado_em": "2026-12-09T18:55:50+00:00"
+    },
+    {
      "alias": "tre-ma",
      "sigla": "TRE-MA",
      "nome": "Tribunal Regional Eleitoral do Maranhão",
@@ -517,6 +530,32 @@
       "3372": 1
      },
      "coletado_em": "2026-12-08T21:33:29+00:00"
+    },
+    {
+     "alias": "tre-rj",
+     "sigla": "TRE-RJ",
+     "nome": "Tribunal Regional Eleitoral do Rio de Janeiro",
+     "ramo": "Eleitoral",
+     "total": 1,
+     "por_assunto": {
+      "3370": 0,
+      "3371": 0,
+      "3372": 1
+     },
+     "coletado_em": "2026-12-09T19:08:54+00:00"
+    },
+    {
+     "alias": "tre-rn",
+     "sigla": "TRE-RN",
+     "nome": "Tribunal Regional Eleitoral do Rio Grande do Norte",
+     "ramo": "Eleitoral",
+     "total": 1,
+     "por_assunto": {
+      "3370": 1,
+      "3371": 0,
+      "3372": 0
+     },
+     "coletado_em": "2026-12-09T19:16:55+00:00"
     },
     {
      "alias": "tst",
@@ -998,6 +1037,58 @@
       "3372": 0
      },
      "coletado_em": "2026-12-08T19:22:03+00:00"
+    },
+    {
+     "alias": "tre-pr",
+     "sigla": "TRE-PR",
+     "nome": "Tribunal Regional Eleitoral do Paraná",
+     "ramo": "Eleitoral",
+     "total": 0,
+     "por_assunto": {
+      "3370": 0,
+      "3371": 0,
+      "3372": 0
+     },
+     "coletado_em": "2026-12-09T19:02:30+00:00"
+    },
+    {
+     "alias": "tre-ro",
+     "sigla": "TRE-RO",
+     "nome": "Tribunal Regional Eleitoral de Rondônia",
+     "ramo": "Eleitoral",
+     "total": 0,
+     "por_assunto": {
+      "3370": 0,
+      "3371": 0,
+      "3372": 0
+     },
+     "coletado_em": "2026-12-09T19:28:09+00:00"
+    },
+    {
+     "alias": "tre-rr",
+     "sigla": "TRE-RR",
+     "nome": "Tribunal Regional Eleitoral de Roraima",
+     "ramo": "Eleitoral",
+     "total": 0,
+     "por_assunto": {
+      "3370": 0,
+      "3371": 0,
+      "3372": 0
+     },
+     "coletado_em": "2026-12-09T19:55:46+00:00"
+    },
+    {
+     "alias": "tre-rs",
+     "sigla": "TRE-RS",
+     "nome": "Tribunal Regional Eleitoral do Rio Grande do Sul",
+     "ramo": "Eleitoral",
+     "total": 0,
+     "por_assunto": {
+      "3370": 0,
+      "3371": 0,
+      "3372": 0
+     },
+     "coletado_em": "2026-12-09T20:11:31+00:00"
     }
    ]
   },
@@ -1462,6 +1553,22 @@
      "coletado_em": "2026-11-26T14:58:14+00:00"
     },
     {
+     "alias": "tre-pr",
+     "sigla": "TRE-PR",
+     "nome": "Tribunal Regional Eleitoral do Paraná",
+     "ramo": "Eleitoral",
+     "total": 4,
+     "por_assunto": {
+      "3416": 3,
+      "3417": 1,
+      "5564": 0,
+      "5565": 0,
+      "9675": 0,
+      "9676": 0
+     },
+     "coletado_em": "2026-12-09T19:02:30+00:00"
+    },
+    {
      "alias": "tre-am",
      "sigla": "TRE-AM",
      "nome": "Tribunal Regional Eleitoral do Amazonas",
@@ -1588,6 +1695,54 @@
       "9676": 0
      },
      "coletado_em": "2026-12-08T18:57:03+00:00"
+    },
+    {
+     "alias": "tre-pa",
+     "sigla": "TRE-PA",
+     "nome": "Tribunal Regional Eleitoral do Pará",
+     "ramo": "Eleitoral",
+     "total": 1,
+     "por_assunto": {
+      "3416": 1,
+      "3417": 0,
+      "5564": 0,
+      "5565": 0,
+      "9675": 0,
+      "9676": 0
+     },
+     "coletado_em": "2026-12-09T18:55:50+00:00"
+    },
+    {
+     "alias": "tre-rn",
+     "sigla": "TRE-RN",
+     "nome": "Tribunal Regional Eleitoral do Rio Grande do Norte",
+     "ramo": "Eleitoral",
+     "total": 1,
+     "por_assunto": {
+      "3416": 1,
+      "3417": 0,
+      "5564": 0,
+      "5565": 0,
+      "9675": 0,
+      "9676": 0
+     },
+     "coletado_em": "2026-12-09T19:16:55+00:00"
+    },
+    {
+     "alias": "tre-rs",
+     "sigla": "TRE-RS",
+     "nome": "Tribunal Regional Eleitoral do Rio Grande do Sul",
+     "ramo": "Eleitoral",
+     "total": 1,
+     "por_assunto": {
+      "3416": 0,
+      "3417": 1,
+      "5564": 0,
+      "5565": 0,
+      "9675": 0,
+      "9676": 0
+     },
+     "coletado_em": "2026-12-09T20:11:31+00:00"
     },
     {
      "alias": "trt1",
@@ -2084,6 +2239,54 @@
       "9676": 0
      },
      "coletado_em": "2026-12-08T21:33:29+00:00"
+    },
+    {
+     "alias": "tre-rj",
+     "sigla": "TRE-RJ",
+     "nome": "Tribunal Regional Eleitoral do Rio de Janeiro",
+     "ramo": "Eleitoral",
+     "total": 0,
+     "por_assunto": {
+      "3416": 0,
+      "3417": 0,
+      "5564": 0,
+      "5565": 0,
+      "9675": 0,
+      "9676": 0
+     },
+     "coletado_em": "2026-12-09T19:08:54+00:00"
+    },
+    {
+     "alias": "tre-ro",
+     "sigla": "TRE-RO",
+     "nome": "Tribunal Regional Eleitoral de Rondônia",
+     "ramo": "Eleitoral",
+     "total": 0,
+     "por_assunto": {
+      "3416": 0,
+      "3417": 0,
+      "5564": 0,
+      "5565": 0,
+      "9675": 0,
+      "9676": 0
+     },
+     "coletado_em": "2026-12-09T19:28:09+00:00"
+    },
+    {
+     "alias": "tre-rr",
+     "sigla": "TRE-RR",
+     "nome": "Tribunal Regional Eleitoral de Roraima",
+     "ramo": "Eleitoral",
+     "total": 0,
+     "por_assunto": {
+      "3416": 0,
+      "3417": 0,
+      "5564": 0,
+      "5565": 0,
+      "9675": 0,
+      "9676": 0
+     },
+     "coletado_em": "2026-12-09T19:55:46+00:00"
     }
    ]
   },
@@ -2588,6 +2791,20 @@
      "coletado_em": "2026-11-25T16:54:09+00:00"
     },
     {
+     "alias": "tre-rj",
+     "sigla": "TRE-RJ",
+     "nome": "Tribunal Regional Eleitoral do Rio de Janeiro",
+     "ramo": "Eleitoral",
+     "total": 1,
+     "por_assunto": {
+      "3419": 1,
+      "5566": 0,
+      "5567": 0,
+      "9678": 0
+     },
+     "coletado_em": "2026-12-09T19:08:54+00:00"
+    },
+    {
      "alias": "tst",
      "sigla": "TST",
      "nome": "Tribunal Superior do Trabalho",
@@ -3120,6 +3337,20 @@
      "coletado_em": "2026-12-08T19:22:03+00:00"
     },
     {
+     "alias": "tre-pa",
+     "sigla": "TRE-PA",
+     "nome": "Tribunal Regional Eleitoral do Pará",
+     "ramo": "Eleitoral",
+     "total": 0,
+     "por_assunto": {
+      "3419": 0,
+      "5566": 0,
+      "5567": 0,
+      "9678": 0
+     },
+     "coletado_em": "2026-12-09T18:55:50+00:00"
+    },
+    {
      "alias": "tre-pb",
      "sigla": "TRE-PB",
      "nome": "Tribunal Regional Eleitoral da Paraíba",
@@ -3160,6 +3391,76 @@
       "9678": 0
      },
      "coletado_em": "2026-12-08T21:33:29+00:00"
+    },
+    {
+     "alias": "tre-pr",
+     "sigla": "TRE-PR",
+     "nome": "Tribunal Regional Eleitoral do Paraná",
+     "ramo": "Eleitoral",
+     "total": 0,
+     "por_assunto": {
+      "3419": 0,
+      "5566": 0,
+      "5567": 0,
+      "9678": 0
+     },
+     "coletado_em": "2026-12-09T19:02:30+00:00"
+    },
+    {
+     "alias": "tre-rn",
+     "sigla": "TRE-RN",
+     "nome": "Tribunal Regional Eleitoral do Rio Grande do Norte",
+     "ramo": "Eleitoral",
+     "total": 0,
+     "por_assunto": {
+      "3419": 0,
+      "5566": 0,
+      "5567": 0,
+      "9678": 0
+     },
+     "coletado_em": "2026-12-09T19:16:55+00:00"
+    },
+    {
+     "alias": "tre-ro",
+     "sigla": "TRE-RO",
+     "nome": "Tribunal Regional Eleitoral de Rondônia",
+     "ramo": "Eleitoral",
+     "total": 0,
+     "por_assunto": {
+      "3419": 0,
+      "5566": 0,
+      "5567": 0,
+      "9678": 0
+     },
+     "coletado_em": "2026-12-09T19:28:09+00:00"
+    },
+    {
+     "alias": "tre-rr",
+     "sigla": "TRE-RR",
+     "nome": "Tribunal Regional Eleitoral de Roraima",
+     "ramo": "Eleitoral",
+     "total": 0,
+     "por_assunto": {
+      "3419": 0,
+      "5566": 0,
+      "5567": 0,
+      "9678": 0
+     },
+     "coletado_em": "2026-12-09T19:55:46+00:00"
+    },
+    {
+     "alias": "tre-rs",
+     "sigla": "TRE-RS",
+     "nome": "Tribunal Regional Eleitoral do Rio Grande do Sul",
+     "ramo": "Eleitoral",
+     "total": 0,
+     "por_assunto": {
+      "3419": 0,
+      "5566": 0,
+      "5567": 0,
+      "9678": 0
+     },
+     "coletado_em": "2026-12-09T20:11:31+00:00"
     }
    ]
   },
@@ -3518,6 +3819,18 @@
       "9859": 0
      },
      "coletado_em": "2026-12-08T17:07:37+00:00"
+    },
+    {
+     "alias": "tre-rj",
+     "sigla": "TRE-RJ",
+     "nome": "Tribunal Regional Eleitoral do Rio de Janeiro",
+     "ramo": "Eleitoral",
+     "total": 2,
+     "por_assunto": {
+      "3608": 2,
+      "9859": 0
+     },
+     "coletado_em": "2026-12-09T19:08:54+00:00"
     },
     {
      "alias": "trt1",
@@ -3940,6 +4253,18 @@
      "coletado_em": "2026-12-08T19:22:03+00:00"
     },
     {
+     "alias": "tre-pa",
+     "sigla": "TRE-PA",
+     "nome": "Tribunal Regional Eleitoral do Pará",
+     "ramo": "Eleitoral",
+     "total": 0,
+     "por_assunto": {
+      "3608": 0,
+      "9859": 0
+     },
+     "coletado_em": "2026-12-09T18:55:50+00:00"
+    },
+    {
      "alias": "tre-pb",
      "sigla": "TRE-PB",
      "nome": "Tribunal Regional Eleitoral da Paraíba",
@@ -3974,6 +4299,66 @@
       "9859": 0
      },
      "coletado_em": "2026-12-08T21:33:29+00:00"
+    },
+    {
+     "alias": "tre-pr",
+     "sigla": "TRE-PR",
+     "nome": "Tribunal Regional Eleitoral do Paraná",
+     "ramo": "Eleitoral",
+     "total": 0,
+     "por_assunto": {
+      "3608": 0,
+      "9859": 0
+     },
+     "coletado_em": "2026-12-09T19:02:30+00:00"
+    },
+    {
+     "alias": "tre-rn",
+     "sigla": "TRE-RN",
+     "nome": "Tribunal Regional Eleitoral do Rio Grande do Norte",
+     "ramo": "Eleitoral",
+     "total": 0,
+     "por_assunto": {
+      "3608": 0,
+      "9859": 0
+     },
+     "coletado_em": "2026-12-09T19:16:55+00:00"
+    },
+    {
+     "alias": "tre-ro",
+     "sigla": "TRE-RO",
+     "nome": "Tribunal Regional Eleitoral de Rondônia",
+     "ramo": "Eleitoral",
+     "total": 0,
+     "por_assunto": {
+      "3608": 0,
+      "9859": 0
+     },
+     "coletado_em": "2026-12-09T19:28:09+00:00"
+    },
+    {
+     "alias": "tre-rr",
+     "sigla": "TRE-RR",
+     "nome": "Tribunal Regional Eleitoral de Roraima",
+     "ramo": "Eleitoral",
+     "total": 0,
+     "por_assunto": {
+      "3608": 0,
+      "9859": 0
+     },
+     "coletado_em": "2026-12-09T19:55:46+00:00"
+    },
+    {
+     "alias": "tre-rs",
+     "sigla": "TRE-RS",
+     "nome": "Tribunal Regional Eleitoral do Rio Grande do Sul",
+     "ramo": "Eleitoral",
+     "total": 0,
+     "por_assunto": {
+      "3608": 0,
+      "9859": 0
+     },
+     "coletado_em": "2026-12-09T20:11:31+00:00"
     }
    ]
   }

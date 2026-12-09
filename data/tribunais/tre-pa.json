@@ -4,14 +4,16 @@
  "nome": "Tribunal Regional Eleitoral do Pará",
  "ramo": "Eleitoral",
  "partes_atualizadas_em": {
-  "graus": "2026-12-08T19:25:26+00:00",
-  "formatos": "2026-12-08T19:26:24+00:00",
-  "sistemas": "2026-12-08T19:26:46+00:00",
-  "classes": "2026-12-08T19:28:30+00:00",
-  "assuntos": "2026-12-08T19:30:15+00:00",
-  "orgaos": "2026-12-08T19:32:42+00:00",
-  "total": "2026-12-08T19:35:40+00:00",
-  "mensal": "2026-12-08T19:45:48+00:00"
+  "graus": "2026-12-09T18:46:21+00:00",
+  "formatos": "2026-12-09T18:48:01+00:00",
+  "sistemas": "2026-12-09T18:48:59+00:00",
+  "classes": "2026-12-09T18:50:20+00:00",
+  "assuntos": "2026-12-09T18:51:17+00:00",
+  "orgaos": "2026-12-09T18:51:54+00:00",
+  "total": "2026-12-09T18:52:42+00:00",
+  "mensal": "2026-12-09T18:55:18+00:00",
+  "anual": "2026-12-09T18:53:03+00:00",
+  "temas": "2026-12-09T18:55:50+00:00"
  },
  "graus": [
   {
@@ -380,18 +382,163 @@
    "qtd": 0
   }
  ],
- "erros": {
-  "anual": "HTTP 429: {\"error\":{\"root_cause\":[],\"type\":\"search_phase_execution_exception\",\"reason\":\"\",\"phase\":\"fetch\",\"grouped\":true,\"failed_shards\":[],\"caused_by\":{\"type\":\"es_reject",
-  "temas": "HTTP 429: {\"error\":{\"root_cause\":[{\"type\":\"es_rejected_execution_exception\",\"reason\":\"rejected execution of TimedRunnable{original=ActionRunnable#wrap[org.elasticsearch.s"
- },
- "atualizado_em": "2026-12-08T19:45:48+00:00",
+ "erros": {},
+ "atualizado_em": "2026-12-09T18:55:50+00:00",
  "totais_partes": {
   "graus": 219292,
   "formatos": 219292,
   "sistemas": 219292,
   "classes": 219292,
   "assuntos": 219292,
-  "orgaos": 219292
+  "orgaos": 219292,
+  "temas": 3
  },
- "parte_mais_antiga_em": ""
+ "parte_mais_antiga_em": "2026-12-09T18:46:21+00:00",
+ "anual": [
+  {
+   "ano": "2000",
+   "qtd": 0
+  },
+  {
+   "ano": "2001",
+   "qtd": 0
+  },
+  {
+   "ano": "2002",
+   "qtd": 0
+  },
+  {
+   "ano": "2003",
+   "qtd": 0
+  },
+  {
+   "ano": "2004",
+   "qtd": 0
+  },
+  {
+   "ano": "2005",
+   "qtd": 0
+  },
+  {
+   "ano": "2006",
+   "qtd": 3
+  },
+  {
+   "ano": "2007",
+   "qtd": 2
+  },
+  {
+   "ano": "2008",
+   "qtd": 12
+  },
+  {
+   "ano": "2009",
+   "qtd": 9
+  },
+  {
+   "ano": "2010",
+   "qtd": 20
+  },
+  {
+   "ano": "2011",
+   "qtd": 234
+  },
+  {
+   "ano": "2012",
+   "qtd": 1452
+  },
+  {
+   "ano": "2013",
+   "qtd": 590
+  },
+  {
+   "ano": "2014",
+   "qtd": 2097
+  },
+  {
+   "ano": "2015",
+   "qtd": 3381
+  },
+  {
+   "ano": "2016",
+   "qtd": 36223
+  },
+  {
+   "ano": "2017",
+   "qtd": 8026
+  },
+  {
+   "ano": "2018",
+   "qtd": 6950
+  },
+  {
+   "ano": "2019",
+   "qtd": 5954
+  },
+  {
+   "ano": "2020",
+   "qtd": 64044
+  },
+  {
+   "ano": "2021",
+   "qtd": 7976
+  },
+  {
+   "ano": "2022",
+   "qtd": 10386
+  },
+  {
+   "ano": "2023",
+   "qtd": 4331
+  },
+  {
+   "ano": "2024",
+   "qtd": 53000
+  },
+  {
+   "ano": "2025",
+   "qtd": 6572
+  },
+  {
+   "ano": "2026",
+   "qtd": 8030
+  }
+ ],
+ "temas": {
+  "cp-121": {
+   "total": 2,
+   "por_assunto": {
+    "3370": 2,
+    "3371": 0,
+    "3372": 0
+   }
+  },
+  "cp-155": {
+   "total": 1,
+   "por_assunto": {
+    "3416": 1,
+    "3417": 0,
+    "5564": 0,
+    "5565": 0,
+    "9675": 0,
+    "9676": 0
+   }
+  },
+  "cp-157": {
+   "total": 0,
+   "por_assunto": {
+    "3419": 0,
+    "5566": 0,
+    "5567": 0,
+    "9678": 0
+   }
+  },
+  "ld-33": {
+   "total": 0,
+   "por_assunto": {
+    "3608": 0,
+    "9859": 0
+   }
+  }
+ }
 }

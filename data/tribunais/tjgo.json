@@ -386,9 +386,7 @@
   }
  ],
  "erros": {
-  "formatos": "resposta parcial: 2 de 4 shards falharam",
-  "orgaos": "resposta parcial: 2 de 4 shards falharam",
-  "anual": "HTTP 429: {\"error\":{\"root_cause\":[{\"type\":\"es_rejected_execution_exception\",\"reason\":\"rejected execution of TimedRunnable{original=ActionRunnable#wrap[org.elasticsearch.s"
+  "graus": "HTTP 401: {\"error\":{\"root_cause\":[{\"type\":\"security_exception\",\"reason\":\"unable to authenticate with provided credentials and anonymous access is not allowed for this req"
  },
  "atualizado_em": "2026-11-27T15:47:37+00:00",
  "totais_partes": {
