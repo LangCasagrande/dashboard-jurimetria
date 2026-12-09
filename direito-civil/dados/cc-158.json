@@ -1,0 +1,465 @@
+{
+ "id": "cc-158",
+ "lei": "Código Civil (Lei nº 10.406, de 10 de janeiro de 2002)",
+ "local": "Parte Geral · Livro III — Dos Fatos Jurídicos · Título I — Do Negócio Jurídico · Capítulo IV — Dos Defeitos do Negócio Jurídico · Seção VI — Da Fraude Contra Credores",
+ "artigo": "Arts. 158 a 165",
+ "rubrica": "Da Fraude Contra Credores",
+ "tema_jurimetria": null,
+ "texto": {
+  "fonte": "Compilação do Código Civil feita pela Câmara dos Deputados, publicada no portal Normas.leg.br",
+  "url": "https://normas.leg.br/?urn=urn:lex:br:federal:lei:2002-01-10;10406",
+  "documento_atualizado_em": "2024-06-28",
+  "consultado_em": "2026-12-09",
+  "aviso": "Compilações não têm valor oficial: o texto que vale é o publicado no Diário Oficial da União. O texto compilado do Planalto não pôde ser aberto nesta verificação. A compilação consultada traz notas de alteração até a Lei nº 15.068, de 23/12/2024; mudanças posteriores no Código, se houver, não aparecem nela.",
+  "dispositivos": [
+   {
+    "rotulo": "caput",
+    "texto": "Art. 158. Os negócios de transmissão gratuita de bens ou remissão de dívida, se os praticar o devedor já insolvente, ou por eles reduzido à insolvência, ainda quando o ignore, poderão ser anulados pelos credores quirografários, como lesivos dos seus direitos.",
+    "alteracao": "",
+    "referencia": "art. 158, caput",
+    "rubrica": "Seção VI — Da Fraude Contra Credores"
+   },
+   {
+    "rotulo": "§ 1º",
+    "texto": "§ 1º Igual direito assiste aos credores cuja garantia se tornar insuficiente.",
+    "alteracao": "",
+    "referencia": "art. 158, § 1º"
+   },
+   {
+    "rotulo": "§ 2º",
+    "texto": "§ 2º Só os credores que já o eram ao tempo daqueles atos podem pleitear a anulação deles.",
+    "alteracao": "",
+    "referencia": "art. 158, § 2º"
+   },
+   {
+    "rotulo": "caput",
+    "texto": "Art. 159. Serão igualmente anuláveis os contratos onerosos do devedor insolvente, quando a insolvência for notória, ou houver motivo para ser conhecida do outro contratante.",
+    "alteracao": "",
+    "referencia": "art. 159"
+   },
+   {
+    "rotulo": "caput",
+    "texto": "Art. 160. Se o adquirente dos bens do devedor insolvente ainda não tiver pago o preço e este for, aproximadamente, o corrente, desobrigar-se-á depositando-o em juízo, com a citação de todos os interessados.",
+    "alteracao": "",
+    "referencia": "art. 160, caput"
+   },
+   {
+    "rotulo": "parágrafo único",
+    "texto": "Parágrafo único. Se inferior, o adquirente, para conservar os bens, poderá depositar o preço que lhes corresponda ao valor real.",
+    "alteracao": "",
+    "referencia": "art. 160, parágrafo único"
+   },
+   {
+    "rotulo": "caput",
+    "texto": "Art. 161. A ação, nos casos dos arts. 158 e 159, poderá ser intentada contra o devedor insolvente, a pessoa que com ele celebrou a estipulação considerada fraudulenta, ou terceiros adquirentes que hajam procedido de má-fé.",
+    "alteracao": "",
+    "referencia": "art. 161"
+   },
+   {
+    "rotulo": "caput",
+    "texto": "Art. 162. O credor quirografário, que receber do devedor insolvente o pagamento da dívida ainda não vencida, ficará obrigado a repor, em proveito do acervo sobre que se tenha de efetuar o concurso de credores, aquilo que recebeu.",
+    "alteracao": "",
+    "referencia": "art. 162"
+   },
+   {
+    "rotulo": "caput",
+    "texto": "Art. 163. Presumem-se fraudatórias dos direitos dos outros credores as garantias de dívidas que o devedor insolvente tiver dado a algum credor.",
+    "alteracao": "",
+    "referencia": "art. 163"
+   },
+   {
+    "rotulo": "caput",
+    "texto": "Art. 164. Presumem-se, porém, de boa-fé e valem os negócios ordinários indispensáveis à manutenção de estabelecimento mercantil, rural, ou industrial, ou à subsistência do devedor e de sua família.",
+    "alteracao": "",
+    "referencia": "art. 164"
+   },
+   {
+    "rotulo": "caput",
+    "texto": "Art. 165. Anulados os negócios fraudulentos, a vantagem resultante reverterá em proveito do acervo sobre que se tenha de efetuar o concurso de credores.",
+    "alteracao": "",
+    "referencia": "art. 165, caput"
+   },
+   {
+    "rotulo": "parágrafo único",
+    "texto": "Parágrafo único. Se esses negócios tinham por único objeto atribuir direitos preferenciais, mediante hipoteca, penhor ou anticrese, sua invalidade importará somente na anulação da preferência ajustada.",
+    "alteracao": "",
+    "referencia": "art. 165, parágrafo único"
+   }
+  ]
+ },
+ "alteracoes": [],
+ "sumulas": [
+  {
+   "tribunal": "STJ",
+   "numero": 195,
+   "texto": "Em embargos de terceiro não se anula ato jurídico, por fraude contra credores.",
+   "dados": "CORTE ESPECIAL, julgado em 01/10/1997, DJ 09/10/1997, p. 50798",
+   "tema": "Fraude contra credores não se reconhece em embargos de terceiro",
+   "fonte": "https://www.stj.jus.br/docs_internet/jurisprudencia/tematica/download/SU/Verbetes/VerbetesSTJ.pdf",
+   "verificacao": {
+    "em": "2026-12-09",
+    "como": "Texto copiado do documento oficial \"Enunciados das Súmulas do STJ\" (arquivo gerado em 05/12/2025).",
+    "revisao_humana": null
+   }
+  }
+ ],
+ "temas": [],
+ "notas": [
+  {
+   "id": "requisitos-fraude-stj",
+   "aba": "doutrina",
+   "tipo": "Fundamentação do STJ",
+   "titulo": "Requisitos da fraude contra credores segundo o STJ: eventus damni, consilium fraudis e anterioridade do crédito",
+   "resumo": "No REsp 1.792.271-SP (Quarta Turma, julgado em 1º/4/2025), o STJ afirmou que, na ação pauliana, o credor deve demonstrar o eventus damni, o consilium fraudis (ou scientia fraudis) e a anterioridade da dívida, porque o art. 158, § 2º, dispõe que só os credores que já o eram ao tempo daqueles atos podem pleitear a anulação deles. Em julgado de 2013 (REsp 1.217.593-RS), ainda sob o Código de 1916, o tribunal descreveu esses pressupostos como o dano ao direito do credor, o consenso entre o devedor e o adquirente do bem e a anterioridade do crédito, explicando que só em relação aos credores anteriores o ato diminui a garantia oferecida pelo patrimônio do devedor. No julgado de 2025, o STJ também citou precedente segundo o qual a ação pauliana visa à invalidação de ato praticado em fraude a credores, para devolver à massa, falida ou insolvente, os bens necessários ao adimplemento dos credores, em igualdade de condições (art. 165).",
+   "citacoes": [
+    {
+     "texto": "REsp 1.792.271-SP, Rel. Ministro Antonio Carlos Ferreira, Quarta Turma, por maioria, julgado em 1º/4/2025.",
+     "fonte_nome": "STJ, Informativo de Jurisprudência nº 847 (REsp 1.792.271-SP, identificação do julgado)",
+     "fonte": "https://processo.stj.jus.br/jurisprudencia/externo/informativo/?acao=pesquisarumaedicao&livre=0847.cod."
+    },
+    {
+     "texto": "Ademais, no âmbito da ação pauliana, ajuizada com suporte em causa de pedir específica e pedido expresso para se reconhecer a ineficácia da alienação, o credor deve demonstrar o preenchimento dos requisitos legais para configurar a fraude, quais sejam o eventus damni, o consilium fraudis (ou scientia fraudis), e, além disso, a anterioridade da dívida, na medida em que o art. 158, § 2º, do CC/2002 dispõe que \"[s]ó os credores que já o eram ao tempo daqueles atos podem pleitear a anulação deles\".",
+     "fonte_nome": "STJ, Informativo de Jurisprudência nº 847 (REsp 1.792.271-SP)",
+     "fonte": "https://processo.stj.jus.br/jurisprudencia/externo/informativo/?acao=pesquisarumaedicao&livre=0847.cod."
+    },
+    {
+     "texto": "A primeira (revocatória) visa ao reconhecimento de ineficácia de determinado negócio jurídico tido como suspeito, e a segunda (pauliana) à invalidação de ato praticado em fraude a credores, servindo ambos os instrumentos como espécies de interditos restitutórios, no desiderato de devolver à massa, falida ou insolvente, os bens necessários ao adimplemento dos credores, agora em igualdade de condições (arts. 129 e 130 da Lei n. 11.101/05 e art. 165 do Código Civil de 2002)",
+     "fonte_nome": "STJ, Informativo de Jurisprudência nº 847 (REsp 1.792.271-SP, precedente citado (REsp 1.180.191/RJ))",
+     "fonte": "https://processo.stj.jus.br/jurisprudencia/externo/informativo/?acao=pesquisarumaedicao&livre=0847.cod."
+    },
+    {
+     "texto": "REsp 1.217.593-RS, Rel. Min. Nancy Andrighi, julgado em 12/3/2013.",
+     "fonte_nome": "STJ, Informativo de Jurisprudência nº 518 (REsp 1.217.593-RS, identificação do julgado)",
+     "fonte": "https://processo.stj.jus.br/jurisprudencia/externo/informativo/?acao=pesquisarumaedicao&livre=0518.cod."
+    },
+    {
+     "texto": "Para a caracterização dessa fraude, exigem-se os seguintes pressupostos: a existência de dano ao direito do credor (eventus damni); o consenso entre o devedor e o adquirente do bem (consilium fraudis); e a anterioridade do crédito que se busca garantir em relação ao negócio jurídico tido por fraudulento, pois somente os credores que já ostentavam essa condição ao tempo do ato fraudulento é que podem demandar a anulação, visto que, apenas em relação a eles, esse ato diminui a garantia oferecida pelo patrimônio do devedor.",
+     "fonte_nome": "STJ, Informativo de Jurisprudência nº 518 (REsp 1.217.593-RS)",
+     "fonte": "https://processo.stj.jus.br/jurisprudencia/externo/informativo/?acao=pesquisarumaedicao&livre=0518.cod."
+    },
+    {
+     "texto": "§ 2º Só os credores que já o eram ao tempo daqueles atos podem pleitear a anulação deles.",
+     "fonte_nome": "Código Civil, art. 158, § 2º",
+     "fonte": "https://normas.leg.br/?urn=urn:lex:br:federal:lei:2002-01-10;10406"
+    },
+    {
+     "texto": "Art. 165. Anulados os negócios fraudulentos, a vantagem resultante reverterá em proveito do acervo sobre que se tenha de efetuar o concurso de credores.",
+     "fonte_nome": "Código Civil, art. 165, caput",
+     "fonte": "https://normas.leg.br/?urn=urn:lex:br:federal:lei:2002-01-10;10406"
+    }
+   ],
+   "interpretacao": "Os julgados falam ora em \"anulação\"/\"invalidação\" (palavras do Código, arts. 158 e 171, II), ora em \"ineficácia\" do ato fraudulento; a escolha entre as duas leituras é debate que estas fontes não resolvem.",
+   "verificacao": {
+    "em": "2026-12-09",
+    "como": "Trechos copiados dos Informativos oficiais do STJ nº 847 e 518; textos de lei copiados da compilação do Código Civil no Normas.leg.br.",
+    "revisao_humana": null
+   }
+  },
+  {
+   "id": "pauliana-necessaria-stj",
+   "aba": "jurisprudencia",
+   "tipo": "Entendimento do STJ (informativo)",
+   "titulo": "Fraude contra credores exige ação pauliana; não se declara de forma incidental na execução (Informativo 847)",
+   "resumo": "No REsp 1.792.271-SP, o STJ decidiu que a desconsideração da personalidade jurídica (art. 50) não serve para atribuir responsabilidade patrimonial a terceiros sem vínculo com as sociedades atingidas (no caso, filhos dos sócios que receberam doações), ainda que se cogite de fraude contra credores. Segundo o tribunal, o reconhecimento da fraude contra credores pressupõe o ajuizamento de ação pauliana (art. 161), sendo descabido declará-la em caráter incidental, no bojo de feito executivo. A Súmula 195 do STJ segue a mesma linha ao dizer que, em embargos de terceiro, não se anula ato jurídico por fraude contra credores.",
+   "citacoes": [
+    {
+     "texto": "O instituto da desconsideração da personalidade jurídica, previsto no art. 50 do CC/2002, não se presta para atribuir responsabilidade patrimonial a terceiros que não têm qualquer espécie de vínculo jurídico com as sociedades atingidas, ainda que se cogite da ocorrência de confusão ou desvio patrimonial, a ensejar suposta fraude contra credores.",
+     "fonte_nome": "STJ, Informativo de Jurisprudência nº 847 (REsp 1.792.271-SP, destaque)",
+     "fonte": "https://processo.stj.jus.br/jurisprudencia/externo/informativo/?acao=pesquisarumaedicao&livre=0847.cod."
+    },
+    {
+     "texto": "Por outro lado, o reconhecimento da fraude contra credores pressupõe o ajuizamento de ação pauliana (CC/2002, art. 161), afigurando-se descabido declará-la em caráter incidental, no bojo de feito executivo e com amparo em normas jurídicas que disciplinam instituto diverso, somente concebido para afastar, de modo excepcional e em circunstâncias específicas, a proteção legal e a separação patrimonial entre a pessoa jurídica e seus sócios.",
+     "fonte_nome": "STJ, Informativo de Jurisprudência nº 847 (REsp 1.792.271-SP)",
+     "fonte": "https://processo.stj.jus.br/jurisprudencia/externo/informativo/?acao=pesquisarumaedicao&livre=0847.cod."
+    },
+    {
+     "texto": "Cinge-se a controvérsia à possibilidade de interpretação ampliativa do instituto da desconsideração da personalidade jurídica a fim de se atingir o patrimônio de terceiros - filhos dos sócios da devedora - beneficiados por atos de confusão e desvio patrimonial.",
+     "fonte_nome": "STJ, Informativo de Jurisprudência nº 847 (REsp 1.792.271-SP)",
+     "fonte": "https://processo.stj.jus.br/jurisprudencia/externo/informativo/?acao=pesquisarumaedicao&livre=0847.cod."
+    },
+    {
+     "texto": "Em embargos de terceiro não se anula ato jurídico, por fraude contra credores.",
+     "fonte_nome": "STJ, Súmula 195",
+     "fonte": "https://www.stj.jus.br/docs_internet/jurisprudencia/tematica/download/SU/Verbetes/VerbetesSTJ.pdf"
+    },
+    {
+     "texto": "Art. 161. A ação, nos casos dos arts. 158 e 159, poderá ser intentada contra o devedor insolvente, a pessoa que com ele celebrou a estipulação considerada fraudulenta, ou terceiros adquirentes que hajam procedido de má-fé.",
+     "fonte_nome": "Código Civil, art. 161",
+     "fonte": "https://normas.leg.br/?urn=urn:lex:br:federal:lei:2002-01-10;10406"
+    }
+   ],
+   "interpretacao": "A decisão foi tomada por maioria, em turma; não é tese repetitiva.",
+   "verificacao": {
+    "em": "2026-12-09",
+    "como": "Trechos copiados do Informativo oficial do STJ nº 847 e do documento oficial de súmulas do STJ; art. 161 copiado da compilação do Código Civil no Normas.leg.br.",
+    "revisao_humana": null
+   }
+  },
+  {
+   "id": "anterioridade-registro-stj",
+   "aba": "jurisprudencia",
+   "tipo": "Entendimento do STJ (informativo)",
+   "titulo": "Anterioridade do crédito e promessa de compra e venda não registrada (Informativo 518)",
+   "resumo": "No REsp 1.217.593-RS (julgado em 12/3/2013, com base no Código de 1916), o STJ decidiu que a assinatura de promessa de compra e venda de imóvel não registrada, sem outro elemento que evidencie perante terceiros a realização prévia do negócio, não basta para afastar a anterioridade do crédito. Para verificar a anterioridade do crédito em relação ao ato fraudulento, deve ser considerada a data do registro do instrumento particular no Cartório de Registro de Imóveis, e não a data da sua elaboração. O tribunal invocou o art. 1.417 do Código de 2002 e observou que entender o contrário enfraqueceria o instituto, pela facilidade em dar a um documento uma data falsa.",
+   "citacoes": [
+    {
+     "texto": "REsp 1.217.593-RS, Rel. Min. Nancy Andrighi, julgado em 12/3/2013.",
+     "fonte_nome": "STJ, Informativo de Jurisprudência nº 518 (REsp 1.217.593-RS, identificação do julgado)",
+     "fonte": "https://processo.stj.jus.br/jurisprudencia/externo/informativo/?acao=pesquisarumaedicao&livre=0518.cod."
+    },
+    {
+     "texto": "Não é suficiente para afastar a anterioridade do crédito que se busca garantir - requisito exigido para a caracterização de fraude contra credores - a assinatura de contrato particular de promessa de compra e venda de imóvel não registrado e desacompanhado de qualquer outro elemento que possa evidenciar, perante terceiros, a realização prévia desse negócio jurídico. O art. 106, parágrafo único, do CC/1916 disciplinou o instituto da fraude contra credores",
+     "fonte_nome": "STJ, Informativo de Jurisprudência nº 518 (REsp 1.217.593-RS)",
+     "fonte": "https://processo.stj.jus.br/jurisprudencia/externo/informativo/?acao=pesquisarumaedicao&livre=0518.cod."
+    },
+    {
+     "texto": "Nesse contexto, na hipótese em que o devedor tenha firmado contrato particular de promessa de compra e venda de imóvel, para fins de constatar a anterioridade de crédito em relação ao ato fraudulento, deve ser considerada a data do registro do instrumento particular no Cartório de Registro de Imóveis, e não a data da sua elaboração.",
+     "fonte_nome": "STJ, Informativo de Jurisprudência nº 518 (REsp 1.217.593-RS)",
+     "fonte": "https://processo.stj.jus.br/jurisprudencia/externo/informativo/?acao=pesquisarumaedicao&livre=0518.cod."
+    },
+    {
+     "texto": "Dessa forma, dispõe o art. 1.417 do CC/2002 que, mediante promessa de compra e venda em que não foi pactuado o arrependimento, celebrada por instrumento público ou particular e registrada no Cartório de Registro de Imóveis, adquire o promitente comprador direito real à aquisição do imóvel.",
+     "fonte_nome": "STJ, Informativo de Jurisprudência nº 518 (REsp 1.217.593-RS)",
+     "fonte": "https://processo.stj.jus.br/jurisprudencia/externo/informativo/?acao=pesquisarumaedicao&livre=0518.cod."
+    },
+    {
+     "texto": "Ademais, ao permitir o contrário, estar-se-ia enfraquecendo o instituto da fraude contra credores, tendo em vista a facilidade em dar a um documento uma data falsa e, ao mesmo tempo, a dificuldade em demonstrar essa fraude.",
+     "fonte_nome": "STJ, Informativo de Jurisprudência nº 518 (REsp 1.217.593-RS)",
+     "fonte": "https://processo.stj.jus.br/jurisprudencia/externo/informativo/?acao=pesquisarumaedicao&livre=0518.cod."
+    },
+    {
+     "texto": "§ 2º Só os credores que já o eram ao tempo daqueles atos podem pleitear a anulação deles.",
+     "fonte_nome": "Código Civil, art. 158, § 2º",
+     "fonte": "https://normas.leg.br/?urn=urn:lex:br:federal:lei:2002-01-10;10406"
+    },
+    {
+     "texto": "Art. 1.417. Mediante promessa de compra e venda, em que se não pactuou arrependimento, celebrada por instrumento público ou particular, e registrada no Cartório de Registro de Imóveis, adquire o promitente comprador direito real à aquisição do imóvel.",
+     "fonte_nome": "Código Civil, art. 1.417",
+     "fonte": "https://normas.leg.br/?urn=urn:lex:br:federal:lei:2002-01-10;10406"
+    }
+   ],
+   "interpretacao": "O julgado aplicou o Código de 1916 (art. 106, parágrafo único); a regra equivalente hoje é o art. 158, § 2º. Não é tese repetitiva.",
+   "verificacao": {
+    "em": "2026-12-09",
+    "como": "Trechos copiados do Informativo oficial do STJ nº 518; textos de lei copiados da compilação do Código Civil no Normas.leg.br.",
+    "revisao_humana": null
+   }
+  },
+  {
+   "id": "terceiro-boa-fe-stj",
+   "aba": "jurisprudencia",
+   "tipo": "Entendimento do STJ (informativo)",
+   "titulo": "Bem já nas mãos de terceiro de boa-fé: indenização pelo equivalente (Informativo 521)",
+   "resumo": "No REsp 1.100.525-RS (julgado em 16/4/2013), depois de sucessivas alienações fraudulentas de um imóvel do devedor, o STJ manteve o negócio pelo qual o último proprietário adquiriu o bem de boa-fé e a título oneroso, e condenou os réus que agiram de má-fé a indenizar o credor pelo valor equivalente ao dos bens transmitidos em fraude. O tribunal observou que a lei não tem dispositivo que regulamente expressamente esse caso e fundamentou-se nos arts. 109 e 158 do Código de 1916, que correspondem, segundo o informativo, aos arts. 161 e 182 do Código de 2002.",
+   "citacoes": [
+    {
+     "texto": "O reconhecimento de fraude contra credores em ação pauliana, após a constatação da existência de sucessivas alienações fraudulentas na cadeia dominial de imóvel que originariamente pertencia ao acervo patrimonial do devedor, não torna ineficaz o negócio jurídico por meio do qual o último proprietário adquiriu, de boa-fé e a título oneroso, o referido bem, devendo-se condenar os réus que agiram de má-fé em prejuízo do autor a indenizá-lo pelo valor equivalente ao dos bens transmitidos em fraude contra o credor.",
+     "fonte_nome": "STJ, Informativo de Jurisprudência nº 521 (REsp 1.100.525-RS)",
+     "fonte": "https://processo.stj.jus.br/jurisprudencia/externo/informativo/?acao=pesquisarumaedicao&livre=0521.cod."
+    },
+    {
+     "texto": "A lei, entretanto, não tem dispositivo que regulamente, de forma expressa, os efeitos do reconhecimento da fraude contra credores na hipótese em que a ineficácia dela decorrente não puder atingir um resultado útil, por encontrar-se o bem em poder de terceiro de boa-fé.",
+     "fonte_nome": "STJ, Informativo de Jurisprudência nº 521 (REsp 1.100.525-RS)",
+     "fonte": "https://processo.stj.jus.br/jurisprudencia/externo/informativo/?acao=pesquisarumaedicao&livre=0521.cod."
+    },
+    {
+     "texto": "Todavia, essa solução seria contrária ao art. 109 do CC/1916 - correspondente ao artigo 161 do CC/2002 - e também ao art. 158 do CC/1916 - que tem redação similar à do artigo 182 do CC/2002 -, cujo teor dispunha que, anulado o ato, restituir-se-ão as partes ao estado em que antes dele se achavam e, não sendo possível restituí-las, serão indenizadas pelo equivalente. Desse modo, inalcançável o bem em mãos de terceiro de boa-fé, cabe ao alienante, que o adquiriu de má-fé, indenizar o credor.",
+     "fonte_nome": "STJ, Informativo de Jurisprudência nº 521 (REsp 1.100.525-RS)",
+     "fonte": "https://processo.stj.jus.br/jurisprudencia/externo/informativo/?acao=pesquisarumaedicao&livre=0521.cod."
+    },
+    {
+     "texto": "REsp 1.100.525-RS, Rel. Min. Luis Felipe Salomão, julgado em 16/4/2013.",
+     "fonte_nome": "STJ, Informativo de Jurisprudência nº 521 (REsp 1.100.525-RS, identificação do julgado)",
+     "fonte": "https://processo.stj.jus.br/jurisprudencia/externo/informativo/?acao=pesquisarumaedicao&livre=0521.cod."
+    },
+    {
+     "texto": "Art. 161. A ação, nos casos dos arts. 158 e 159, poderá ser intentada contra o devedor insolvente, a pessoa que com ele celebrou a estipulação considerada fraudulenta, ou terceiros adquirentes que hajam procedido de má-fé.",
+     "fonte_nome": "Código Civil, art. 161",
+     "fonte": "https://normas.leg.br/?urn=urn:lex:br:federal:lei:2002-01-10;10406"
+    },
+    {
+     "texto": "Art. 182. Anulado o negócio jurídico, restituir-se-ão as partes ao estado em que antes dele se achavam, e, não sendo possível restituí-las, serão indenizadas com o equivalente.",
+     "fonte_nome": "Código Civil, art. 182",
+     "fonte": "https://normas.leg.br/?urn=urn:lex:br:federal:lei:2002-01-10;10406"
+    }
+   ],
+   "interpretacao": "O caso foi julgado com base no Código de 1916; o art. 161 de hoje limita a ação contra terceiros adquirentes aos \"que hajam procedido de má-fé\". Não é tese repetitiva.",
+   "verificacao": {
+    "em": "2026-12-09",
+    "como": "Trechos copiados do Informativo oficial do STJ nº 521; textos de lei copiados da compilação do Código Civil no Normas.leg.br.",
+    "revisao_humana": null
+   }
+  },
+  {
+   "id": "sem-alteracoes",
+   "aba": "lei",
+   "tipo": "Vigência e alterações",
+   "titulo": "Arts. 158 a 165: redação desde a publicação do Código",
+   "resumo": "A compilação do Código Civil feita pela Câmara dos Deputados não traz nota de alteração em nenhum dos arts. 158 a 165, e o texto desses artigos é igual ao da publicação original da Lei nº 10.406, de 10/01/2002, no Diário Oficial da União de 11/01/2002. Por isso, a lista de alterações deste tema está vazia. O Código entrou em vigor 1 (um) ano após a sua publicação (art. 2.044).",
+   "citacoes": [
+    {
+     "texto": "Art. 158. Os negócios de transmissão gratuita de bens ou remissão de dívida, se os praticar o devedor já insolvente, ou por eles reduzido à insolvência, ainda quando o ignore, poderão ser anulados pelos credores quirografários, como lesivos dos seus direitos. § 1º Igual direito assiste aos credores cuja garantia se tornar insuficiente. § 2º Só os credores que já o eram ao tempo daqueles atos podem pleitear a anulação deles.",
+     "fonte_nome": "Código Civil, art. 158 — redação original de 2002",
+     "fonte": "https://normas.leg.br/?urn=urn:lex:br:federal:lei:2002-01-10;10406"
+    },
+    {
+     "texto": "Publicação Original [Lei nº 10.406 de 10/01/2002] [Diário Oficial da União de 11/01/2002] (p. 1, col. 1)",
+     "fonte_nome": "Normas.leg.br, metadados do Código Civil (publicação original)",
+     "fonte": "https://normas.leg.br/?urn=urn:lex:br:federal:lei:2002-01-10;10406"
+    },
+    {
+     "texto": "Art. 2.044. Este Código entrará em vigor 1 (um) ano após a sua publicação.",
+     "fonte_nome": "Código Civil, art. 2.044",
+     "fonte": "https://normas.leg.br/?urn=urn:lex:br:federal:lei:2002-01-10;10406"
+    }
+   ],
+   "verificacao": {
+    "em": "2026-12-09",
+    "como": "Texto dos arts. 158 a 165 comparado, dispositivo por dispositivo, entre a compilação atual da Câmara e a publicação original de 2002 (Normas.leg.br); data do DOU conferida nos metadados oficiais.",
+    "revisao_humana": null
+   }
+  },
+  {
+   "id": "anulabilidade-prazo",
+   "aba": "lei",
+   "tipo": "Prazo",
+   "titulo": "Fraude contra credores: negócio anulável e prazo de quatro anos (arts. 171, II, 177, 178, II, e 182)",
+   "resumo": "É anulável o negócio jurídico por vício resultante de erro, dolo, coação, estado de perigo, lesão ou fraude contra credores (art. 171, II). É de quatro anos o prazo de decadência para pleitear a anulação, contado, no caso de fraude contra credores, do dia em que se realizou o negócio jurídico (art. 178, II). A anulabilidade não tem efeito antes de julgada por sentença, nem se pronuncia de ofício; só os interessados a podem alegar (art. 177). Anulado o negócio, as partes são restituídas ao estado em que antes dele se achavam e, não sendo possível restituí-las, são indenizadas com o equivalente (art. 182); na fraude contra credores, porém, a vantagem resultante reverte em proveito do acervo sobre que se tenha de efetuar o concurso de credores (art. 165).",
+   "citacoes": [
+    {
+     "texto": "Art. 171. Além dos casos expressamente declarados na lei, é anulável o negócio jurídico:",
+     "fonte_nome": "Código Civil, art. 171, caput",
+     "fonte": "https://normas.leg.br/?urn=urn:lex:br:federal:lei:2002-01-10;10406"
+    },
+    {
+     "texto": "II - por vício resultante de erro, dolo, coação, estado de perigo, lesão ou fraude contra credores.",
+     "fonte_nome": "Código Civil, art. 171, II",
+     "fonte": "https://normas.leg.br/?urn=urn:lex:br:federal:lei:2002-01-10;10406"
+    },
+    {
+     "texto": "Art. 178. É de quatro anos o prazo de decadência para pleitear-se a anulação do negócio jurídico, contado:",
+     "fonte_nome": "Código Civil, art. 178, caput",
+     "fonte": "https://normas.leg.br/?urn=urn:lex:br:federal:lei:2002-01-10;10406"
+    },
+    {
+     "texto": "II - no de erro, dolo, fraude contra credores, estado de perigo ou lesão, do dia em que se realizou o negócio jurídico;",
+     "fonte_nome": "Código Civil, art. 178, II",
+     "fonte": "https://normas.leg.br/?urn=urn:lex:br:federal:lei:2002-01-10;10406"
+    },
+    {
+     "texto": "Art. 177. A anulabilidade não tem efeito antes de julgada por sentença, nem se pronuncia de ofício; só os interessados a podem alegar, e aproveita exclusivamente aos que a alegarem, salvo o caso de solidariedade ou indivisibilidade.",
+     "fonte_nome": "Código Civil, art. 177",
+     "fonte": "https://normas.leg.br/?urn=urn:lex:br:federal:lei:2002-01-10;10406"
+    },
+    {
+     "texto": "Art. 182. Anulado o negócio jurídico, restituir-se-ão as partes ao estado em que antes dele se achavam, e, não sendo possível restituí-las, serão indenizadas com o equivalente.",
+     "fonte_nome": "Código Civil, art. 182",
+     "fonte": "https://normas.leg.br/?urn=urn:lex:br:federal:lei:2002-01-10;10406"
+    },
+    {
+     "texto": "Art. 165. Anulados os negócios fraudulentos, a vantagem resultante reverterá em proveito do acervo sobre que se tenha de efetuar o concurso de credores.",
+     "fonte_nome": "Código Civil, art. 165, caput",
+     "fonte": "https://normas.leg.br/?urn=urn:lex:br:federal:lei:2002-01-10;10406"
+    }
+   ],
+   "verificacao": {
+    "em": "2026-12-09",
+    "como": "Textos copiados da compilação do Código Civil no Normas.leg.br.",
+    "revisao_humana": null
+   }
+  },
+  {
+   "id": "insolvencia-garantia",
+   "aba": "lei",
+   "tipo": "Remissão",
+   "titulo": "Insolvência e patrimônio do devedor: arts. 391 e 955",
+   "resumo": "Os arts. 158 a 165 giram em torno do devedor insolvente. Pelo art. 391, pelo inadimplemento das obrigações respondem todos os bens do devedor. O art. 955 dispõe que se procede à declaração de insolvência toda vez que as dívidas excedam à importância dos bens do devedor.",
+   "citacoes": [
+    {
+     "texto": "Art. 391. Pelo inadimplemento das obrigações respondem todos os bens do devedor.",
+     "fonte_nome": "Código Civil, art. 391",
+     "fonte": "https://normas.leg.br/?urn=urn:lex:br:federal:lei:2002-01-10;10406"
+    },
+    {
+     "texto": "Art. 955. Procede-se à declaração de insolvência toda vez que as dívidas excedam à importância dos bens do devedor.",
+     "fonte_nome": "Código Civil, art. 955",
+     "fonte": "https://normas.leg.br/?urn=urn:lex:br:federal:lei:2002-01-10;10406"
+    }
+   ],
+   "interpretacao": "Por isso os negócios que reduzem o patrimônio do devedor já insolvente (ou o levam à insolvência) prejudicam os credores: diminuem os bens que respondem pelas dívidas.",
+   "verificacao": {
+    "em": "2026-12-09",
+    "como": "Textos copiados da compilação do Código Civil no Normas.leg.br.",
+    "revisao_humana": null
+   }
+  },
+  {
+   "id": "renuncia-heranca-1813",
+   "aba": "lei",
+   "tipo": "Remissão",
+   "titulo": "Renúncia à herança em prejuízo dos credores: art. 1.813",
+   "resumo": "Quando o herdeiro prejudicar os seus credores, renunciando à herança, poderão eles, com autorização do juiz, aceitá-la em nome do renunciante (art. 1.813). A habilitação dos credores se fará no prazo de trinta dias seguintes ao conhecimento do fato (§ 1º); pagas as dívidas do renunciante, prevalece a renúncia quanto ao remanescente, que será devolvido aos demais herdeiros (§ 2º).",
+   "citacoes": [
+    {
+     "texto": "Art. 1.813. Quando o herdeiro prejudicar os seus credores, renunciando à herança, poderão eles, com autorização do juiz, aceitá-la em nome do renunciante.",
+     "fonte_nome": "Código Civil, art. 1.813, caput",
+     "fonte": "https://normas.leg.br/?urn=urn:lex:br:federal:lei:2002-01-10;10406"
+    },
+    {
+     "texto": "§ 1º A habilitação dos credores se fará no prazo de trinta dias seguintes ao conhecimento do fato.",
+     "fonte_nome": "Código Civil, art. 1.813, § 1º",
+     "fonte": "https://normas.leg.br/?urn=urn:lex:br:federal:lei:2002-01-10;10406"
+    },
+    {
+     "texto": "§ 2º Pagas as dívidas do renunciante, prevalece a renúncia quanto ao remanescente, que será devolvido aos demais herdeiros.",
+     "fonte_nome": "Código Civil, art. 1.813, § 2º",
+     "fonte": "https://normas.leg.br/?urn=urn:lex:br:federal:lei:2002-01-10;10406"
+    }
+   ],
+   "interpretacao": "É outra regra de proteção dos credores contra ato do devedor que reduz o seu patrimônio; o Código a trata no Direito das Sucessões, com mecanismo próprio (aceitação pelos credores), e não pela ação dos arts. 158 a 165.",
+   "verificacao": {
+    "em": "2026-12-09",
+    "como": "Textos copiados da compilação do Código Civil no Normas.leg.br.",
+    "revisao_humana": null
+   }
+  }
+ ],
+ "pendentes": [
+  {
+   "o_que": "Enunciados das Jornadas de Direito Civil do CJF (doutrina) sobre os arts. 158 a 165",
+   "motivo": "O portal do CJF (www.cjf.jus.br/enunciados) abre, mas o conteúdo dos enunciados não carrega em acesso automatizado (teste de 09/12/2026, inclusive com navegador headless); nenhum enunciado foi conferido literalmente no portal oficial."
+  },
+  {
+   "o_que": "Doutrina com nome de autor, obra e página",
+   "motivo": "As fontes oficiais conferidas (informativos do STJ) não nomeiam autor ou obra nos trechos usados; só entra quando o trecho for conferido na obra ou em decisão oficial que o cite."
+  },
+  {
+   "o_que": "Íntegra dos acórdãos citados",
+   "motivo": "Os acórdãos e as buscas de jurisprudência do STJ ficam atrás do bloqueio automático do tribunal; foram usados só os Informativos de Jurisprudência oficiais."
+  },
+  {
+   "o_que": "Súmulas do STF",
+   "motivo": "O portal do STF recusa acessos automatizados vindos do servidor desta verificação."
+  },
+  {
+   "o_que": "Súmulas do STJ aprovadas depois de 05/12/2025",
+   "motivo": "O documento oficial \"Enunciados das Súmulas do STJ\" usado nesta verificação foi gerado em 05/12/2025; súmulas posteriores, se houver, não foram conferidas."
+  },
+  {
+   "o_que": "Alterações do Código Civil posteriores a dezembro de 2024",
+   "motivo": "A compilação da Câmara usada (metadados: modificada em 28/06/2024) traz notas de alteração até a Lei nº 15.068, de 23/12/2024. Se lei posterior tiver mudado algum dos arts. 158 a 165, a mudança não aparece aqui; o texto compilado do Planalto, que serviria de comparação, não pôde ser aberto."
+  },
+  {
+   "o_que": "Temas repetitivos do STJ sobre os arts. 158 a 165",
+   "motivo": "A busca feita nesta verificação não indicou tema repetitivo cuja tese trate da fraude contra credores do Código Civil; nenhum foi conferido."
+  },
+  {
+   "o_que": "Fraude à execução (Código de Processo Civil) e a sua distinção da fraude contra credores",
+   "motivo": "É matéria de processo, fora dos arts. 158 a 165; súmulas e temas sobre ela não foram conferidos nesta verificação."
+  },
+  {
+   "o_que": "Julgados sobre fraude predeterminada contra credores futuros e sobre a dispensa de prova da intenção de prejudicar",
+   "motivo": "Uma busca indicou acórdãos do STJ nesse sentido (revista eletrônica e inteiro teor), mas esses documentos ficam atrás do bloqueio automático do tribunal e não foram achados nos informativos baixados; nada entrou sem conferência."
+  }
+ ]
+}

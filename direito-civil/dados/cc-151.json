@@ -1,0 +1,474 @@
+{
+ "id": "cc-151",
+ "lei": "Código Civil (Lei nº 10.406, de 10 de janeiro de 2002)",
+ "local": "Parte Geral · Livro III — Dos Fatos Jurídicos · Título I — Do Negócio Jurídico · Capítulo IV — Dos Defeitos do Negócio Jurídico · Seção III — Da Coação · Seção IV — Do Estado de Perigo · Seção V — Da Lesão",
+ "artigo": "Arts. 151 a 157",
+ "rubrica": "Da Coação, Do Estado de Perigo e Da Lesão",
+ "tema_jurimetria": null,
+ "texto": {
+  "fonte": "Compilação do Código Civil feita pela Câmara dos Deputados, publicada no portal Normas.leg.br",
+  "url": "https://normas.leg.br/?urn=urn:lex:br:federal:lei:2002-01-10;10406",
+  "documento_atualizado_em": "2024-06-28",
+  "consultado_em": "2026-12-09",
+  "aviso": "Compilações não têm valor oficial: o texto que vale é o publicado no Diário Oficial da União. O texto compilado do Planalto não pôde ser aberto nesta verificação. A compilação consultada traz notas de alteração até a Lei nº 15.068, de 23/12/2024; mudanças posteriores no Código, se houver, não aparecem nela. O nome do tema junta os títulos das Seções III (Da Coação), IV (Do Estado de Perigo) e V (Da Lesão) do Capítulo IV; a junção é do JusLab.IA.",
+  "dispositivos": [
+   {
+    "rotulo": "caput",
+    "texto": "Art. 151. A coação, para viciar a declaração da vontade, há de ser tal que incuta ao paciente fundado temor de dano iminente e considerável à sua pessoa, à sua família, ou aos seus bens.",
+    "alteracao": "",
+    "referencia": "art. 151, caput",
+    "rubrica": "Seção III — Da Coação"
+   },
+   {
+    "rotulo": "parágrafo único",
+    "texto": "Parágrafo único. Se disser respeito a pessoa não pertencente à família do paciente, o juiz, com base nas circunstâncias, decidirá se houve coação.",
+    "alteracao": "",
+    "referencia": "art. 151, parágrafo único"
+   },
+   {
+    "rotulo": "caput",
+    "texto": "Art. 152. No apreciar a coação, ter-se-ão em conta o sexo, a idade, a condição, a saúde, o temperamento do paciente e todas as demais circunstâncias que possam influir na gravidade dela.",
+    "alteracao": "",
+    "referencia": "art. 152"
+   },
+   {
+    "rotulo": "caput",
+    "texto": "Art. 153. Não se considera coação a ameaça do exercício normal de um direito, nem o simples temor reverencial.",
+    "alteracao": "",
+    "referencia": "art. 153"
+   },
+   {
+    "rotulo": "caput",
+    "texto": "Art. 154. Vicia o negócio jurídico a coação exercida por terceiro, se dela tivesse ou devesse ter conhecimento a parte a que aproveite, e esta responderá solidariamente com aquele por perdas e danos.",
+    "alteracao": "",
+    "referencia": "art. 154"
+   },
+   {
+    "rotulo": "caput",
+    "texto": "Art. 155. Subsistirá o negócio jurídico, se a coação decorrer de terceiro, sem que a parte a que aproveite dela tivesse ou devesse ter conhecimento; mas o autor da coação responderá por todas as perdas e danos que houver causado ao coacto.",
+    "alteracao": "",
+    "referencia": "art. 155"
+   },
+   {
+    "rotulo": "caput",
+    "texto": "Art. 156. Configura-se o estado de perigo quando alguém, premido da necessidade de salvar-se, ou a pessoa de sua família, de grave dano conhecido pela outra parte, assume obrigação excessivamente onerosa.",
+    "alteracao": "",
+    "referencia": "art. 156, caput",
+    "rubrica": "Seção IV — Do Estado de Perigo"
+   },
+   {
+    "rotulo": "parágrafo único",
+    "texto": "Parágrafo único. Tratando-se de pessoa não pertencente à família do declarante, o juiz decidirá segundo as circunstâncias.",
+    "alteracao": "",
+    "referencia": "art. 156, parágrafo único"
+   },
+   {
+    "rotulo": "caput",
+    "texto": "Art. 157. Ocorre a lesão quando uma pessoa, sob premente necessidade, ou por inexperiência, se obriga a prestação manifestamente desproporcional ao valor da prestação oposta.",
+    "alteracao": "",
+    "referencia": "art. 157, caput",
+    "rubrica": "Seção V — Da Lesão"
+   },
+   {
+    "rotulo": "§ 1º",
+    "texto": "§ 1º Aprecia-se a desproporção das prestações segundo os valores vigentes ao tempo em que foi celebrado o negócio jurídico.",
+    "alteracao": "",
+    "referencia": "art. 157, § 1º"
+   },
+   {
+    "rotulo": "§ 2º",
+    "texto": "§ 2º Não se decretará a anulação do negócio, se for oferecido suplemento suficiente, ou se a parte favorecida concordar com a redução do proveito.",
+    "alteracao": "",
+    "referencia": "art. 157, § 2º"
+   }
+  ]
+ },
+ "alteracoes": [],
+ "sumulas": [],
+ "temas": [],
+ "notas": [
+  {
+   "id": "estado-de-perigo-e-lesao-stj",
+   "aba": "doutrina",
+   "tipo": "Fundamentação do STJ",
+   "titulo": "Estado de perigo e lesão: os elementos de cada um segundo o STJ (Informativo 653)",
+   "resumo": "No REsp 1.723.690-DF (Terceira Turma, julgado em 06/08/2019), o STJ explicou que, no estado de perigo, a existência de um risco à vida ou à integridade de uma pessoa faz com que a vítima se submeta ao negócio excessivamente oneroso. A lesão está ligada ao princípio da boa-fé e exige a presença simultânea do elemento objetivo (a desproporção das prestações) e do elemento subjetivo (a inexperiência ou a premente necessidade). Quanto ao elemento objetivo, o Código Civil de 2002 não estabeleceu um percentual indicador da desproporção, deixando ao julgador examinar o caso concreto. Os requisitos subjetivos também se examinam conforme as circunstâncias; o tribunal citou o Enunciado n. 410 do Conselho da Justiça Federal, segundo o qual a inexperiência do art. 157 não significa necessariamente imaturidade ou desconhecimento dos negócios em geral. Para o STJ, o mero interesse econômico em resguardar o patrimônio investido em determinado negócio não configura premente necessidade para o fim do art. 157.",
+   "citacoes": [
+    {
+     "texto": "REsp 1.723.690-DF, Rel. Min. Ricardo Villas Bôas Cueva, Terceira Turma, por unanimidade, julgado em 06/08/2019, DJe 12/08/2019",
+     "fonte_nome": "STJ, Informativo de Jurisprudência nº 653 (REsp 1.723.690-DF, identificação do julgado)",
+     "fonte": "https://processo.stj.jus.br/jurisprudencia/externo/informativo/?acao=pesquisarumaedicao&livre=0653.cod."
+    },
+    {
+     "texto": "No estado de perigo, a existência de um risco à vida ou à integridade de uma pessoa faz com que a vítima se submeta ao negócio excessivamente oneroso. A lesão, por sua vez, está intrinsecamente relacionada com o princípio da boa-fé, que deve pautar a atuação de todos os envolvidos na relação contratual. Para a caracterização do instituto, é necessária a presença simultânea do elemento objetivo - a desproporção das prestações - e do elemento subjetivo - a inexperiência ou a premente necessidade. Quanto ao elemento objetivo, o Código Civil de 2002 afastou-se do sistema do tarifamento e optou por não estabelecer um percentual indicador da desproporção, permitindo ao julgador examinar o caso concreto para aferir a existência de prestações excessivamente desproporcionais de acordo com a vulnerabilidade da parte lesada.",
+     "fonte_nome": "STJ, Informativo de Jurisprudência nº 653 (REsp 1.723.690-DF)",
+     "fonte": "https://processo.stj.jus.br/jurisprudencia/externo/informativo/?acao=pesquisarumaedicao&livre=0653.cod."
+    },
+    {
+     "texto": "Os requisitos subjetivos também devem ser examinados de acordo com as circunstâncias fáticas, considerando a situação que levou o indivíduo a celebrar o negócio jurídico e sua experiência para a negociação, conforme destacado no Enunciado n. 410 do Conselho da Justiça Federal: \"(...) a inexperiência a que se refere o art. 157 do CC não deve necessariamente significar imaturidade ou desconhecimento em relação à prática de negócios jurídicos em geral, podendo ocorrer também quando o lesado, ainda que estipule contratos costumeiramente, não tenha conhecimento específico sobre o negócio em causa\".",
+     "fonte_nome": "STJ, Informativo de Jurisprudência nº 653 (REsp 1.723.690-DF)",
+     "fonte": "https://processo.stj.jus.br/jurisprudencia/externo/informativo/?acao=pesquisarumaedicao&livre=0653.cod."
+    },
+    {
+     "texto": "O mero interesse econômico em resguardar o patrimônio investido em determinado negócio jurídico não configura premente necessidade para o fim do art. 157 do Código Civil.",
+     "fonte_nome": "STJ, Informativo de Jurisprudência nº 653 (REsp 1.723.690-DF)",
+     "fonte": "https://processo.stj.jus.br/jurisprudencia/externo/informativo/?acao=pesquisarumaedicao&livre=0653.cod."
+    }
+   ],
+   "interpretacao": "O Enunciado 410 aparece aqui só na parte que o STJ transcreveu no informativo; o texto integral não foi conferido no portal do CJF.",
+   "verificacao": {
+    "em": "2026-12-09",
+    "como": "Trechos copiados do Informativo oficial do STJ nº 653.",
+    "revisao_humana": null
+   }
+  },
+  {
+   "id": "lesao-perigo-prova-stj",
+   "aba": "jurisprudencia",
+   "tipo": "Entendimento do STJ (informativo)",
+   "titulo": "Compromisso de compra e venda entre particulares: estado de perigo e lesão precisam ser provados (Informativo 653)",
+   "resumo": "No mesmo REsp 1.723.690-DF, o STJ considerou válida a cláusula penal que prevê a perda integral dos valores pagos em compromisso de compra e venda firmado entre particulares. Por se tratar de contrato celebrado voluntariamente entre particulares, que em regra estão em situação de paridade, o tribunal afirmou ser imprescindível que os elementos do estado de perigo e da lesão sejam comprovados, sem presunção. No caso, os próprios recorrentes deram causa à desproporcionalidade que alegavam, e invalidar ou reduzir a cláusula iria de encontro à máxima do venire contra factum proprium.",
+   "citacoes": [
+    {
+     "texto": "É válida a cláusula penal que prevê a perda integral dos valores pagos em contrato de compromisso de compra e venda firmado entre particulares.",
+     "fonte_nome": "STJ, Informativo de Jurisprudência nº 653 (REsp 1.723.690-DF, destaque)",
+     "fonte": "https://processo.stj.jus.br/jurisprudencia/externo/informativo/?acao=pesquisarumaedicao&livre=0653.cod."
+    },
+    {
+     "texto": "Inicialmente cumpre salientar que, no caso dos autos, por se tratar de compromisso de compra e venda celebrado de forma voluntária entre particulares que, em regra, estão em situação de paridade, é imprescindível que os elementos do estado de perigo e da lesão sejam comprovados, não se admitindo a presunção de tais elementos.",
+     "fonte_nome": "STJ, Informativo de Jurisprudência nº 653 (REsp 1.723.690-DF)",
+     "fonte": "https://processo.stj.jus.br/jurisprudencia/externo/informativo/?acao=pesquisarumaedicao&livre=0653.cod."
+    },
+    {
+     "texto": "No caso, verifica-se que os próprios recorrentes deram causa à \"excessiva desproporcionalidade\" que alegam ter suportado com a validade de cláusula penal que prevê a perda integral dos valores pagos em contrato de compromisso de compra e venda firmado entre particulares. Logo, concluir pela invalidade da referida cláusula, ou mesmo pela redução da penalidade imposta implicaria, ratificar a conduta da parte que não observou os preceitos da boa-fé em todas as fases do contrato, o que vai de encontro à máxima do venire contra factum proprium.",
+     "fonte_nome": "STJ, Informativo de Jurisprudência nº 653 (REsp 1.723.690-DF)",
+     "fonte": "https://processo.stj.jus.br/jurisprudencia/externo/informativo/?acao=pesquisarumaedicao&livre=0653.cod."
+    }
+   ],
+   "interpretacao": "É decisão de turma ligada às circunstâncias do caso (contrato entre particulares em paridade), não tese repetitiva.",
+   "verificacao": {
+    "em": "2026-12-09",
+    "como": "Trechos copiados do Informativo oficial do STJ nº 653.",
+    "revisao_humana": null
+   }
+  },
+  {
+   "id": "coacao-prazo-partilha-stj",
+   "aba": "jurisprudencia",
+   "tipo": "Entendimento do STJ (informativo)",
+   "titulo": "Anulação de partilha em união estável por coação: prazo de quatro anos do art. 178 (Informativo 600)",
+   "resumo": "No REsp 1.621.610-SP (julgado em 7/2/2017, DJe 20/3/2017), o STJ decidiu que é de quatro anos o prazo de decadência para anular partilha de bens em dissolução de união estável por vício de consentimento (coação), nos termos do art. 178. O tribunal recusou estender por analogia o prazo de um ano da partilha hereditária (art. 2.027, parágrafo único), afirmando que existe regra geral que se amolda ao caso: o art. 178, que estabelece o prazo de decadência de 4 anos para anular, por vício da vontade (erro, dolo, coação e lesão), o negócio jurídico. Na coação, o prazo conta-se do dia em que ela cessar (art. 178, I).",
+   "citacoes": [
+    {
+     "texto": "REsp 1.621.610-SP, Rel. Min. Luis Felipe Salomão, por unanimidade, julgado em 7/2/2017, DJe 20/3/2017.",
+     "fonte_nome": "STJ, Informativo de Jurisprudência nº 600 (REsp 1.621.610-SP, identificação do julgado)",
+     "fonte": "https://processo.stj.jus.br/jurisprudencia/externo/informativo/?acao=pesquisarumaedicao&livre=0600.cod."
+    },
+    {
+     "texto": "É de quatro anos o prazo de decadência para anular partilha de bens em dissolução de união estável, por vício de consentimento (coação), nos termos do art. 178 do Código Civil.",
+     "fonte_nome": "STJ, Informativo de Jurisprudência nº 600 (REsp 1.621.610-SP, destaque)",
+     "fonte": "https://processo.stj.jus.br/jurisprudencia/externo/informativo/?acao=pesquisarumaedicao&livre=0600.cod."
+    },
+    {
+     "texto": "Ademais, não parece possível a exegese extensiva, por meio da analogia, quando sabidamente existe, no próprio ordenamento jurídico, regra jurídica geral que se amolda perfeitamente à tipicidade do caso - art. 178 do CC, que estabelece o prazo de decadência de 4 anos para anular, por vício da vontade (erro, dolo, coação e lesão) o negócio jurídico, como sói a partilha fruto da autonomia da vontade para dissolução de casamento ou união estável.",
+     "fonte_nome": "STJ, Informativo de Jurisprudência nº 600 (REsp 1.621.610-SP)",
+     "fonte": "https://processo.stj.jus.br/jurisprudencia/externo/informativo/?acao=pesquisarumaedicao&livre=0600.cod."
+    },
+    {
+     "texto": "Art. 178. É de quatro anos o prazo de decadência para pleitear-se a anulação do negócio jurídico, contado: I - no caso de coação, do dia em que ela cessar;",
+     "fonte_nome": "Código Civil, art. 178, caput e I",
+     "fonte": "https://normas.leg.br/?urn=urn:lex:br:federal:lei:2002-01-10;10406"
+    },
+    {
+     "texto": "Parágrafo único. Extingue-se em um ano o direito de anular a partilha.",
+     "fonte_nome": "Código Civil, art. 2.027, parágrafo único",
+     "fonte": "https://normas.leg.br/?urn=urn:lex:br:federal:lei:2002-01-10;10406"
+    }
+   ],
+   "interpretacao": "É decisão de turma, não tese repetitiva.",
+   "verificacao": {
+    "em": "2026-12-09",
+    "como": "Trechos copiados do Informativo oficial do STJ nº 600; textos de lei copiados da compilação do Código Civil no Normas.leg.br.",
+    "revisao_humana": null
+   }
+  },
+  {
+   "id": "art-152-processo-penal-stj",
+   "aba": "jurisprudencia",
+   "tipo": "Entendimento do STJ (informativo)",
+   "titulo": "O art. 152 citado pelo STJ no processo penal: consentimento do morador para busca domiciliar (Informativo 760)",
+   "resumo": "No HC 762.932-SP (Sexta Turma, julgado em 22/11/2022), sobre busca domiciliar, o STJ afirmou que a prova do consentimento do morador não basta: é preciso que o consentimento, além de existente, seja válido, livre de vícios aptos a afetar a manifestação de vontade. O tribunal recorreu ao art. 152 do Código Civil, que manda considerar, ao apreciar a coação, o sexo, a idade, a condição, a saúde, o temperamento do paciente e todas as demais circunstâncias; para o STJ, se isso vale no Direito Civil, com muito mais razão deve valer no Direito Penal. No caso, mesmo sem coação direta e explícita, as circunstâncias (preso, sozinho, sem defesa técnica, diante de dois policiais armados) poderiam macular a validade do consentimento, em virtude de um constrangimento ambiental/circunstancial.",
+   "citacoes": [
+    {
+     "texto": "HC 762.932-SP, Rel. Ministro Rogerio Schietti Cruz, Sexta Turma, por unanimidade, julgado em 22/11/2022, DJe 30/11/2022.",
+     "fonte_nome": "STJ, Informativo de Jurisprudência nº 760 (HC 762.932-SP, identificação do julgado)",
+     "fonte": "https://processo.stj.jus.br/jurisprudencia/externo/informativo/?acao=pesquisarumaedicao&livre=0760.cod."
+    },
+    {
+     "texto": "Mesmo se ausente coação direta e explícita sobre o acusado, as circunstâncias de ele já haver sido preso em flagrante pelo porte da arma de fogo em via pública e estar detido, sozinho - sem a oportunidade de ser assistido por defesa técnica e sem mínimo esclarecimento sobre seus direitos -, diante de dois policiais armados, poderiam macular a validade de eventual consentimento (caso provado), em virtude da existência de um constrangimento ambiental/circunstancial. Isso porque a prova do consentimento do morador é um requisito necessário, mas não suficiente, por si só, para legitimar a diligência policial, porquanto deve ser assegurado que tal consentimento, além de existente, seja válido, isto é, livre de vícios aptos a afetar a manifestação de vontade.",
+     "fonte_nome": "STJ, Informativo de Jurisprudência nº 760 (HC 762.932-SP)",
+     "fonte": "https://processo.stj.jus.br/jurisprudencia/externo/informativo/?acao=pesquisarumaedicao&livre=0760.cod."
+    },
+    {
+     "texto": "O art. 152 do Código Civil, ao disciplinar a coação como um dos vícios do consentimento nos negócios jurídicos, dispõe que: \"No apreciar a coação, ter-se-ão em conta o sexo, a idade, a condição, a saúde, o temperamento do paciente e todas as demais circunstâncias que possam influir na gravidade dela\". Se, no Direito Civil, que envolve, em regra, direitos patrimoniais disponíveis, em uma relação equilibrada entre particulares, todas as circunstâncias que possam influir na liberdade de manifestação da vontade devem ser consideradas, com muito mais razão isso deve ocorrer no Direito Penal (lato sensu), que trata de direitos indisponíveis de um indivíduo diante do poderio do Estado, em relação manifestamente desigual.",
+     "fonte_nome": "STJ, Informativo de Jurisprudência nº 760 (HC 762.932-SP)",
+     "fonte": "https://processo.stj.jus.br/jurisprudencia/externo/informativo/?acao=pesquisarumaedicao&livre=0760.cod."
+    }
+   ],
+   "interpretacao": "O julgado é de processo penal; o art. 152 entra como argumento de reforço, o que mostra o alcance da ideia de que a coação se avalia pelas condições concretas de quem a sofre.",
+   "verificacao": {
+    "em": "2026-12-09",
+    "como": "Trechos copiados do Informativo oficial do STJ nº 760.",
+    "revisao_humana": null
+   }
+  },
+  {
+   "id": "sem-alteracoes",
+   "aba": "lei",
+   "tipo": "Vigência e alterações",
+   "titulo": "Arts. 151 a 157: redação desde a publicação do Código",
+   "resumo": "A compilação do Código Civil feita pela Câmara dos Deputados não traz nota de alteração em nenhum dos arts. 151 a 157, e o texto desses artigos é igual ao da publicação original da Lei nº 10.406, de 10/01/2002, no Diário Oficial da União de 11/01/2002. Por isso, a lista de alterações deste tema está vazia. O Código entrou em vigor 1 (um) ano após a sua publicação (art. 2.044).",
+   "citacoes": [
+    {
+     "texto": "Art. 151. A coação, para viciar a declaração da vontade, há de ser tal que incuta ao paciente fundado temor de dano iminente e considerável à sua pessoa, à sua família, ou aos seus bens. Parágrafo único. Se disser respeito a pessoa não pertencente à família do paciente, o juiz, com base nas circunstâncias, decidirá se houve coação.",
+     "fonte_nome": "Código Civil, art. 151 — redação original de 2002",
+     "fonte": "https://normas.leg.br/?urn=urn:lex:br:federal:lei:2002-01-10;10406"
+    },
+    {
+     "texto": "Publicação Original [Lei nº 10.406 de 10/01/2002] [Diário Oficial da União de 11/01/2002] (p. 1, col. 1)",
+     "fonte_nome": "Normas.leg.br, metadados do Código Civil (publicação original)",
+     "fonte": "https://normas.leg.br/?urn=urn:lex:br:federal:lei:2002-01-10;10406"
+    },
+    {
+     "texto": "Art. 2.044. Este Código entrará em vigor 1 (um) ano após a sua publicação.",
+     "fonte_nome": "Código Civil, art. 2.044",
+     "fonte": "https://normas.leg.br/?urn=urn:lex:br:federal:lei:2002-01-10;10406"
+    }
+   ],
+   "verificacao": {
+    "em": "2026-12-09",
+    "como": "Texto dos arts. 151 a 157 comparado, dispositivo por dispositivo, entre a compilação atual da Câmara e a publicação original de 2002 (Normas.leg.br); data do DOU conferida nos metadados oficiais.",
+    "revisao_humana": null
+   }
+  },
+  {
+   "id": "anulabilidade",
+   "aba": "lei",
+   "tipo": "Remissão",
+   "titulo": "Coação, estado de perigo e lesão tornam o negócio anulável: arts. 171, II, 177 e 182",
+   "resumo": "É anulável o negócio jurídico por vício resultante de erro, dolo, coação, estado de perigo, lesão ou fraude contra credores (art. 171, II). A anulabilidade não tem efeito antes de julgada por sentença, nem se pronuncia de ofício; só os interessados a podem alegar (art. 177). Anulado o negócio, as partes são restituídas ao estado em que antes dele se achavam e, não sendo possível restituí-las, são indenizadas com o equivalente (art. 182).",
+   "citacoes": [
+    {
+     "texto": "Art. 171. Além dos casos expressamente declarados na lei, é anulável o negócio jurídico:",
+     "fonte_nome": "Código Civil, art. 171, caput",
+     "fonte": "https://normas.leg.br/?urn=urn:lex:br:federal:lei:2002-01-10;10406"
+    },
+    {
+     "texto": "II - por vício resultante de erro, dolo, coação, estado de perigo, lesão ou fraude contra credores.",
+     "fonte_nome": "Código Civil, art. 171, II",
+     "fonte": "https://normas.leg.br/?urn=urn:lex:br:federal:lei:2002-01-10;10406"
+    },
+    {
+     "texto": "Art. 177. A anulabilidade não tem efeito antes de julgada por sentença, nem se pronuncia de ofício; só os interessados a podem alegar, e aproveita exclusivamente aos que a alegarem, salvo o caso de solidariedade ou indivisibilidade.",
+     "fonte_nome": "Código Civil, art. 177",
+     "fonte": "https://normas.leg.br/?urn=urn:lex:br:federal:lei:2002-01-10;10406"
+    },
+    {
+     "texto": "Art. 182. Anulado o negócio jurídico, restituir-se-ão as partes ao estado em que antes dele se achavam, e, não sendo possível restituí-las, serão indenizadas com o equivalente.",
+     "fonte_nome": "Código Civil, art. 182",
+     "fonte": "https://normas.leg.br/?urn=urn:lex:br:federal:lei:2002-01-10;10406"
+    }
+   ],
+   "verificacao": {
+    "em": "2026-12-09",
+    "como": "Textos copiados da compilação do Código Civil no Normas.leg.br.",
+    "revisao_humana": null
+   }
+  },
+  {
+   "id": "prazo-178",
+   "aba": "lei",
+   "tipo": "Prazo",
+   "titulo": "Prazo para pedir a anulação: art. 178, I (coação) e II (estado de perigo e lesão)",
+   "resumo": "É de quatro anos o prazo de decadência para pleitear a anulação do negócio jurídico. No caso de coação, o prazo conta-se do dia em que ela cessar (art. 178, I); no de estado de perigo ou lesão (como no de erro, dolo e fraude contra credores), do dia em que se realizou o negócio jurídico (art. 178, II).",
+   "citacoes": [
+    {
+     "texto": "Art. 178. É de quatro anos o prazo de decadência para pleitear-se a anulação do negócio jurídico, contado:",
+     "fonte_nome": "Código Civil, art. 178, caput",
+     "fonte": "https://normas.leg.br/?urn=urn:lex:br:federal:lei:2002-01-10;10406"
+    },
+    {
+     "texto": "I - no caso de coação, do dia em que ela cessar;",
+     "fonte_nome": "Código Civil, art. 178, I",
+     "fonte": "https://normas.leg.br/?urn=urn:lex:br:federal:lei:2002-01-10;10406"
+    },
+    {
+     "texto": "II - no de erro, dolo, fraude contra credores, estado de perigo ou lesão, do dia em que se realizou o negócio jurídico;",
+     "fonte_nome": "Código Civil, art. 178, II",
+     "fonte": "https://normas.leg.br/?urn=urn:lex:br:federal:lei:2002-01-10;10406"
+    }
+   ],
+   "verificacao": {
+    "em": "2026-12-09",
+    "como": "Textos copiados da compilação do Código Civil no Normas.leg.br.",
+    "revisao_humana": null
+   }
+  },
+  {
+   "id": "terceiro-coacao-dolo",
+   "aba": "lei",
+   "tipo": "Remissão",
+   "titulo": "Coação de terceiro (arts. 154 e 155) e dolo de terceiro (art. 148)",
+   "resumo": "A coação exercida por terceiro vicia o negócio se dela tivesse ou devesse ter conhecimento a parte a que aproveite, e esta responde solidariamente com o terceiro por perdas e danos (art. 154). Sem esse conhecimento, o negócio subsiste, mas o autor da coação responde por todas as perdas e danos que houver causado ao coacto (art. 155). No dolo de terceiro, o art. 148 usa o mesmo critério do conhecimento real ou presumido da parte beneficiada: sem ele, o negócio subsiste e o terceiro responde por todas as perdas e danos da parte a quem ludibriou.",
+   "citacoes": [
+    {
+     "texto": "Art. 154. Vicia o negócio jurídico a coação exercida por terceiro, se dela tivesse ou devesse ter conhecimento a parte a que aproveite, e esta responderá solidariamente com aquele por perdas e danos.",
+     "fonte_nome": "Código Civil, art. 154",
+     "fonte": "https://normas.leg.br/?urn=urn:lex:br:federal:lei:2002-01-10;10406"
+    },
+    {
+     "texto": "Art. 155. Subsistirá o negócio jurídico, se a coação decorrer de terceiro, sem que a parte a que aproveite dela tivesse ou devesse ter conhecimento; mas o autor da coação responderá por todas as perdas e danos que houver causado ao coacto.",
+     "fonte_nome": "Código Civil, art. 155",
+     "fonte": "https://normas.leg.br/?urn=urn:lex:br:federal:lei:2002-01-10;10406"
+    },
+    {
+     "texto": "Art. 148. Pode também ser anulado o negócio jurídico por dolo de terceiro, se a parte a quem aproveite dele tivesse ou devesse ter conhecimento; em caso contrário, ainda que subsista o negócio jurídico, o terceiro responderá por todas as perdas e danos da parte a quem ludibriou.",
+     "fonte_nome": "Código Civil, art. 148",
+     "fonte": "https://normas.leg.br/?urn=urn:lex:br:federal:lei:2002-01-10;10406"
+    }
+   ],
+   "verificacao": {
+    "em": "2026-12-09",
+    "como": "Textos copiados da compilação do Código Civil no Normas.leg.br.",
+    "revisao_humana": null
+   }
+  },
+  {
+   "id": "coacao-outros-artigos",
+   "aba": "lei",
+   "tipo": "Remissão",
+   "titulo": "Coação em outras partes do Código: confissão, transação, casamento e testamento",
+   "resumo": "A confissão é irrevogável, mas pode ser anulada se decorreu de erro de fato ou de coação (art. 214). A transação só se anula por dolo, coação, ou erro essencial quanto à pessoa ou coisa controversa (art. 849). É anulável o casamento em virtude de coação, quando o consentimento de um ou de ambos os cônjuges houver sido captado mediante fundado temor de mal considerável e iminente para a vida, a saúde e a honra, sua ou de seus familiares (art. 1.558); somente o cônjuge que sofreu coação pode demandar a anulação, e a coabitação, havendo ciência do vício, valida o ato (art. 1.559); o prazo, a contar da celebração, é de quatro anos (art. 1.560, IV). As disposições testamentárias inquinadas de erro, dolo ou coação são anuláveis, e o direito de anulá-las se extingue em quatro anos, contados de quando o interessado tiver conhecimento do vício (art. 1.909 e parágrafo único).",
+   "citacoes": [
+    {
+     "texto": "Art. 214. A confissão é irrevogável, mas pode ser anulada se decorreu de erro de fato ou de coação.",
+     "fonte_nome": "Código Civil, art. 214",
+     "fonte": "https://normas.leg.br/?urn=urn:lex:br:federal:lei:2002-01-10;10406"
+    },
+    {
+     "texto": "Art. 849. A transação só se anula por dolo, coação, ou erro essencial quanto à pessoa ou coisa controversa.",
+     "fonte_nome": "Código Civil, art. 849, caput",
+     "fonte": "https://normas.leg.br/?urn=urn:lex:br:federal:lei:2002-01-10;10406"
+    },
+    {
+     "texto": "Art. 1.558. É anulável o casamento em virtude de coação, quando o consentimento de um ou de ambos os cônjuges houver sido captado mediante fundado temor de mal considerável e iminente para a vida, a saúde e a honra, sua ou de seus familiares.",
+     "fonte_nome": "Código Civil, art. 1.558",
+     "fonte": "https://normas.leg.br/?urn=urn:lex:br:federal:lei:2002-01-10;10406"
+    },
+    {
+     "texto": "Art. 1.559. Somente o cônjuge que incidiu em erro, ou sofreu coação, pode demandar a anulação do casamento; mas a coabitação, havendo ciência do vício, valida o ato, ressalvadas as hipóteses dos incisos III e IV do art. 1.557.",
+     "fonte_nome": "Código Civil, art. 1.559",
+     "fonte": "https://normas.leg.br/?urn=urn:lex:br:federal:lei:2002-01-10;10406"
+    },
+    {
+     "texto": "Art. 1.560. O prazo para ser intentada a ação de anulação do casamento, a contar da data da celebração, é de:",
+     "fonte_nome": "Código Civil, art. 1.560, caput",
+     "fonte": "https://normas.leg.br/?urn=urn:lex:br:federal:lei:2002-01-10;10406"
+    },
+    {
+     "texto": "IV - quatro anos, se houver coação.",
+     "fonte_nome": "Código Civil, art. 1.560, IV",
+     "fonte": "https://normas.leg.br/?urn=urn:lex:br:federal:lei:2002-01-10;10406"
+    },
+    {
+     "texto": "Art. 1.909. São anuláveis as disposições testamentárias inquinadas de erro, dolo ou coação.",
+     "fonte_nome": "Código Civil, art. 1.909, caput",
+     "fonte": "https://normas.leg.br/?urn=urn:lex:br:federal:lei:2002-01-10;10406"
+    },
+    {
+     "texto": "Parágrafo único. Extingue-se em quatro anos o direito de anular a disposição, contados de quando o interessado tiver conhecimento do vício.",
+     "fonte_nome": "Código Civil, art. 1.909, parágrafo único",
+     "fonte": "https://normas.leg.br/?urn=urn:lex:br:federal:lei:2002-01-10;10406"
+    }
+   ],
+   "interpretacao": "Compare os requisitos do art. 1.558 (\"mal considerável e iminente para a vida, a saúde e a honra\") com os do art. 151 (\"dano iminente e considerável à sua pessoa, à sua família, ou aos seus bens\"): no casamento, a lei não menciona os bens.",
+   "verificacao": {
+    "em": "2026-12-09",
+    "como": "Textos copiados da compilação do Código Civil no Normas.leg.br.",
+    "revisao_humana": null
+   }
+  },
+  {
+   "id": "confirmacao",
+   "aba": "lei",
+   "tipo": "Remissão",
+   "titulo": "Confirmação do negócio anulável: arts. 172 a 175",
+   "resumo": "O negócio anulável pode ser confirmado pelas partes, salvo direito de terceiro (art. 172). O ato de confirmação deve conter a substância do negócio celebrado e a vontade expressa de mantê-lo (art. 173). A confirmação expressa é escusada quando o negócio já foi cumprido em parte pelo devedor, ciente do vício que o inquinava (art. 174). A confirmação expressa, ou a execução voluntária do negócio anulável, importa a extinção de todas as ações, ou exceções, de que contra ele dispusesse o devedor (art. 175).",
+   "citacoes": [
+    {
+     "texto": "Art. 172. O negócio anulável pode ser confirmado pelas partes, salvo direito de terceiro.",
+     "fonte_nome": "Código Civil, art. 172",
+     "fonte": "https://normas.leg.br/?urn=urn:lex:br:federal:lei:2002-01-10;10406"
+    },
+    {
+     "texto": "Art. 173. O ato de confirmação deve conter a substância do negócio celebrado e a vontade expressa de mantê-lo.",
+     "fonte_nome": "Código Civil, art. 173",
+     "fonte": "https://normas.leg.br/?urn=urn:lex:br:federal:lei:2002-01-10;10406"
+    },
+    {
+     "texto": "Art. 174. É escusada a confirmação expressa, quando o negócio já foi cumprido em parte pelo devedor, ciente do vício que o inquinava.",
+     "fonte_nome": "Código Civil, art. 174",
+     "fonte": "https://normas.leg.br/?urn=urn:lex:br:federal:lei:2002-01-10;10406"
+    },
+    {
+     "texto": "Art. 175. A confirmação expressa, ou a execução voluntária de negócio anulável, nos termos dos arts. 172 a 174, importa a extinção de todas as ações, ou exceções, de que contra ele dispusesse o devedor.",
+     "fonte_nome": "Código Civil, art. 175",
+     "fonte": "https://normas.leg.br/?urn=urn:lex:br:federal:lei:2002-01-10;10406"
+    }
+   ],
+   "verificacao": {
+    "em": "2026-12-09",
+    "como": "Textos copiados da compilação do Código Civil no Normas.leg.br.",
+    "revisao_humana": null
+   }
+  }
+ ],
+ "pendentes": [
+  {
+   "o_que": "Enunciados das Jornadas de Direito Civil do CJF (doutrina) sobre os arts. 151 a 157",
+   "motivo": "O portal do CJF (www.cjf.jus.br/enunciados) abre, mas o conteúdo dos enunciados não carrega em acesso automatizado (teste de 09/12/2026, inclusive com navegador headless); nenhum enunciado foi conferido literalmente no portal oficial."
+  },
+  {
+   "o_que": "Doutrina com nome de autor, obra e página",
+   "motivo": "As fontes oficiais conferidas (informativos do STJ) não nomeiam autor ou obra nos trechos usados; só entra quando o trecho for conferido na obra ou em decisão oficial que o cite."
+  },
+  {
+   "o_que": "Íntegra dos acórdãos citados",
+   "motivo": "Os acórdãos e as buscas de jurisprudência do STJ ficam atrás do bloqueio automático do tribunal; foram usados só os Informativos de Jurisprudência oficiais."
+  },
+  {
+   "o_que": "Súmulas do STF",
+   "motivo": "O portal do STF recusa acessos automatizados vindos do servidor desta verificação."
+  },
+  {
+   "o_que": "Súmulas do STJ aprovadas depois de 05/12/2025",
+   "motivo": "O documento oficial \"Enunciados das Súmulas do STJ\" usado nesta verificação foi gerado em 05/12/2025; súmulas posteriores, se houver, não foram conferidas."
+  },
+  {
+   "o_que": "Alterações do Código Civil posteriores a dezembro de 2024",
+   "motivo": "A compilação da Câmara usada (metadados: modificada em 28/06/2024) traz notas de alteração até a Lei nº 15.068, de 23/12/2024. Se lei posterior tiver mudado algum dos arts. 151 a 157, a mudança não aparece aqui; o texto compilado do Planalto, que serviria de comparação, não pôde ser aberto."
+  },
+  {
+   "o_que": "Enunciados 148, 149 e 150 da III Jornada de Direito Civil (estado de perigo e lesão)",
+   "motivo": "Uma busca indicou esses enunciados na página \"Enunciados Científicos\" do site de jurisprudência do STJ (scon.stj.jus.br), que bloqueia acesso automatizado; como o texto não foi conferido em fonte oficial baixada, eles não entraram."
+  },
+  {
+   "o_que": "Súmulas do STJ sobre coação, estado de perigo ou lesão (arts. 151 a 157)",
+   "motivo": "A busca no documento oficial \"Enunciados das Súmulas do STJ\" (gerado em 05/12/2025) só achou a palavra \"lesão\" em súmulas de Direito Penal e Previdenciário (lesão corporal, lesão incapacitante), alheias a estes artigos; nenhuma súmula entrou."
+  },
+  {
+   "o_que": "Temas repetitivos do STJ sobre os arts. 151 a 157",
+   "motivo": "A busca feita nesta verificação não indicou tema repetitivo sobre estes artigos; nenhum foi conferido."
+  }
+ ]
+}

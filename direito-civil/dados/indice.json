@@ -14,6 +14,27 @@
    "rubrica": "Representação",
    "lei": "Código Civil",
    "arquivo": "dados/cc-115.json"
+  },
+  {
+   "id": "cc-138",
+   "artigo": "Arts. 138 a 150",
+   "rubrica": "Erro e dolo",
+   "lei": "Código Civil",
+   "arquivo": "dados/cc-138.json"
+  },
+  {
+   "id": "cc-151",
+   "artigo": "Arts. 151 a 157",
+   "rubrica": "Coação, estado de perigo e lesão",
+   "lei": "Código Civil",
+   "arquivo": "dados/cc-151.json"
+  },
+  {
+   "id": "cc-158",
+   "artigo": "Arts. 158 a 165",
+   "rubrica": "Fraude contra credores",
+   "lei": "Código Civil",
+   "arquivo": "dados/cc-158.json"
   }
  ]
 }
