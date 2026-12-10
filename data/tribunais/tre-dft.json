@@ -5,7 +5,7 @@
  "ramo": "Eleitoral",
  "partes_atualizadas_em": {},
  "erros": {
-  "graus": "HTTP 404: {\"error\":{\"root_cause\":[{\"type\":\"index_not_found_exception\",\"reason\":\"no such index [api_publica_tre-dft]\",\"resource.type\":\"index_or_alias\",\"resource.id\":\"api_p"
+  "graus": "HTTP 401: {\"error\":{\"root_cause\":[{\"type\":\"security_exception\",\"reason\":\"unable to authenticate with provided credentials and anonymous access is not allowed for this req"
  },
  "atualizado_em": null,
  "parte_mais_antiga_em": ""

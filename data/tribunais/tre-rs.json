@@ -382,7 +382,9 @@
    "qtd": 0
   }
  ],
- "erros": {},
+ "erros": {
+  "graus": "HTTP 401: {\"error\":{\"root_cause\":[{\"type\":\"security_exception\",\"reason\":\"unable to authenticate with provided credentials and anonymous access is not allowed for this req"
+ },
  "atualizado_em": "2026-12-09T20:11:31+00:00",
  "totais_partes": {
   "graus": 314086,
