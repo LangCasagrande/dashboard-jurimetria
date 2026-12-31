@@ -5,7 +5,16 @@
  "ramo": "Eleitoral",
  "partes_atualizadas_em": {},
  "erros": {
-  "graus": "HTTP 401: {\"error\":{\"root_cause\":[{\"type\":\"security_exception\",\"reason\":\"unable to authenticate with provided credentials and anonymous access is not allowed for this req"
+  "graus": "rede: <urlopen error timed out>",
+  "formatos": "rede: <urlopen error timed out>",
+  "sistemas": "rede: <urlopen error timed out>",
+  "classes": "rede: <urlopen error timed out>",
+  "assuntos": "rede: <urlopen error timed out>",
+  "orgaos": "rede: <urlopen error timed out>",
+  "total": "rede: <urlopen error timed out>",
+  "anual": "rede: <urlopen error timed out>",
+  "mensal": "rede: <urlopen error timed out>",
+  "temas": "rede: <urlopen error timed out>"
  },
  "atualizado_em": null,
  "parte_mais_antiga_em": ""
